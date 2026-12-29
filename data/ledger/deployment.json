@@ -1,0 +1,89 @@
+{
+  "active": {
+    "deploy_version": "DEP-human-v1",
+    "model_version": "M-human-v1",
+    "dataset_version": "DS-human-v1",
+    "model_path": "models/runs/M-human-v1/weights/best.pt",
+    "metrics": {
+      "map50": 0.7718,
+      "text_acc_line": 0.8136,
+      "text_acc_char": 0.966,
+      "latency_ms": 98.14,
+      "model_size_mb": 5.242
+    },
+    "admission": {
+      "prev_map50": -1.0,
+      "new_map50": 0.7718,
+      "latency_ms": 98.14,
+      "max_latency_ms": 400.0,
+      "passed": true
+    },
+    "time": "2026-12-27 17:21:27"
+  },
+  "history": [
+    {
+      "deploy_version": "DEP-human-v1",
+      "model_version": "M-human-v1",
+      "dataset_version": "DS-human-v1",
+      "model_path": "models/runs/M-human-v1/weights/best.pt",
+      "metrics": {
+        "map50": 0.7718,
+        "text_acc_line": 0.8136,
+        "text_acc_char": 0.966,
+        "latency_ms": 98.14,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": -1.0,
+        "new_map50": 0.7718,
+        "latency_ms": 98.14,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 17:21:27"
+    },
+    {
+      "deploy_version": "DEP-human-v2",
+      "model_version": "M-human-v2",
+      "dataset_version": "DS-human-v2",
+      "model_path": "models/runs/M-human-v2/weights/best.pt",
+      "metrics": {
+        "map50": 0.8693,
+        "text_acc_line": 0.7704,
+        "text_acc_char": 0.9631,
+        "latency_ms": 104.27,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": 0.7718,
+        "new_map50": 0.8693,
+        "latency_ms": 104.27,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 22:21:47"
+    },
+    {
+      "deploy_version": "DEP-human-v3",
+      "model_version": "M-human-v3",
+      "dataset_version": "DS-human-v3",
+      "model_path": "models/runs/M-human-v3/weights/best.pt",
+      "metrics": {
+        "map50": 0.8806,
+        "text_acc_line": 0.7156,
+        "text_acc_char": 0.9571,
+        "latency_ms": 80.62,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": 0.8693,
+        "new_map50": 0.8806,
+        "latency_ms": 80.62,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 23:32:23"
+    }
+  ],
+  "rollback_to": "DEP-human-v3"
+}

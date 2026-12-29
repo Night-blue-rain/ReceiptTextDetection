@@ -1,0 +1,10 @@
+base_model: yolo11n.pt
+epochs: 30
+imgsz: 640
+batch: 8
+lr0: 0.01
+optimizer: auto
+patience: 8
+seed: 20261225
+device: 0
+project: models/runs

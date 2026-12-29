@@ -1,0 +1,29 @@
+{"time": "2026-12-28 14:52:05", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 14:53:13", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 14:57:18", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:02:40", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:02:43", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 15:02:46", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:03:35", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 15:03:50", "action": "api_switch", "target": "DEP-human-v2", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:07:57", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v2"}
+{"time": "2026-12-28 15:10:19", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:10:21", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 15:52:29", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:52:33", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 15:52:36", "action": "api_switch", "target": "DEP-human-v2", "from": "DEP-human-v3"}
+{"time": "2026-12-28 15:52:38", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v2"}
+{"time": "2026-12-28 16:52:52", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 16:53:03", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 17:07:59", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 17:08:06", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 17:08:48", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 17:08:50", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 17:12:12", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-28 21:57:02", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v1"}
+{"time": "2026-12-28 23:37:31", "action": "web_feedback_training", "deploy_version": null, "model_version": "M-web-v1", "dataset_version": "DS-web-v1", "admission_passed": false, "metrics": {"map50": 0.8448, "text_acc_line": 0.7127, "text_acc_char": 0.9564, "latency_ms": 92.57, "model_size_mb": 5.24}}
+{"time": "2026-12-29 11:19:20", "action": "web_feedback_training", "deploy_version": null, "model_version": "M-web-v2", "dataset_version": "DS-web-v2", "admission_passed": false, "metrics": {"map50": 0.8762, "text_acc_line": 0.7178, "text_acc_char": 0.9616, "latency_ms": 76.04, "model_size_mb": 5.242}}
+{"time": "2026-12-29 11:19:53", "action": "api_switch", "target": "DEP-human-v1", "from": "DEP-human-v3"}
+{"time": "2026-12-29 11:20:03", "action": "api_switch", "target": "DEP-human-v2", "from": "DEP-human-v1"}
+{"time": "2026-12-29 11:20:13", "action": "api_switch", "target": "DEP-human-v3", "from": "DEP-human-v2"}
+{"time": "2026-12-29 15:49:43", "action": "api_switch", "target": "DEP-human-v2", "from": "DEP-human-v3"}

@@ -1,0 +1,17 @@
+{
+  "main_final_map50": 0.8806,
+  "control_final_map50": 0.8642,
+  "same_total_images": true,
+  "main_total_images": 30,
+  "control_total_images": 30,
+  "strategy_gain": 0.0164,
+  "main_marginal_gain": [
+    0.0975,
+    0.0113
+  ],
+  "control_marginal_gain": [
+    0.0714,
+    0.021
+  ],
+  "conclusion": "在相同初始数据、相同候选池与每轮相同补样预算下，比较反馈/低置信度选样和随机补样的锁定测试集指标。结论以本次真实人工标注实验结果为准。"
+}

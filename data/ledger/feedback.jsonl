@@ -1,0 +1,11 @@
+{"feedback_id": "d871421728", "time": "2026-12-28 15:03:05", "snapshot_id": "9a9e20855d00", "sample_id": "SROIE-X00016469612", "correct": true, "error_type": "", "corrected_text": "", "model_version": "M-human-v3"}
+{"feedback_id": "28b078f34b", "time": "2026-12-28 15:03:07", "snapshot_id": "9a9e20855d00", "sample_id": "SROIE-X00016469612", "correct": true, "error_type": "", "corrected_text": "", "model_version": "M-human-v3"}
+{"feedback_id": "acd59d640f", "time": "2026-12-28 15:22:33", "snapshot_id": "4eedeb21691b", "sample_id": "SROIE-X00016469619", "correct": false, "error_type": "倾斜/透视", "corrected_text": "", "model_version": "M-human-v3"}
+{"feedback_id": "4c2ffd7d0c", "time": "2026-12-28 15:55:08", "snapshot_id": "ec812215efec", "sample_id": "SROIE-X00016469612", "correct": true, "error_type": "模糊/低对比", "corrected_text": "", "model_version": "M-human-v3"}
+{"feedback_id": "81227747c3", "time": "2026-12-28 17:08:20", "snapshot_id": "a9ceaa9ae1e2", "sample_id": "upload_2d2f0545564a494ab03b1507d6f77ea2", "correct": false, "error_type": "密集小字", "model_version": "M-human-v3"}
+{"feedback_id": "a0cee40f74", "time": "2026-12-28 17:08:26", "snapshot_id": "a9ceaa9ae1e2", "sample_id": "upload_2d2f0545564a494ab03b1507d6f77ea2", "correct": false, "error_type": "模糊/低对比", "model_version": "M-human-v3"}
+{"feedback_id": "d29f7633c8", "time": "2026-12-29 11:11:01", "snapshot_id": "8e212c9bec34", "sample_id": "SROIE-X51005268200", "correct": false, "error_type": "模糊/低对比", "model_version": "M-human-v3"}
+{"feedback_id": "ef1f64b825", "time": "2026-12-29 11:12:00", "snapshot_id": "de7418c64606", "sample_id": "SROIE-X51005268472", "correct": false, "error_type": "密集小字", "model_version": "M-human-v3"}
+{"feedback_id": "cd98cc16a9", "time": "2026-12-29 11:12:11", "snapshot_id": "80e8d5e27ed2", "sample_id": "SROIE-X51005268400", "correct": false, "error_type": "长文本行", "model_version": "M-human-v3"}
+{"feedback_id": "62ae7b9b70", "time": "2026-12-29 11:12:30", "snapshot_id": "2d0b824701ac", "sample_id": "SROIE-X51005301661", "correct": false, "error_type": "长文本行", "model_version": "M-human-v3"}
+{"feedback_id": "e044330596", "time": "2026-12-29 15:48:35", "snapshot_id": "0b118e941d76", "sample_id": "SROIE-X51006388065", "correct": false, "error_type": "模糊/低对比", "model_version": "M-human-v3"}

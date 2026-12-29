@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "project_id": 1,
+  "common_ids": [
+    "SROIE-X51008099083",
+    "SROIE-X51005442384",
+    "SROIE-X51005677328",
+    "SROIE-X51006466060",
+    "SROIE-X51006311764",
+    "SROIE-X51005453804",
+    "SROIE-X51005442378",
+    "SROIE-X51006008073",
+    "SROIE-X51005605333",
+    "SROIE-X51005663293"
+  ],
+  "batches": {
+    "main:R1": {
+      "group": "main",
+      "round": 1,
+      "status": "completed",
+      "ids": [
+        "SROIE-X51008099083",
+        "SROIE-X51005442384",
+        "SROIE-X51005677328",
+        "SROIE-X51006466060",
+        "SROIE-X51006311764",
+        "SROIE-X51005453804",
+        "SROIE-X51005442378",
+        "SROIE-X51006008073",
+        "SROIE-X51005605333",
+        "SROIE-X51005663293"
+      ],
+      "modes": {
+        "SROIE-X51008099083": "manual",
+        "SROIE-X51005442384": "prelabel",
+        "SROIE-X51005677328": "prelabel",
+        "SROIE-X51006466060": "manual",
+        "SROIE-X51006311764": "prelabel",
+        "SROIE-X51005453804": "prelabel",
+        "SROIE-X51005442378": "prelabel",
+        "SROIE-X51006008073": "prelabel",
+        "SROIE-X51005605333": "manual",
+        "SROIE-X51005663293": "manual"
+      },
+      "model_version": "M-human-v1",
+      "task_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\prepared\\main_R1_tasks.json",
+      "export_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R1.json",
+      "timing_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\timing\\main\\R1.csv",
+      "prepared_at": "2026-12-27 13:45:11",
+      "import_response": {
+        "task_count": 24,
+        "annotation_count": 0,
+        "prediction_count": 12,
+        "duration": 0.045599937438964844,
+        "file_upload_ids": [],
+        "could_be_tasks_list": false,
+        "found_formats": [],
+        "data_columns": []
+      },
+      "completed_at": "2026-12-27 17:21:27",
+      "canonical_export": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R1.json",
+      "dataset_version": "DS-human-v1"
+    },
+    "main:R2": {
+      "group": "main",
+      "round": 2,
+      "status": "completed",
+      "ids": [
+        "SROIE-X51007391372",
+        "SROIE-X51007339642",
+        "SROIE-X51005361946",
+        "SROIE-X51007339639",
+        "SROIE-X51005719862",
+        "SROIE-X51007231370",
+        "SROIE-X51005442397",
+        "SROIE-X51005442341",
+        "SROIE-X51007339651",
+        "SROIE-X51005442379"
+      ],
+      "modes": {
+        "SROIE-X51007391372": "prelabel",
+        "SROIE-X51007339642": "prelabel",
+        "SROIE-X51005361946": "prelabel",
+        "SROIE-X51007339639": "prelabel",
+        "SROIE-X51005719862": "prelabel",
+        "SROIE-X51007231370": "prelabel",
+        "SROIE-X51005442397": "prelabel",
+        "SROIE-X51005442341": "prelabel",
+        "SROIE-X51007339651": "prelabel",
+        "SROIE-X51005442379": "prelabel"
+      },
+      "model_version": "M-human-v2",
+      "task_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\prepared\\main_R2_tasks.json",
+      "export_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R2.json",
+      "timing_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\timing\\main\\R2.csv",
+      "prepared_at": "2026-12-27 17:41:35",
+      "import_response": {
+        "task_count": 10,
+        "annotation_count": 0,
+        "prediction_count": 10,
+        "duration": 0.050924062728881836,
+        "file_upload_ids": [],
+        "could_be_tasks_list": false,
+        "found_formats": [],
+        "data_columns": []
+      },
+      "completed_at": "2026-12-27 22:21:47",
+      "canonical_export": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R2.json",
+      "dataset_version": "DS-human-v2"
+    },
+    "main:R3": {
+      "group": "main",
+      "round": 3,
+      "status": "completed",
+      "ids": [
+        "SROIE-X51006619342",
+        "SROIE-X51006311778",
+        "SROIE-X51008114262",
+        "SROIE-X51005742068",
+        "SROIE-X51008114260",
+        "SROIE-X51005361950",
+        "SROIE-X51006619698",
+        "SROIE-X51005447852",
+        "SROIE-X51005806702",
+        "SROIE-X51005675095"
+      ],
+      "modes": {
+        "SROIE-X51006619342": "prelabel",
+        "SROIE-X51006311778": "prelabel",
+        "SROIE-X51008114262": "prelabel",
+        "SROIE-X51005742068": "prelabel",
+        "SROIE-X51008114260": "prelabel",
+        "SROIE-X51005361950": "prelabel",
+        "SROIE-X51006619698": "prelabel",
+        "SROIE-X51005447852": "prelabel",
+        "SROIE-X51005806702": "prelabel",
+        "SROIE-X51005675095": "prelabel"
+      },
+      "model_version": "M-human-v3",
+      "task_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\prepared\\main_R3_tasks.json",
+      "export_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R3.json",
+      "timing_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\timing\\main\\R3.csv",
+      "prepared_at": "2026-12-27 22:33:33",
+      "import_response": {
+        "task_count": 10,
+        "annotation_count": 0,
+        "prediction_count": 10,
+        "duration": 0.04564929008483887,
+        "file_upload_ids": [],
+        "could_be_tasks_list": false,
+        "found_formats": [],
+        "data_columns": []
+      },
+      "completed_at": "2026-12-27 23:32:23",
+      "canonical_export": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\main\\R3.json",
+      "dataset_version": "DS-human-v3"
+    },
+    "random:R2": {
+      "group": "random",
+      "round": 2,
+      "status": "completed",
+      "ids": [
+        "SROIE-X51007339146",
+        "SROIE-X00016469669",
+        "SROIE-X51005663280",
+        "SROIE-X51005442361",
+        "SROIE-X51005724629",
+        "SROIE-X51008099048",
+        "SROIE-X51005441407",
+        "SROIE-X51005745296",
+        "SROIE-X51005724627",
+        "SROIE-X51005676536"
+      ],
+      "modes": {
+        "SROIE-X51007339146": "prelabel",
+        "SROIE-X00016469669": "prelabel",
+        "SROIE-X51005663280": "prelabel",
+        "SROIE-X51005442361": "prelabel",
+        "SROIE-X51005724629": "prelabel",
+        "SROIE-X51008099048": "prelabel",
+        "SROIE-X51005441407": "prelabel",
+        "SROIE-X51005745296": "prelabel",
+        "SROIE-X51005724627": "prelabel",
+        "SROIE-X51005676536": "prelabel"
+      },
+      "model_version": "M-human-random-v2",
+      "task_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\prepared\\random_R2_tasks.json",
+      "export_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\random\\R2.json",
+      "timing_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\timing\\random\\R2.csv",
+      "prepared_at": "2026-12-27 23:54:11",
+      "import_response": {
+        "task_count": 10,
+        "annotation_count": 0,
+        "prediction_count": 10,
+        "duration": 0.04124784469604492,
+        "file_upload_ids": [],
+        "could_be_tasks_list": false,
+        "found_formats": [],
+        "data_columns": []
+      },
+      "completed_at": "2026-12-28 10:43:22",
+      "canonical_export": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\random\\R2.json",
+      "dataset_version": "DS-human-random-v2"
+    },
+    "random:R3": {
+      "group": "random",
+      "round": 3,
+      "status": "completed",
+      "ids": [
+        "SROIE-X51006679222",
+        "SROIE-X51007419197",
+        "SROIE-X51005719893",
+        "SROIE-X51005715451",
+        "SROIE-X51006555814",
+        "SROIE-X51006556732",
+        "SROIE-X51005719904",
+        "SROIE-X51005763940",
+        "SROIE-X51006556828",
+        "SROIE-X51005719917"
+      ],
+      "modes": {
+        "SROIE-X51006679222": "prelabel",
+        "SROIE-X51007419197": "prelabel",
+        "SROIE-X51005719893": "prelabel",
+        "SROIE-X51005715451": "prelabel",
+        "SROIE-X51006555814": "prelabel",
+        "SROIE-X51006556732": "prelabel",
+        "SROIE-X51005719904": "prelabel",
+        "SROIE-X51005763940": "prelabel",
+        "SROIE-X51006556828": "prelabel",
+        "SROIE-X51005719917": "prelabel"
+      },
+      "model_version": "M-human-random-v3",
+      "task_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\prepared\\random_R3_tasks.json",
+      "export_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\random\\R3.json",
+      "timing_path": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\timing\\random\\R3.csv",
+      "prepared_at": "2026-12-28 10:48:18",
+      "import_response": {
+        "task_count": 10,
+        "annotation_count": 0,
+        "prediction_count": 10,
+        "duration": 0.0595858097076416,
+        "file_upload_ids": [],
+        "could_be_tasks_list": false,
+        "found_formats": [],
+        "data_columns": []
+      },
+      "completed_at": "2026-12-28 11:39:43",
+      "canonical_export": "C:\\Users\\kai\\Desktop\\课堂\\大作业\\数据闭环作业\\data\\human_rerun\\exports\\random\\R3.json",
+      "dataset_version": "DS-human-random-v3"
+    }
+  },
+  "main_rounds": {
+    "1": {
+      "new_ids": [
+        "SROIE-X51008099083",
+        "SROIE-X51005442384",
+        "SROIE-X51005677328",
+        "SROIE-X51006466060",
+        "SROIE-X51006311764",
+        "SROIE-X51005453804",
+        "SROIE-X51005442378",
+        "SROIE-X51006008073",
+        "SROIE-X51005605333",
+        "SROIE-X51005663293"
+      ],
+      "dataset_version": "DS-human-v1",
+      "model_version": "M-human-v1"
+    },
+    "2": {
+      "new_ids": [
+        "SROIE-X51007391372",
+        "SROIE-X51007339642",
+        "SROIE-X51005361946",
+        "SROIE-X51007339639",
+        "SROIE-X51005719862",
+        "SROIE-X51007231370",
+        "SROIE-X51005442397",
+        "SROIE-X51005442341",
+        "SROIE-X51007339651",
+        "SROIE-X51005442379"
+      ],
+      "dataset_version": "DS-human-v2",
+      "model_version": "M-human-v2"
+    },
+    "3": {
+      "new_ids": [
+        "SROIE-X51006619342",
+        "SROIE-X51006311778",
+        "SROIE-X51008114262",
+        "SROIE-X51005742068",
+        "SROIE-X51008114260",
+        "SROIE-X51005361950",
+        "SROIE-X51006619698",
+        "SROIE-X51005447852",
+        "SROIE-X51005806702",
+        "SROIE-X51005675095"
+      ],
+      "dataset_version": "DS-human-v3",
+      "model_version": "M-human-v3"
+    }
+  },
+  "random_rounds": {
+    "2": {
+      "new_ids": [
+        "SROIE-X51007339146",
+        "SROIE-X00016469669",
+        "SROIE-X51005663280",
+        "SROIE-X51005442361",
+        "SROIE-X51005724629",
+        "SROIE-X51008099048",
+        "SROIE-X51005441407",
+        "SROIE-X51005745296",
+        "SROIE-X51005724627",
+        "SROIE-X51005676536"
+      ],
+      "dataset_version": "DS-human-random-v2",
+      "model_version": "M-human-random-v2"
+    },
+    "3": {
+      "new_ids": [
+        "SROIE-X51006679222",
+        "SROIE-X51007419197",
+        "SROIE-X51005719893",
+        "SROIE-X51005715451",
+        "SROIE-X51006555814",
+        "SROIE-X51006556732",
+        "SROIE-X51005719904",
+        "SROIE-X51005763940",
+        "SROIE-X51006556828",
+        "SROIE-X51005719917"
+      ],
+      "dataset_version": "DS-human-random-v3",
+      "model_version": "M-human-random-v3"
+    }
+  },
+  "prelabel_benchmark": {
+    "manual": {
+      "n_images": 4,
+      "mean_seconds_per_image": 554.75,
+      "total_residual_missed_boxes": 29,
+      "rows": [
+        {
+          "sample_id": "SROIE-X51005605333",
+          "elapsed_seconds": 569.0,
+          "n_final_boxes": 46,
+          "residual_missed_boxes": 2
+        },
+        {
+          "sample_id": "SROIE-X51005663293",
+          "elapsed_seconds": 580.0,
+          "n_final_boxes": 63,
+          "residual_missed_boxes": 12
+        },
+        {
+          "sample_id": "SROIE-X51006466060",
+          "elapsed_seconds": 497.0,
+          "n_final_boxes": 37,
+          "residual_missed_boxes": 2
+        },
+        {
+          "sample_id": "SROIE-X51008099083",
+          "elapsed_seconds": 573.0,
+          "n_final_boxes": 46,
+          "residual_missed_boxes": 13
+        }
+      ]
+    },
+    "prelabel": {
+      "n_images": 6,
+      "mean_seconds_per_image": 147.83,
+      "total_residual_missed_boxes": 14,
+      "rows": [
+        {
+          "sample_id": "SROIE-X51005442378",
+          "elapsed_seconds": 157.0,
+          "n_final_boxes": 35,
+          "residual_missed_boxes": 2,
+          "raw_prelabel_missed_boxes": 2
+        },
+        {
+          "sample_id": "SROIE-X51005442384",
+          "elapsed_seconds": 104.0,
+          "n_final_boxes": 39,
+          "residual_missed_boxes": 4,
+          "raw_prelabel_missed_boxes": 4
+        },
+        {
+          "sample_id": "SROIE-X51005453804",
+          "elapsed_seconds": 148.0,
+          "n_final_boxes": 41,
+          "residual_missed_boxes": 4,
+          "raw_prelabel_missed_boxes": 4
+        },
+        {
+          "sample_id": "SROIE-X51005677328",
+          "elapsed_seconds": 120.0,
+          "n_final_boxes": 61,
+          "residual_missed_boxes": 0,
+          "raw_prelabel_missed_boxes": 0
+        },
+        {
+          "sample_id": "SROIE-X51006008073",
+          "elapsed_seconds": 128.0,
+          "n_final_boxes": 62,
+          "residual_missed_boxes": 2,
+          "raw_prelabel_missed_boxes": 2
+        },
+        {
+          "sample_id": "SROIE-X51006311764",
+          "elapsed_seconds": 230.0,
+          "n_final_boxes": 48,
+          "residual_missed_boxes": 2,
+          "raw_prelabel_missed_boxes": 2
+        }
+      ],
+      "total_raw_missed_boxes": 14
+    }
+  }
+}

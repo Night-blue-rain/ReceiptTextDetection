@@ -1,0 +1,17 @@
+{
+  "selection_signal": "feedback_queue_then_model_uncertainty",
+  "queue_priority": [],
+  "n_selected": 10,
+  "selection_scores": {
+    "SROIE-X51006619342": 0.9167,
+    "SROIE-X51006311778": 0.916,
+    "SROIE-X51008114262": 0.9142,
+    "SROIE-X51005742068": 0.9114,
+    "SROIE-X51008114260": 0.9103,
+    "SROIE-X51005361950": 0.9095,
+    "SROIE-X51006619698": 0.9091,
+    "SROIE-X51005447852": 0.9078,
+    "SROIE-X51005806702": 0.9075,
+    "SROIE-X51005675095": 0.9074
+  }
+}

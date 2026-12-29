@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Downloaded and generated datasets
+/data/_download/
+/data/raw_public/
+/data/locked_test/
+/data/standard/
+/data/versions/
+/data/yolo/
+/data/label_studio_offline/annotations.json
+/data/human_rerun/exports/
+/data/human_rerun/prepared/
+
+# Runtime feedback uploads, queues, and training state
+/data/feedback/
+
+# Model checkpoints and training/export outputs
+/models/pretrained/
+/models/runs/
+/models/onnx/
+/weights/*.pt
+*.onnx
+
+# Checked-in snapshots required to reproduce the three human-round models.
+!/data/standard/
+/data/standard/*
+!/data/standard/samples.json
+
+!/data/versions/
+/data/versions/*
+!/data/versions/DS-human-v1/
+!/data/versions/DS-human-v1/**
+!/data/versions/DS-human-v2/
+!/data/versions/DS-human-v2/**
+!/data/versions/DS-human-v3/
+!/data/versions/DS-human-v3/**
+
+!/data/yolo/
+/data/yolo/*
+!/data/yolo/DS-human-v1/
+!/data/yolo/DS-human-v1/**
+!/data/yolo/DS-human-v2/
+!/data/yolo/DS-human-v2/**
+!/data/yolo/DS-human-v3/
+!/data/yolo/DS-human-v3/**
+
+!/models/runs/
+/models/runs/*
+!/models/runs/M-human-v1/
+!/models/runs/M-human-v1/**
+!/models/runs/M-human-v2/
+!/models/runs/M-human-v2/**
+!/models/runs/M-human-v3/
+!/models/runs/M-human-v3/**
+
+# Generated cache
+/results/ocr_cache.json

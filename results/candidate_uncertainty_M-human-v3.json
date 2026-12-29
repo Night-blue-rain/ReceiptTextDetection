@@ -1,0 +1,2887 @@
+{
+  "SROIE-X00016469612": {
+    "mean_confidence": 0.2864255295528597,
+    "n_predictions": 142,
+    "uncertainty": 0.7135744704471403
+  },
+  "SROIE-X00016469619": {
+    "mean_confidence": 0.33099925203510283,
+    "n_predictions": 114,
+    "uncertainty": 0.6690007479648972
+  },
+  "SROIE-X00016469622": {
+    "mean_confidence": 0.35766740729902974,
+    "n_predictions": 144,
+    "uncertainty": 0.6423325927009702
+  },
+  "SROIE-X00016469623": {
+    "mean_confidence": 0.2470351637061114,
+    "n_predictions": 163,
+    "uncertainty": 0.7529648362938886
+  },
+  "SROIE-X00016469669": {
+    "mean_confidence": 0.4341832884085866,
+    "n_predictions": 65,
+    "uncertainty": 0.5658167115914134
+  },
+  "SROIE-X00016469672": {
+    "mean_confidence": 0.36861955539947283,
+    "n_predictions": 206,
+    "uncertainty": 0.6313804446005271
+  },
+  "SROIE-X00016469676": {
+    "mean_confidence": 0.2785008741811532,
+    "n_predictions": 97,
+    "uncertainty": 0.7214991258188468
+  },
+  "SROIE-X51005200938": {
+    "mean_confidence": 0.3047524074100571,
+    "n_predictions": 231,
+    "uncertainty": 0.6952475925899428
+  },
+  "SROIE-X51005230617": {
+    "mean_confidence": 0.32463812120100954,
+    "n_predictions": 118,
+    "uncertainty": 0.6753618787989905
+  },
+  "SROIE-X51005255805": {
+    "mean_confidence": 0.3283078036728804,
+    "n_predictions": 177,
+    "uncertainty": 0.6716921963271196
+  },
+  "SROIE-X51005268200": {
+    "mean_confidence": 0.30755306166867097,
+    "n_predictions": 155,
+    "uncertainty": 0.692446938331329
+  },
+  "SROIE-X51005268262": {
+    "mean_confidence": 0.40271356317021373,
+    "n_predictions": 106,
+    "uncertainty": 0.5972864368297863
+  },
+  "SROIE-X51005301667": {
+    "mean_confidence": 0.20174129402869387,
+    "n_predictions": 302,
+    "uncertainty": 0.7982587059713061
+  },
+  "SROIE-X51005303661": {
+    "mean_confidence": 0.2058167326126675,
+    "n_predictions": 305,
+    "uncertainty": 0.7941832673873325
+  },
+  "SROIE-X51005337872": {
+    "mean_confidence": 0.4267449819036131,
+    "n_predictions": 123,
+    "uncertainty": 0.5732550180963869
+  },
+  "SROIE-X51005361883": {
+    "mean_confidence": 0.3754172278694859,
+    "n_predictions": 147,
+    "uncertainty": 0.6245827721305142
+  },
+  "SROIE-X51005361895": {
+    "mean_confidence": 0.3740593853986776,
+    "n_predictions": 122,
+    "uncertainty": 0.6259406146013224
+  },
+  "SROIE-X51005361897": {
+    "mean_confidence": 0.2992577188876721,
+    "n_predictions": 159,
+    "uncertainty": 0.7007422811123278
+  },
+  "SROIE-X51005361898": {
+    "mean_confidence": 0.2923333079797094,
+    "n_predictions": 184,
+    "uncertainty": 0.7076666920202905
+  },
+  "SROIE-X51005361900": {
+    "mean_confidence": 0.28111295120275404,
+    "n_predictions": 235,
+    "uncertainty": 0.718887048797246
+  },
+  "SROIE-X51005361907": {
+    "mean_confidence": 0.2886401872511965,
+    "n_predictions": 317,
+    "uncertainty": 0.7113598127488034
+  },
+  "SROIE-X51005365179": {
+    "mean_confidence": 0.2783960449021487,
+    "n_predictions": 189,
+    "uncertainty": 0.7216039550978512
+  },
+  "SROIE-X51005433492": {
+    "mean_confidence": 0.2627236729434936,
+    "n_predictions": 141,
+    "uncertainty": 0.7372763270565064
+  },
+  "SROIE-X51005433494": {
+    "mean_confidence": 0.33918014874865043,
+    "n_predictions": 122,
+    "uncertainty": 0.6608198512513496
+  },
+  "SROIE-X51005433514": {
+    "mean_confidence": 0.31621976057407414,
+    "n_predictions": 137,
+    "uncertainty": 0.6837802394259258
+  },
+  "SROIE-X51005433522": {
+    "mean_confidence": 0.2532270799763501,
+    "n_predictions": 150,
+    "uncertainty": 0.7467729200236499
+  },
+  "SROIE-X51005433533": {
+    "mean_confidence": 0.3379527671832444,
+    "n_predictions": 304,
+    "uncertainty": 0.6620472328167556
+  },
+  "SROIE-X51005433538": {
+    "mean_confidence": 0.2571964822039544,
+    "n_predictions": 139,
+    "uncertainty": 0.7428035177960456
+  },
+  "SROIE-X51005433541": {
+    "mean_confidence": 0.30669936726297264,
+    "n_predictions": 122,
+    "uncertainty": 0.6933006327370274
+  },
+  "SROIE-X51005433552": {
+    "mean_confidence": 0.2633147378832909,
+    "n_predictions": 203,
+    "uncertainty": 0.736685262116709
+  },
+  "SROIE-X51005433553": {
+    "mean_confidence": 0.2488745648389914,
+    "n_predictions": 233,
+    "uncertainty": 0.7511254351610086
+  },
+  "SROIE-X51005441398": {
+    "mean_confidence": 0.35996423644045816,
+    "n_predictions": 116,
+    "uncertainty": 0.6400357635595418
+  },
+  "SROIE-X51005441401": {
+    "mean_confidence": 0.30474421482772457,
+    "n_predictions": 109,
+    "uncertainty": 0.6952557851722754
+  },
+  "SROIE-X51005441402": {
+    "mean_confidence": 0.288923906947463,
+    "n_predictions": 121,
+    "uncertainty": 0.711076093052537
+  },
+  "SROIE-X51005441407": {
+    "mean_confidence": 0.25192718594993285,
+    "n_predictions": 191,
+    "uncertainty": 0.7480728140500672
+  },
+  "SROIE-X51005441408": {
+    "mean_confidence": 0.36661023850520624,
+    "n_predictions": 116,
+    "uncertainty": 0.6333897614947938
+  },
+  "SROIE-X51005442327": {
+    "mean_confidence": 0.2646417957639285,
+    "n_predictions": 153,
+    "uncertainty": 0.7353582042360716
+  },
+  "SROIE-X51005442333": {
+    "mean_confidence": 0.2827555768062952,
+    "n_predictions": 159,
+    "uncertainty": 0.7172444231937047
+  },
+  "SROIE-X51005442338": {
+    "mean_confidence": 0.2914914309573143,
+    "n_predictions": 193,
+    "uncertainty": 0.7085085690426858
+  },
+  "SROIE-X51005442344": {
+    "mean_confidence": 0.30846100637126106,
+    "n_predictions": 215,
+    "uncertainty": 0.6915389936287389
+  },
+  "SROIE-X51005442346": {
+    "mean_confidence": 0.34167443585957025,
+    "n_predictions": 154,
+    "uncertainty": 0.6583255641404298
+  },
+  "SROIE-X51005442361": {
+    "mean_confidence": 0.2808144743918314,
+    "n_predictions": 197,
+    "uncertainty": 0.7191855256081686
+  },
+  "SROIE-X51005442376": {
+    "mean_confidence": 0.2678451229525852,
+    "n_predictions": 137,
+    "uncertainty": 0.7321548770474148
+  },
+  "SROIE-X51005442383": {
+    "mean_confidence": 0.31558942232813153,
+    "n_predictions": 175,
+    "uncertainty": 0.6844105776718685
+  },
+  "SROIE-X51005444033": {
+    "mean_confidence": 0.3061484331862094,
+    "n_predictions": 156,
+    "uncertainty": 0.6938515668137906
+  },
+  "SROIE-X51005444037": {
+    "mean_confidence": 0.3264781089335586,
+    "n_predictions": 159,
+    "uncertainty": 0.6735218910664413
+  },
+  "SROIE-X51005444045": {
+    "mean_confidence": 0.22494075830993998,
+    "n_predictions": 117,
+    "uncertainty": 0.77505924169006
+  },
+  "SROIE-X51005447832": {
+    "mean_confidence": 0.2811286961737399,
+    "n_predictions": 120,
+    "uncertainty": 0.7188713038262601
+  },
+  "SROIE-X51005447833": {
+    "mean_confidence": 0.24693101395516553,
+    "n_predictions": 144,
+    "uncertainty": 0.7530689860448345
+  },
+  "SROIE-X51005447839": {
+    "mean_confidence": 0.2744503644267645,
+    "n_predictions": 204,
+    "uncertainty": 0.7255496355732355
+  },
+  "SROIE-X51005447840": {
+    "mean_confidence": 0.31600811549772817,
+    "n_predictions": 165,
+    "uncertainty": 0.6839918845022719
+  },
+  "SROIE-X51005447848": {
+    "mean_confidence": 0.4012104621721488,
+    "n_predictions": 165,
+    "uncertainty": 0.5987895378278512
+  },
+  "SROIE-X51005447850": {
+    "mean_confidence": 0.34921976997703313,
+    "n_predictions": 125,
+    "uncertainty": 0.6507802300229668
+  },
+  "SROIE-X51005447853": {
+    "mean_confidence": 0.22880429810114727,
+    "n_predictions": 157,
+    "uncertainty": 0.7711957018988527
+  },
+  "SROIE-X51005447860": {
+    "mean_confidence": 0.35784150650724766,
+    "n_predictions": 110,
+    "uncertainty": 0.6421584934927523
+  },
+  "SROIE-X51005447861": {
+    "mean_confidence": 0.2665195116507156,
+    "n_predictions": 196,
+    "uncertainty": 0.7334804883492845
+  },
+  "SROIE-X51005453729": {
+    "mean_confidence": 0.3355785345211625,
+    "n_predictions": 125,
+    "uncertainty": 0.6644214654788375
+  },
+  "SROIE-X51005453801": {
+    "mean_confidence": 0.40215571023873053,
+    "n_predictions": 96,
+    "uncertainty": 0.5978442897612695
+  },
+  "SROIE-X51005453802": {
+    "mean_confidence": 0.3264838288952079,
+    "n_predictions": 126,
+    "uncertainty": 0.6735161711047921
+  },
+  "SROIE-X51005568827": {
+    "mean_confidence": 0.28818743326701224,
+    "n_predictions": 156,
+    "uncertainty": 0.7118125667329878
+  },
+  "SROIE-X51005568829": {
+    "mean_confidence": 0.28698110052820053,
+    "n_predictions": 248,
+    "uncertainty": 0.7130188994717994
+  },
+  "SROIE-X51005568880": {
+    "mean_confidence": 0.28449508730206907,
+    "n_predictions": 194,
+    "uncertainty": 0.7155049126979309
+  },
+  "SROIE-X51005568881": {
+    "mean_confidence": 0.27699664760581855,
+    "n_predictions": 204,
+    "uncertainty": 0.7230033523941815
+  },
+  "SROIE-X51005568884": {
+    "mean_confidence": 0.2554431872117339,
+    "n_predictions": 149,
+    "uncertainty": 0.744556812788266
+  },
+  "SROIE-X51005568891": {
+    "mean_confidence": 0.491081876576051,
+    "n_predictions": 143,
+    "uncertainty": 0.508918123423949
+  },
+  "SROIE-X51005568898": {
+    "mean_confidence": 0.32293889910378104,
+    "n_predictions": 179,
+    "uncertainty": 0.677061100896219
+  },
+  "SROIE-X51005568899": {
+    "mean_confidence": 0.2709302236465042,
+    "n_predictions": 134,
+    "uncertainty": 0.7290697763534958
+  },
+  "SROIE-X51005568900": {
+    "mean_confidence": 0.2364828985086397,
+    "n_predictions": 171,
+    "uncertainty": 0.7635171014913603
+  },
+  "SROIE-X51005568911": {
+    "mean_confidence": 0.21682694997876611,
+    "n_predictions": 219,
+    "uncertainty": 0.7831730500212339
+  },
+  "SROIE-X51005568913": {
+    "mean_confidence": 0.23453389752539805,
+    "n_predictions": 160,
+    "uncertainty": 0.7654661024746019
+  },
+  "SROIE-X51005568914": {
+    "mean_confidence": 0.2610429174291264,
+    "n_predictions": 152,
+    "uncertainty": 0.7389570825708736
+  },
+  "SROIE-X51005577192": {
+    "mean_confidence": 0.2421227207098523,
+    "n_predictions": 193,
+    "uncertainty": 0.7578772792901477
+  },
+  "SROIE-X51005587254": {
+    "mean_confidence": 0.21124219972089,
+    "n_predictions": 223,
+    "uncertainty": 0.78875780027911
+  },
+  "SROIE-X51005587267": {
+    "mean_confidence": 0.2625369771590663,
+    "n_predictions": 252,
+    "uncertainty": 0.7374630228409337
+  },
+  "SROIE-X51005605284": {
+    "mean_confidence": 0.3586956170897576,
+    "n_predictions": 168,
+    "uncertainty": 0.6413043829102424
+  },
+  "SROIE-X51005605285": {
+    "mean_confidence": 0.30428532526275376,
+    "n_predictions": 128,
+    "uncertainty": 0.6957146747372462
+  },
+  "SROIE-X51005605286": {
+    "mean_confidence": 0.2598698408886169,
+    "n_predictions": 144,
+    "uncertainty": 0.7401301591113831
+  },
+  "SROIE-X51005605334": {
+    "mean_confidence": 0.2020224367337521,
+    "n_predictions": 229,
+    "uncertainty": 0.7979775632662479
+  },
+  "SROIE-X51005605335": {
+    "mean_confidence": 0.22829467461893468,
+    "n_predictions": 224,
+    "uncertainty": 0.7717053253810653
+  },
+  "SROIE-X51005663272": {
+    "mean_confidence": 0.30797506294241456,
+    "n_predictions": 165,
+    "uncertainty": 0.6920249370575855
+  },
+  "SROIE-X51005663273": {
+    "mean_confidence": 0.28976918042477484,
+    "n_predictions": 198,
+    "uncertainty": 0.7102308195752252
+  },
+  "SROIE-X51005663276": {
+    "mean_confidence": 0.2738187549178276,
+    "n_predictions": 228,
+    "uncertainty": 0.7261812450821724
+  },
+  "SROIE-X51005663277": {
+    "mean_confidence": 0.29535319548435685,
+    "n_predictions": 211,
+    "uncertainty": 0.7046468045156431
+  },
+  "SROIE-X51005663278": {
+    "mean_confidence": 0.30209043513362605,
+    "n_predictions": 144,
+    "uncertainty": 0.697909564866374
+  },
+  "SROIE-X51005663279": {
+    "mean_confidence": 0.32275570902294215,
+    "n_predictions": 181,
+    "uncertainty": 0.6772442909770579
+  },
+  "SROIE-X51005663280": {
+    "mean_confidence": 0.26385515753956723,
+    "n_predictions": 187,
+    "uncertainty": 0.7361448424604328
+  },
+  "SROIE-X51005663297": {
+    "mean_confidence": 0.31723707750132507,
+    "n_predictions": 376,
+    "uncertainty": 0.6827629224986749
+  },
+  "SROIE-X51005663298": {
+    "mean_confidence": 0.3296488781992583,
+    "n_predictions": 173,
+    "uncertainty": 0.6703511218007416
+  },
+  "SROIE-X51005663301": {
+    "mean_confidence": 0.27503240906854015,
+    "n_predictions": 152,
+    "uncertainty": 0.7249675909314599
+  },
+  "SROIE-X51005663311": {
+    "mean_confidence": 0.3430437410948798,
+    "n_predictions": 120,
+    "uncertainty": 0.6569562589051202
+  },
+  "SROIE-X51005663317": {
+    "mean_confidence": 0.31145063949605595,
+    "n_predictions": 130,
+    "uncertainty": 0.6885493605039441
+  },
+  "SROIE-X51005663324": {
+    "mean_confidence": 0.3755890701366848,
+    "n_predictions": 251,
+    "uncertainty": 0.6244109298633151
+  },
+  "SROIE-X51005676536": {
+    "mean_confidence": 0.3189196761115981,
+    "n_predictions": 221,
+    "uncertainty": 0.6810803238884019
+  },
+  "SROIE-X51005676538": {
+    "mean_confidence": 0.36996157705824784,
+    "n_predictions": 182,
+    "uncertainty": 0.6300384229417522
+  },
+  "SROIE-X51005676539": {
+    "mean_confidence": 0.30520463536281595,
+    "n_predictions": 189,
+    "uncertainty": 0.694795364637184
+  },
+  "SROIE-X51005676540": {
+    "mean_confidence": 0.32968858045808197,
+    "n_predictions": 221,
+    "uncertainty": 0.670311419541918
+  },
+  "SROIE-X51005676541": {
+    "mean_confidence": 0.3471189031243017,
+    "n_predictions": 194,
+    "uncertainty": 0.6528810968756983
+  },
+  "SROIE-X51005676543": {
+    "mean_confidence": 0.3541673974155687,
+    "n_predictions": 172,
+    "uncertainty": 0.6458326025844313
+  },
+  "SROIE-X51005676544": {
+    "mean_confidence": 0.3063476340409935,
+    "n_predictions": 184,
+    "uncertainty": 0.6936523659590065
+  },
+  "SROIE-X51005676545": {
+    "mean_confidence": 0.317185371839365,
+    "n_predictions": 183,
+    "uncertainty": 0.682814628160635
+  },
+  "SROIE-X51005676546": {
+    "mean_confidence": 0.3307931616356404,
+    "n_predictions": 174,
+    "uncertainty": 0.6692068383643597
+  },
+  "SROIE-X51005676547": {
+    "mean_confidence": 0.3259624056358423,
+    "n_predictions": 175,
+    "uncertainty": 0.6740375943641577
+  },
+  "SROIE-X51005676549": {
+    "mean_confidence": 0.37825669455001265,
+    "n_predictions": 164,
+    "uncertainty": 0.6217433054499873
+  },
+  "SROIE-X51005677329": {
+    "mean_confidence": 0.3319665284438448,
+    "n_predictions": 182,
+    "uncertainty": 0.6680334715561552
+  },
+  "SROIE-X51005677331": {
+    "mean_confidence": 0.3034979343524336,
+    "n_predictions": 237,
+    "uncertainty": 0.6965020656475664
+  },
+  "SROIE-X51005677332": {
+    "mean_confidence": 0.26747256386471857,
+    "n_predictions": 202,
+    "uncertainty": 0.7325274361352814
+  },
+  "SROIE-X51005677334": {
+    "mean_confidence": 0.3514203718831678,
+    "n_predictions": 176,
+    "uncertainty": 0.6485796281168321
+  },
+  "SROIE-X51005677335": {
+    "mean_confidence": 0.3434397554880039,
+    "n_predictions": 183,
+    "uncertainty": 0.6565602445119961
+  },
+  "SROIE-X51005677339": {
+    "mean_confidence": 0.33853281162981247,
+    "n_predictions": 185,
+    "uncertainty": 0.6614671883701875
+  },
+  "SROIE-X51005685355": {
+    "mean_confidence": 0.34340845011056037,
+    "n_predictions": 157,
+    "uncertainty": 0.6565915498894397
+  },
+  "SROIE-X51005685357": {
+    "mean_confidence": 0.315829245220703,
+    "n_predictions": 134,
+    "uncertainty": 0.684170754779297
+  },
+  "SROIE-X51005705760": {
+    "mean_confidence": 0.24667134349713,
+    "n_predictions": 288,
+    "uncertainty": 0.7533286565028701
+  },
+  "SROIE-X51005705804": {
+    "mean_confidence": 0.28997729106330566,
+    "n_predictions": 233,
+    "uncertainty": 0.7100227089366944
+  },
+  "SROIE-X51005711401": {
+    "mean_confidence": 0.32082620076192864,
+    "n_predictions": 145,
+    "uncertainty": 0.6791737992380713
+  },
+  "SROIE-X51005711403": {
+    "mean_confidence": 0.29743691932526417,
+    "n_predictions": 160,
+    "uncertainty": 0.7025630806747358
+  },
+  "SROIE-X51005711404": {
+    "mean_confidence": 0.31738899028766276,
+    "n_predictions": 149,
+    "uncertainty": 0.6826110097123372
+  },
+  "SROIE-X51005711441": {
+    "mean_confidence": 0.30048945463102333,
+    "n_predictions": 157,
+    "uncertainty": 0.6995105453689767
+  },
+  "SROIE-X51005711442": {
+    "mean_confidence": 0.3382796650859628,
+    "n_predictions": 139,
+    "uncertainty": 0.6617203349140373
+  },
+  "SROIE-X51005711445": {
+    "mean_confidence": 0.3103837359696627,
+    "n_predictions": 155,
+    "uncertainty": 0.6896162640303374
+  },
+  "SROIE-X51005711447": {
+    "mean_confidence": 0.3073495837066927,
+    "n_predictions": 148,
+    "uncertainty": 0.6926504162933074
+  },
+  "SROIE-X51005711451": {
+    "mean_confidence": 0.2957720928054476,
+    "n_predictions": 151,
+    "uncertainty": 0.7042279071945524
+  },
+  "SROIE-X51005711452": {
+    "mean_confidence": 0.3681876902007545,
+    "n_predictions": 99,
+    "uncertainty": 0.6318123097992455
+  },
+  "SROIE-X51005711453": {
+    "mean_confidence": 0.27667711500635767,
+    "n_predictions": 127,
+    "uncertainty": 0.7233228849936424
+  },
+  "SROIE-X51005711454": {
+    "mean_confidence": 0.3706492364924765,
+    "n_predictions": 133,
+    "uncertainty": 0.6293507635075235
+  },
+  "SROIE-X51005711456": {
+    "mean_confidence": 0.3902778045467839,
+    "n_predictions": 154,
+    "uncertainty": 0.6097221954532162
+  },
+  "SROIE-X51005712017": {
+    "mean_confidence": 0.2665615039015258,
+    "n_predictions": 108,
+    "uncertainty": 0.7334384960984742
+  },
+  "SROIE-X51005712021": {
+    "mean_confidence": 0.31696459487494494,
+    "n_predictions": 135,
+    "uncertainty": 0.6830354051250551
+  },
+  "SROIE-X51005712038": {
+    "mean_confidence": 0.32297268657513506,
+    "n_predictions": 164,
+    "uncertainty": 0.677027313424865
+  },
+  "SROIE-X51005712039": {
+    "mean_confidence": 0.4254216885230705,
+    "n_predictions": 102,
+    "uncertainty": 0.5745783114769295
+  },
+  "SROIE-X51005715010": {
+    "mean_confidence": 0.3208591312680754,
+    "n_predictions": 124,
+    "uncertainty": 0.6791408687319246
+  },
+  "SROIE-X51005715451": {
+    "mean_confidence": 0.18642384888380206,
+    "n_predictions": 266,
+    "uncertainty": 0.813576151116198
+  },
+  "SROIE-X51005715456": {
+    "mean_confidence": 0.35617641231981834,
+    "n_predictions": 173,
+    "uncertainty": 0.6438235876801817
+  },
+  "SROIE-X51005717526": {
+    "mean_confidence": 0.2910006757494863,
+    "n_predictions": 107,
+    "uncertainty": 0.7089993242505137
+  },
+  "SROIE-X51005719814": {
+    "mean_confidence": 0.27867526268256765,
+    "n_predictions": 209,
+    "uncertainty": 0.7213247373174323
+  },
+  "SROIE-X51005719856": {
+    "mean_confidence": 0.38493646651403896,
+    "n_predictions": 109,
+    "uncertainty": 0.6150635334859611
+  },
+  "SROIE-X51005719864": {
+    "mean_confidence": 0.2623740979444867,
+    "n_predictions": 183,
+    "uncertainty": 0.7376259020555134
+  },
+  "SROIE-X51005719873": {
+    "mean_confidence": 0.3607751881092332,
+    "n_predictions": 131,
+    "uncertainty": 0.6392248118907669
+  },
+  "SROIE-X51005719874": {
+    "mean_confidence": 0.2438555067897705,
+    "n_predictions": 121,
+    "uncertainty": 0.7561444932102295
+  },
+  "SROIE-X51005719882": {
+    "mean_confidence": 0.22584181177941426,
+    "n_predictions": 142,
+    "uncertainty": 0.7741581882205857
+  },
+  "SROIE-X51005719883": {
+    "mean_confidence": 0.21220974258791941,
+    "n_predictions": 130,
+    "uncertainty": 0.7877902574120805
+  },
+  "SROIE-X51005719886": {
+    "mean_confidence": 0.2932930489699555,
+    "n_predictions": 117,
+    "uncertainty": 0.7067069510300446
+  },
+  "SROIE-X51005719893": {
+    "mean_confidence": 0.24645752439243815,
+    "n_predictions": 177,
+    "uncertainty": 0.7535424756075618
+  },
+  "SROIE-X51005719896": {
+    "mean_confidence": 0.25718415055063465,
+    "n_predictions": 155,
+    "uncertainty": 0.7428158494493653
+  },
+  "SROIE-X51005719899": {
+    "mean_confidence": 0.2973844594049717,
+    "n_predictions": 147,
+    "uncertainty": 0.7026155405950283
+  },
+  "SROIE-X51005719902": {
+    "mean_confidence": 0.2668011322575437,
+    "n_predictions": 177,
+    "uncertainty": 0.7331988677424564
+  },
+  "SROIE-X51005719904": {
+    "mean_confidence": 0.3072284072504512,
+    "n_predictions": 140,
+    "uncertainty": 0.6927715927495488
+  },
+  "SROIE-X51005719906": {
+    "mean_confidence": 0.29168803786872316,
+    "n_predictions": 139,
+    "uncertainty": 0.7083119621312768
+  },
+  "SROIE-X51005719912": {
+    "mean_confidence": 0.25398905342775036,
+    "n_predictions": 141,
+    "uncertainty": 0.7460109465722496
+  },
+  "SROIE-X51005719914": {
+    "mean_confidence": 0.3106450024777307,
+    "n_predictions": 234,
+    "uncertainty": 0.6893549975222693
+  },
+  "SROIE-X51005719917": {
+    "mean_confidence": 0.21657673556183,
+    "n_predictions": 256,
+    "uncertainty": 0.78342326443817
+  },
+  "SROIE-X51005722668": {
+    "mean_confidence": 0.37452481825042655,
+    "n_predictions": 162,
+    "uncertainty": 0.6254751817495734
+  },
+  "SROIE-X51005722699": {
+    "mean_confidence": 0.17876881202637862,
+    "n_predictions": 207,
+    "uncertainty": 0.8212311879736214
+  },
+  "SROIE-X51005724554": {
+    "mean_confidence": 0.33603315681621837,
+    "n_predictions": 185,
+    "uncertainty": 0.6639668431837816
+  },
+  "SROIE-X51005724621": {
+    "mean_confidence": 0.37543476799345876,
+    "n_predictions": 166,
+    "uncertainty": 0.6245652320065412
+  },
+  "SROIE-X51005724627": {
+    "mean_confidence": 0.34437749977223575,
+    "n_predictions": 192,
+    "uncertainty": 0.6556225002277642
+  },
+  "SROIE-X51005724629": {
+    "mean_confidence": 0.362676866292148,
+    "n_predictions": 185,
+    "uncertainty": 0.637323133707852
+  },
+  "SROIE-X51005741944": {
+    "mean_confidence": 0.2891968494696341,
+    "n_predictions": 166,
+    "uncertainty": 0.7108031505303659
+  },
+  "SROIE-X51005745183": {
+    "mean_confidence": 0.22794177388722026,
+    "n_predictions": 185,
+    "uncertainty": 0.7720582261127797
+  },
+  "SROIE-X51005745187": {
+    "mean_confidence": 0.2599084030503334,
+    "n_predictions": 229,
+    "uncertainty": 0.7400915969496666
+  },
+  "SROIE-X51005745188": {
+    "mean_confidence": 0.24296558416248615,
+    "n_predictions": 191,
+    "uncertainty": 0.7570344158375139
+  },
+  "SROIE-X51005745190": {
+    "mean_confidence": 0.293085681917277,
+    "n_predictions": 213,
+    "uncertainty": 0.706914318082723
+  },
+  "SROIE-X51005745214": {
+    "mean_confidence": 0.21264687971335788,
+    "n_predictions": 173,
+    "uncertainty": 0.7873531202866422
+  },
+  "SROIE-X51005745249": {
+    "mean_confidence": 0.22731369348220165,
+    "n_predictions": 164,
+    "uncertainty": 0.7726863065177983
+  },
+  "SROIE-X51005745296": {
+    "mean_confidence": 0.4613588168096494,
+    "n_predictions": 123,
+    "uncertainty": 0.5386411831903506
+  },
+  "SROIE-X51005746140": {
+    "mean_confidence": 0.21462671832104616,
+    "n_predictions": 218,
+    "uncertainty": 0.7853732816789538
+  },
+  "SROIE-X51005749895": {
+    "mean_confidence": 0.22939552776369965,
+    "n_predictions": 256,
+    "uncertainty": 0.7706044722363004
+  },
+  "SROIE-X51005749905": {
+    "mean_confidence": 0.2665838429097148,
+    "n_predictions": 181,
+    "uncertainty": 0.7334161570902852
+  },
+  "SROIE-X51005749912": {
+    "mean_confidence": 0.2401102903332812,
+    "n_predictions": 193,
+    "uncertainty": 0.7598897096667188
+  },
+  "SROIE-X51005757199": {
+    "mean_confidence": 0.23415512474700031,
+    "n_predictions": 192,
+    "uncertainty": 0.7658448752529997
+  },
+  "SROIE-X51005757235": {
+    "mean_confidence": 0.4046191281602517,
+    "n_predictions": 102,
+    "uncertainty": 0.5953808718397483
+  },
+  "SROIE-X51005757243": {
+    "mean_confidence": 0.23118392455068473,
+    "n_predictions": 196,
+    "uncertainty": 0.7688160754493153
+  },
+  "SROIE-X51005757248": {
+    "mean_confidence": 0.4328363395360266,
+    "n_predictions": 116,
+    "uncertainty": 0.5671636604639734
+  },
+  "SROIE-X51005757273": {
+    "mean_confidence": 0.22015695338061936,
+    "n_predictions": 148,
+    "uncertainty": 0.7798430466193806
+  },
+  "SROIE-X51005757286": {
+    "mean_confidence": 0.3507163882410775,
+    "n_predictions": 108,
+    "uncertainty": 0.6492836117589225
+  },
+  "SROIE-X51005757290": {
+    "mean_confidence": 0.2440532157593902,
+    "n_predictions": 188,
+    "uncertainty": 0.7559467842406098
+  },
+  "SROIE-X51005757294": {
+    "mean_confidence": 0.2169943594905947,
+    "n_predictions": 154,
+    "uncertainty": 0.7830056405094052
+  },
+  "SROIE-X51005757323": {
+    "mean_confidence": 0.19357972060963852,
+    "n_predictions": 219,
+    "uncertainty": 0.8064202793903614
+  },
+  "SROIE-X51005757324": {
+    "mean_confidence": 0.2554055880286596,
+    "n_predictions": 159,
+    "uncertainty": 0.7445944119713404
+  },
+  "SROIE-X51005757346": {
+    "mean_confidence": 0.22883668250168662,
+    "n_predictions": 166,
+    "uncertainty": 0.7711633174983133
+  },
+  "SROIE-X51005757349": {
+    "mean_confidence": 0.33113330749098124,
+    "n_predictions": 131,
+    "uncertainty": 0.6688666925090188
+  },
+  "SROIE-X51005757351": {
+    "mean_confidence": 0.22783751142344305,
+    "n_predictions": 175,
+    "uncertainty": 0.772162488576557
+  },
+  "SROIE-X51005757353": {
+    "mean_confidence": 0.2518755243010613,
+    "n_predictions": 181,
+    "uncertainty": 0.7481244756989387
+  },
+  "SROIE-X51005763940": {
+    "mean_confidence": 0.3167900030212608,
+    "n_predictions": 142,
+    "uncertainty": 0.6832099969787392
+  },
+  "SROIE-X51005806678": {
+    "mean_confidence": 0.25969037177555004,
+    "n_predictions": 174,
+    "uncertainty": 0.7403096282244499
+  },
+  "SROIE-X51005806679": {
+    "mean_confidence": 0.34054727684308733,
+    "n_predictions": 281,
+    "uncertainty": 0.6594527231569127
+  },
+  "SROIE-X51005806685": {
+    "mean_confidence": 0.335360796223362,
+    "n_predictions": 143,
+    "uncertainty": 0.664639203776638
+  },
+  "SROIE-X51005806698": {
+    "mean_confidence": 0.3787189731788304,
+    "n_predictions": 135,
+    "uncertainty": 0.6212810268211696
+  },
+  "SROIE-X51005806703": {
+    "mean_confidence": 0.2761910705171801,
+    "n_predictions": 270,
+    "uncertainty": 0.7238089294828198
+  },
+  "SROIE-X51005806716": {
+    "mean_confidence": 0.3124578525201373,
+    "n_predictions": 168,
+    "uncertainty": 0.6875421474798626
+  },
+  "SROIE-X51005889296": {
+    "mean_confidence": 0.2639705679188205,
+    "n_predictions": 151,
+    "uncertainty": 0.7360294320811795
+  },
+  "SROIE-X51006008057": {
+    "mean_confidence": 0.3833768408745527,
+    "n_predictions": 180,
+    "uncertainty": 0.6166231591254473
+  },
+  "SROIE-X51006008074": {
+    "mean_confidence": 0.3648679407050639,
+    "n_predictions": 163,
+    "uncertainty": 0.6351320592949361
+  },
+  "SROIE-X51006008086": {
+    "mean_confidence": 0.22996534525861476,
+    "n_predictions": 222,
+    "uncertainty": 0.7700346547413852
+  },
+  "SROIE-X51006008089": {
+    "mean_confidence": 0.2616622932810099,
+    "n_predictions": 235,
+    "uncertainty": 0.7383377067189901
+  },
+  "SROIE-X51006008091": {
+    "mean_confidence": 0.2533574600013033,
+    "n_predictions": 186,
+    "uncertainty": 0.7466425399986967
+  },
+  "SROIE-X51006008095": {
+    "mean_confidence": 0.27666142766356916,
+    "n_predictions": 133,
+    "uncertainty": 0.7233385723364308
+  },
+  "SROIE-X51006008197": {
+    "mean_confidence": 0.2815456592437366,
+    "n_predictions": 92,
+    "uncertainty": 0.7184543407562634
+  },
+  "SROIE-X51006311758": {
+    "mean_confidence": 0.3116506319109005,
+    "n_predictions": 194,
+    "uncertainty": 0.6883493680890995
+  },
+  "SROIE-X51006311767": {
+    "mean_confidence": 0.2980813334337794,
+    "n_predictions": 195,
+    "uncertainty": 0.7019186665662206
+  },
+  "SROIE-X51006311779": {
+    "mean_confidence": 0.2629410784725033,
+    "n_predictions": 167,
+    "uncertainty": 0.7370589215274967
+  },
+  "SROIE-X51006311780": {
+    "mean_confidence": 0.2577446904480457,
+    "n_predictions": 250,
+    "uncertainty": 0.7422553095519543
+  },
+  "SROIE-X51006327976": {
+    "mean_confidence": 0.262856179654672,
+    "n_predictions": 202,
+    "uncertainty": 0.737143820345328
+  },
+  "SROIE-X51006327978": {
+    "mean_confidence": 0.32547775743329255,
+    "n_predictions": 177,
+    "uncertainty": 0.6745222425667075
+  },
+  "SROIE-X51006328913": {
+    "mean_confidence": 0.23693780414251192,
+    "n_predictions": 183,
+    "uncertainty": 0.7630621958574881
+  },
+  "SROIE-X51006328919": {
+    "mean_confidence": 0.19475605853949673,
+    "n_predictions": 160,
+    "uncertainty": 0.8052439414605033
+  },
+  "SROIE-X51006328920": {
+    "mean_confidence": 0.199116337368158,
+    "n_predictions": 157,
+    "uncertainty": 0.800883662631842
+  },
+  "SROIE-X51006329395": {
+    "mean_confidence": 0.1929020838060203,
+    "n_predictions": 166,
+    "uncertainty": 0.8070979161939797
+  },
+  "SROIE-X51006329399": {
+    "mean_confidence": 0.3083541820243258,
+    "n_predictions": 174,
+    "uncertainty": 0.6916458179756741
+  },
+  "SROIE-X51006329402": {
+    "mean_confidence": 0.12694813053526305,
+    "n_predictions": 303,
+    "uncertainty": 0.8730518694647369
+  },
+  "SROIE-X51006332575": {
+    "mean_confidence": 0.35985826412215827,
+    "n_predictions": 120,
+    "uncertainty": 0.6401417358778417
+  },
+  "SROIE-X51006332649": {
+    "mean_confidence": 0.263558704396568,
+    "n_predictions": 197,
+    "uncertainty": 0.7364412956034321
+  },
+  "SROIE-X51006334699": {
+    "mean_confidence": 0.267880812027975,
+    "n_predictions": 158,
+    "uncertainty": 0.732119187972025
+  },
+  "SROIE-X51006334741": {
+    "mean_confidence": 0.2515714490520103,
+    "n_predictions": 175,
+    "uncertainty": 0.7484285509479898
+  },
+  "SROIE-X51006334926": {
+    "mean_confidence": 0.2569781822458535,
+    "n_predictions": 143,
+    "uncertainty": 0.7430218177541466
+  },
+  "SROIE-X51006335314": {
+    "mean_confidence": 0.2424667293265667,
+    "n_predictions": 218,
+    "uncertainty": 0.7575332706734332
+  },
+  "SROIE-X51006335547": {
+    "mean_confidence": 0.22400060930215804,
+    "n_predictions": 152,
+    "uncertainty": 0.775999390697842
+  },
+  "SROIE-X51006335552": {
+    "mean_confidence": 0.30224432577157306,
+    "n_predictions": 315,
+    "uncertainty": 0.697755674228427
+  },
+  "SROIE-X51006349086": {
+    "mean_confidence": 0.3562021813012267,
+    "n_predictions": 95,
+    "uncertainty": 0.6437978186987733
+  },
+  "SROIE-X51006350750": {
+    "mean_confidence": 0.27221819017320237,
+    "n_predictions": 141,
+    "uncertainty": 0.7277818098267976
+  },
+  "SROIE-X51006350763": {
+    "mean_confidence": 0.3635173440156948,
+    "n_predictions": 105,
+    "uncertainty": 0.6364826559843052
+  },
+  "SROIE-X51006387740": {
+    "mean_confidence": 0.27009799705292475,
+    "n_predictions": 209,
+    "uncertainty": 0.7299020029470753
+  },
+  "SROIE-X51006387812": {
+    "mean_confidence": 0.297976252185463,
+    "n_predictions": 198,
+    "uncertainty": 0.702023747814537
+  },
+  "SROIE-X51006387813": {
+    "mean_confidence": 0.23417486425944797,
+    "n_predictions": 278,
+    "uncertainty": 0.765825135740552
+  },
+  "SROIE-X51006387847": {
+    "mean_confidence": 0.3181676957934241,
+    "n_predictions": 157,
+    "uncertainty": 0.6818323042065759
+  },
+  "SROIE-X51006387850": {
+    "mean_confidence": 0.22785356336455678,
+    "n_predictions": 194,
+    "uncertainty": 0.7721464366354432
+  },
+  "SROIE-X51006387932": {
+    "mean_confidence": 0.2048086413904746,
+    "n_predictions": 214,
+    "uncertainty": 0.7951913586095254
+  },
+  "SROIE-X51006387951": {
+    "mean_confidence": 0.2966318901061364,
+    "n_predictions": 115,
+    "uncertainty": 0.7033681098938636
+  },
+  "SROIE-X51006387953": {
+    "mean_confidence": 0.2968663473455411,
+    "n_predictions": 106,
+    "uncertainty": 0.7031336526544589
+  },
+  "SROIE-X51006387971": {
+    "mean_confidence": 0.2471113586423281,
+    "n_predictions": 149,
+    "uncertainty": 0.7528886413576719
+  },
+  "SROIE-X51006388044": {
+    "mean_confidence": 0.20084766047791794,
+    "n_predictions": 182,
+    "uncertainty": 0.7991523395220821
+  },
+  "SROIE-X51006388064": {
+    "mean_confidence": 0.25547685187074887,
+    "n_predictions": 206,
+    "uncertainty": 0.7445231481292511
+  },
+  "SROIE-X51006388065": {
+    "mean_confidence": 0.17706826220881317,
+    "n_predictions": 153,
+    "uncertainty": 0.8229317377911869
+  },
+  "SROIE-X51006388066": {
+    "mean_confidence": 0.21663374144368427,
+    "n_predictions": 242,
+    "uncertainty": 0.7833662585563157
+  },
+  "SROIE-X51006388069": {
+    "mean_confidence": 0.2230567064814335,
+    "n_predictions": 228,
+    "uncertainty": 0.7769432935185665
+  },
+  "SROIE-X51006388082": {
+    "mean_confidence": 0.21410946030090883,
+    "n_predictions": 189,
+    "uncertainty": 0.7858905396990912
+  },
+  "SROIE-X51006389888": {
+    "mean_confidence": 0.38884199686994975,
+    "n_predictions": 121,
+    "uncertainty": 0.6111580031300503
+  },
+  "SROIE-X51006389893": {
+    "mean_confidence": 0.24466758230098073,
+    "n_predictions": 139,
+    "uncertainty": 0.7553324176990193
+  },
+  "SROIE-X51006389963": {
+    "mean_confidence": 0.39563584881834685,
+    "n_predictions": 220,
+    "uncertainty": 0.6043641511816531
+  },
+  "SROIE-X51006392122": {
+    "mean_confidence": 0.15838561612897767,
+    "n_predictions": 260,
+    "uncertainty": 0.8416143838710224
+  },
+  "SROIE-X51006392273": {
+    "mean_confidence": 0.18915568264155405,
+    "n_predictions": 203,
+    "uncertainty": 0.810844317358446
+  },
+  "SROIE-X51006392299": {
+    "mean_confidence": 0.24093792870145486,
+    "n_predictions": 173,
+    "uncertainty": 0.7590620712985452
+  },
+  "SROIE-X51006392313": {
+    "mean_confidence": 0.2743979648876827,
+    "n_predictions": 206,
+    "uncertainty": 0.7256020351123174
+  },
+  "SROIE-X51006393376": {
+    "mean_confidence": 0.24524874463308566,
+    "n_predictions": 101,
+    "uncertainty": 0.7547512553669143
+  },
+  "SROIE-X51006393377": {
+    "mean_confidence": 0.2951126689751914,
+    "n_predictions": 172,
+    "uncertainty": 0.7048873310248086
+  },
+  "SROIE-X51006401723": {
+    "mean_confidence": 0.271329689100839,
+    "n_predictions": 164,
+    "uncertainty": 0.728670310899161
+  },
+  "SROIE-X51006401836": {
+    "mean_confidence": 0.18696985701011998,
+    "n_predictions": 214,
+    "uncertainty": 0.8130301429898801
+  },
+  "SROIE-X51006401869": {
+    "mean_confidence": 0.21104121801973377,
+    "n_predictions": 181,
+    "uncertainty": 0.7889587819802663
+  },
+  "SROIE-X51006401978": {
+    "mean_confidence": 0.1800168616298054,
+    "n_predictions": 182,
+    "uncertainty": 0.8199831383701945
+  },
+  "SROIE-X51006414392": {
+    "mean_confidence": 0.2807656433537353,
+    "n_predictions": 179,
+    "uncertainty": 0.7192343566462647
+  },
+  "SROIE-X51006414394": {
+    "mean_confidence": 0.29335784647783797,
+    "n_predictions": 241,
+    "uncertainty": 0.7066421535221621
+  },
+  "SROIE-X51006414429": {
+    "mean_confidence": 0.3121030988022685,
+    "n_predictions": 125,
+    "uncertainty": 0.6878969011977315
+  },
+  "SROIE-X51006414431": {
+    "mean_confidence": 0.3088671645200854,
+    "n_predictions": 109,
+    "uncertainty": 0.6911328354799147
+  },
+  "SROIE-X51006414470": {
+    "mean_confidence": 0.2468348407117581,
+    "n_predictions": 162,
+    "uncertainty": 0.7531651592882419
+  },
+  "SROIE-X51006414483": {
+    "mean_confidence": 0.25613012494818294,
+    "n_predictions": 162,
+    "uncertainty": 0.7438698750518171
+  },
+  "SROIE-X51006414485": {
+    "mean_confidence": 0.3135071074560521,
+    "n_predictions": 126,
+    "uncertainty": 0.686492892543948
+  },
+  "SROIE-X51006414519": {
+    "mean_confidence": 0.25069589349152765,
+    "n_predictions": 226,
+    "uncertainty": 0.7493041065084723
+  },
+  "SROIE-X51006414533": {
+    "mean_confidence": 0.3100036056601398,
+    "n_predictions": 84,
+    "uncertainty": 0.6899963943398602
+  },
+  "SROIE-X51006414599": {
+    "mean_confidence": 0.32446151607664964,
+    "n_predictions": 189,
+    "uncertainty": 0.6755384839233504
+  },
+  "SROIE-X51006414631": {
+    "mean_confidence": 0.32822185855615754,
+    "n_predictions": 145,
+    "uncertainty": 0.6717781414438424
+  },
+  "SROIE-X51006414633": {
+    "mean_confidence": 0.31004871778628407,
+    "n_predictions": 136,
+    "uncertainty": 0.6899512822137159
+  },
+  "SROIE-X51006414636": {
+    "mean_confidence": 0.25837911953459736,
+    "n_predictions": 162,
+    "uncertainty": 0.7416208804654026
+  },
+  "SROIE-X51006414638": {
+    "mean_confidence": 0.3124564676593077,
+    "n_predictions": 196,
+    "uncertainty": 0.6875435323406923
+  },
+  "SROIE-X51006414671": {
+    "mean_confidence": 0.34047381029318585,
+    "n_predictions": 147,
+    "uncertainty": 0.6595261897068141
+  },
+  "SROIE-X51006414674": {
+    "mean_confidence": 0.23640549658759408,
+    "n_predictions": 292,
+    "uncertainty": 0.7635945034124059
+  },
+  "SROIE-X51006414675": {
+    "mean_confidence": 0.22557587095904758,
+    "n_predictions": 321,
+    "uncertainty": 0.7744241290409524
+  },
+  "SROIE-X51006414677": {
+    "mean_confidence": 0.25319905354552075,
+    "n_predictions": 219,
+    "uncertainty": 0.7468009464544793
+  },
+  "SROIE-X51006414679": {
+    "mean_confidence": 0.3104754809718875,
+    "n_predictions": 126,
+    "uncertainty": 0.6895245190281125
+  },
+  "SROIE-X51006414680": {
+    "mean_confidence": 0.3353582148933235,
+    "n_predictions": 136,
+    "uncertainty": 0.6646417851066765
+  },
+  "SROIE-X51006414700": {
+    "mean_confidence": 0.3375231022540255,
+    "n_predictions": 149,
+    "uncertainty": 0.6624768977459745
+  },
+  "SROIE-X51006414703": {
+    "mean_confidence": 0.4348700576676772,
+    "n_predictions": 169,
+    "uncertainty": 0.5651299423323228
+  },
+  "SROIE-X51006414711": {
+    "mean_confidence": 0.1929838885141202,
+    "n_predictions": 373,
+    "uncertainty": 0.8070161114858798
+  },
+  "SROIE-X51006414712": {
+    "mean_confidence": 0.2078324659121341,
+    "n_predictions": 401,
+    "uncertainty": 0.7921675340878659
+  },
+  "SROIE-X51006414713": {
+    "mean_confidence": 0.2972638806564032,
+    "n_predictions": 308,
+    "uncertainty": 0.7027361193435968
+  },
+  "SROIE-X51006414718": {
+    "mean_confidence": 0.36713913797318715,
+    "n_predictions": 136,
+    "uncertainty": 0.6328608620268128
+  },
+  "SROIE-X51006414719": {
+    "mean_confidence": 0.3516417098457389,
+    "n_predictions": 132,
+    "uncertainty": 0.648358290154261
+  },
+  "SROIE-X51006414720": {
+    "mean_confidence": 0.29814272870809383,
+    "n_predictions": 164,
+    "uncertainty": 0.7018572712919062
+  },
+  "SROIE-X51006414721": {
+    "mean_confidence": 0.24404125074472496,
+    "n_predictions": 306,
+    "uncertainty": 0.7559587492552751
+  },
+  "SROIE-X51006414733": {
+    "mean_confidence": 0.4561597655704322,
+    "n_predictions": 242,
+    "uncertainty": 0.5438402344295679
+  },
+  "SROIE-X51006441473": {
+    "mean_confidence": 0.3176175948103954,
+    "n_predictions": 145,
+    "uncertainty": 0.6823824051896046
+  },
+  "SROIE-X51006441474": {
+    "mean_confidence": 0.3276697259827225,
+    "n_predictions": 134,
+    "uncertainty": 0.6723302740172775
+  },
+  "SROIE-X51006466055": {
+    "mean_confidence": 0.2654749803788821,
+    "n_predictions": 161,
+    "uncertainty": 0.7345250196211179
+  },
+  "SROIE-X51006466056": {
+    "mean_confidence": 0.3571591755893353,
+    "n_predictions": 151,
+    "uncertainty": 0.6428408244106647
+  },
+  "SROIE-X51006466062": {
+    "mean_confidence": 0.2802381911041105,
+    "n_predictions": 102,
+    "uncertainty": 0.7197618088958895
+  },
+  "SROIE-X51006466065": {
+    "mean_confidence": 0.2535840213412837,
+    "n_predictions": 147,
+    "uncertainty": 0.7464159786587163
+  },
+  "SROIE-X51006466066": {
+    "mean_confidence": 0.32800515978034217,
+    "n_predictions": 182,
+    "uncertainty": 0.6719948402196578
+  },
+  "SROIE-X51006466778": {
+    "mean_confidence": 0.31836495282394545,
+    "n_predictions": 77,
+    "uncertainty": 0.6816350471760546
+  },
+  "SROIE-X51006502529": {
+    "mean_confidence": 0.31220133486643153,
+    "n_predictions": 106,
+    "uncertainty": 0.6877986651335685
+  },
+  "SROIE-X51006502531": {
+    "mean_confidence": 0.3092632155898398,
+    "n_predictions": 113,
+    "uncertainty": 0.6907367844101602
+  },
+  "SROIE-X51006502533": {
+    "mean_confidence": 0.28044703631552265,
+    "n_predictions": 136,
+    "uncertainty": 0.7195529636844773
+  },
+  "SROIE-X51006554833": {
+    "mean_confidence": 0.3442991400671589,
+    "n_predictions": 143,
+    "uncertainty": 0.6557008599328411
+  },
+  "SROIE-X51006555072": {
+    "mean_confidence": 0.22536675780471685,
+    "n_predictions": 138,
+    "uncertainty": 0.7746332421952832
+  },
+  "SROIE-X51006555125": {
+    "mean_confidence": 0.24207888991571963,
+    "n_predictions": 100,
+    "uncertainty": 0.7579211100842804
+  },
+  "SROIE-X51006555570": {
+    "mean_confidence": 0.2885410802491821,
+    "n_predictions": 211,
+    "uncertainty": 0.7114589197508179
+  },
+  "SROIE-X51006555780": {
+    "mean_confidence": 0.2024448363516679,
+    "n_predictions": 243,
+    "uncertainty": 0.7975551636483321
+  },
+  "SROIE-X51006555784": {
+    "mean_confidence": 0.24559634984775106,
+    "n_predictions": 199,
+    "uncertainty": 0.754403650152249
+  },
+  "SROIE-X51006555806": {
+    "mean_confidence": 0.22073111210106744,
+    "n_predictions": 253,
+    "uncertainty": 0.7792688878989326
+  },
+  "SROIE-X51006555814": {
+    "mean_confidence": 0.22006837922547545,
+    "n_predictions": 280,
+    "uncertainty": 0.7799316207745246
+  },
+  "SROIE-X51006555817": {
+    "mean_confidence": 0.20155499018941203,
+    "n_predictions": 263,
+    "uncertainty": 0.798445009810588
+  },
+  "SROIE-X51006555818": {
+    "mean_confidence": 0.21818844588207348,
+    "n_predictions": 294,
+    "uncertainty": 0.7818115541179265
+  },
+  "SROIE-X51006556591": {
+    "mean_confidence": 0.22209713435573977,
+    "n_predictions": 236,
+    "uncertainty": 0.7779028656442603
+  },
+  "SROIE-X51006556596": {
+    "mean_confidence": 0.20521420921978292,
+    "n_predictions": 245,
+    "uncertainty": 0.794785790780217
+  },
+  "SROIE-X51006556604": {
+    "mean_confidence": 0.24293853780826585,
+    "n_predictions": 228,
+    "uncertainty": 0.7570614621917342
+  },
+  "SROIE-X51006556646": {
+    "mean_confidence": 0.2092942079611528,
+    "n_predictions": 294,
+    "uncertainty": 0.7907057920388472
+  },
+  "SROIE-X51006556650": {
+    "mean_confidence": 0.23877749700518527,
+    "n_predictions": 231,
+    "uncertainty": 0.7612225029948148
+  },
+  "SROIE-X51006556656": {
+    "mean_confidence": 0.23131709193977518,
+    "n_predictions": 257,
+    "uncertainty": 0.7686829080602249
+  },
+  "SROIE-X51006556726": {
+    "mean_confidence": 0.2492958860452838,
+    "n_predictions": 196,
+    "uncertainty": 0.7507041139547161
+  },
+  "SROIE-X51006556730": {
+    "mean_confidence": 0.2492630700915565,
+    "n_predictions": 153,
+    "uncertainty": 0.7507369299084435
+  },
+  "SROIE-X51006556732": {
+    "mean_confidence": 0.2248305548379701,
+    "n_predictions": 211,
+    "uncertainty": 0.7751694451620299
+  },
+  "SROIE-X51006556738": {
+    "mean_confidence": 0.2523685932599817,
+    "n_predictions": 258,
+    "uncertainty": 0.7476314067400183
+  },
+  "SROIE-X51006556815": {
+    "mean_confidence": 0.21978572752699255,
+    "n_predictions": 250,
+    "uncertainty": 0.7802142724730075
+  },
+  "SROIE-X51006556818": {
+    "mean_confidence": 0.22420733460786801,
+    "n_predictions": 262,
+    "uncertainty": 0.775792665392132
+  },
+  "SROIE-X51006556823": {
+    "mean_confidence": 0.22825609858079654,
+    "n_predictions": 205,
+    "uncertainty": 0.7717439014192035
+  },
+  "SROIE-X51006556824": {
+    "mean_confidence": 0.2289769760146737,
+    "n_predictions": 250,
+    "uncertainty": 0.7710230239853263
+  },
+  "SROIE-X51006556825": {
+    "mean_confidence": 0.24974431366503694,
+    "n_predictions": 197,
+    "uncertainty": 0.7502556863349631
+  },
+  "SROIE-X51006556828": {
+    "mean_confidence": 0.23381176214251254,
+    "n_predictions": 270,
+    "uncertainty": 0.7661882378574875
+  },
+  "SROIE-X51006556830": {
+    "mean_confidence": 0.33327179471538826,
+    "n_predictions": 165,
+    "uncertainty": 0.6667282052846117
+  },
+  "SROIE-X51006556831": {
+    "mean_confidence": 0.35357776773162186,
+    "n_predictions": 156,
+    "uncertainty": 0.6464222322683781
+  },
+  "SROIE-X51006556838": {
+    "mean_confidence": 0.2360997485060595,
+    "n_predictions": 234,
+    "uncertainty": 0.7639002514939405
+  },
+  "SROIE-X51006556839": {
+    "mean_confidence": 0.2213746827181386,
+    "n_predictions": 261,
+    "uncertainty": 0.7786253172818614
+  },
+  "SROIE-X51006556840": {
+    "mean_confidence": 0.20768330821969597,
+    "n_predictions": 258,
+    "uncertainty": 0.7923166917803041
+  },
+  "SROIE-X51006556841": {
+    "mean_confidence": 0.20611879631040955,
+    "n_predictions": 254,
+    "uncertainty": 0.7938812036895905
+  },
+  "SROIE-X51006556852": {
+    "mean_confidence": 0.2370287811901735,
+    "n_predictions": 284,
+    "uncertainty": 0.7629712188098265
+  },
+  "SROIE-X51006556861": {
+    "mean_confidence": 0.22409050870366495,
+    "n_predictions": 221,
+    "uncertainty": 0.775909491296335
+  },
+  "SROIE-X51006557117": {
+    "mean_confidence": 0.23252603066194913,
+    "n_predictions": 272,
+    "uncertainty": 0.7674739693380509
+  },
+  "SROIE-X51006557119": {
+    "mean_confidence": 0.244551288551436,
+    "n_predictions": 195,
+    "uncertainty": 0.755448711448564
+  },
+  "SROIE-X51006557161": {
+    "mean_confidence": 0.23764057348507944,
+    "n_predictions": 218,
+    "uncertainty": 0.7623594265149205
+  },
+  "SROIE-X51006557164": {
+    "mean_confidence": 0.23260415656236458,
+    "n_predictions": 255,
+    "uncertainty": 0.7673958434376354
+  },
+  "SROIE-X51006557168": {
+    "mean_confidence": 0.21854969325140983,
+    "n_predictions": 259,
+    "uncertainty": 0.7814503067485902
+  },
+  "SROIE-X51006557170": {
+    "mean_confidence": 0.2556057161835824,
+    "n_predictions": 187,
+    "uncertainty": 0.7443942838164176
+  },
+  "SROIE-X51006557178": {
+    "mean_confidence": 0.23930771598601144,
+    "n_predictions": 213,
+    "uncertainty": 0.7606922840139886
+  },
+  "SROIE-X51006557179": {
+    "mean_confidence": 0.23743698059828305,
+    "n_predictions": 196,
+    "uncertainty": 0.762563019401717
+  },
+  "SROIE-X51006557184": {
+    "mean_confidence": 0.23158368885611433,
+    "n_predictions": 237,
+    "uncertainty": 0.7684163111438856
+  },
+  "SROIE-X51006557185": {
+    "mean_confidence": 0.21652263518865708,
+    "n_predictions": 286,
+    "uncertainty": 0.7834773648113429
+  },
+  "SROIE-X51006557188": {
+    "mean_confidence": 0.2310917816827433,
+    "n_predictions": 228,
+    "uncertainty": 0.7689082183172566
+  },
+  "SROIE-X51006557193": {
+    "mean_confidence": 0.21856381411207954,
+    "n_predictions": 247,
+    "uncertainty": 0.7814361858879204
+  },
+  "SROIE-X51006557195": {
+    "mean_confidence": 0.23686617011930244,
+    "n_predictions": 272,
+    "uncertainty": 0.7631338298806976
+  },
+  "SROIE-X51006557198": {
+    "mean_confidence": 0.239861078656824,
+    "n_predictions": 251,
+    "uncertainty": 0.760138921343176
+  },
+  "SROIE-X51006557199": {
+    "mean_confidence": 0.21830953876782194,
+    "n_predictions": 269,
+    "uncertainty": 0.781690461232178
+  },
+  "SROIE-X51006557202": {
+    "mean_confidence": 0.23669450054876506,
+    "n_predictions": 196,
+    "uncertainty": 0.7633054994512349
+  },
+  "SROIE-X51006557210": {
+    "mean_confidence": 0.22328580475886625,
+    "n_predictions": 269,
+    "uncertainty": 0.7767141952411337
+  },
+  "SROIE-X51006557213": {
+    "mean_confidence": 0.23399744043126702,
+    "n_predictions": 212,
+    "uncertainty": 0.766002559568733
+  },
+  "SROIE-X51006557508": {
+    "mean_confidence": 0.24386023632025405,
+    "n_predictions": 248,
+    "uncertainty": 0.756139763679746
+  },
+  "SROIE-X51006619341": {
+    "mean_confidence": 0.2299266628992216,
+    "n_predictions": 157,
+    "uncertainty": 0.7700733371007784
+  },
+  "SROIE-X51006619343": {
+    "mean_confidence": 0.250133503041091,
+    "n_predictions": 174,
+    "uncertainty": 0.7498664969589091
+  },
+  "SROIE-X51006619496": {
+    "mean_confidence": 0.31274248365036866,
+    "n_predictions": 135,
+    "uncertainty": 0.6872575163496313
+  },
+  "SROIE-X51006619545": {
+    "mean_confidence": 0.2726621042609909,
+    "n_predictions": 279,
+    "uncertainty": 0.7273378957390091
+  },
+  "SROIE-X51006619550": {
+    "mean_confidence": 0.2688156688255408,
+    "n_predictions": 186,
+    "uncertainty": 0.7311843311744592
+  },
+  "SROIE-X51006619561": {
+    "mean_confidence": 0.3290961724120432,
+    "n_predictions": 167,
+    "uncertainty": 0.6709038275879569
+  },
+  "SROIE-X51006619563": {
+    "mean_confidence": 0.22564876035407738,
+    "n_predictions": 135,
+    "uncertainty": 0.7743512396459227
+  },
+  "SROIE-X51006619566": {
+    "mean_confidence": 0.24144159419476752,
+    "n_predictions": 127,
+    "uncertainty": 0.7585584058052325
+  },
+  "SROIE-X51006619694": {
+    "mean_confidence": 0.4240228685825555,
+    "n_predictions": 88,
+    "uncertainty": 0.5759771314174444
+  },
+  "SROIE-X51006619696": {
+    "mean_confidence": 0.19923268517346254,
+    "n_predictions": 140,
+    "uncertainty": 0.8007673148265375
+  },
+  "SROIE-X51006619697": {
+    "mean_confidence": 0.35134763098363064,
+    "n_predictions": 113,
+    "uncertainty": 0.6486523690163694
+  },
+  "SROIE-X51006619709": {
+    "mean_confidence": 0.3052408949997608,
+    "n_predictions": 202,
+    "uncertainty": 0.6947591050002392
+  },
+  "SROIE-X51006619758": {
+    "mean_confidence": 0.22832853285583601,
+    "n_predictions": 153,
+    "uncertainty": 0.771671467144164
+  },
+  "SROIE-X51006619765": {
+    "mean_confidence": 0.3013224266917709,
+    "n_predictions": 187,
+    "uncertainty": 0.6986775733082291
+  },
+  "SROIE-X51006619772": {
+    "mean_confidence": 0.34179611335007043,
+    "n_predictions": 130,
+    "uncertainty": 0.6582038866499296
+  },
+  "SROIE-X51006619777": {
+    "mean_confidence": 0.2559685491025448,
+    "n_predictions": 130,
+    "uncertainty": 0.7440314508974553
+  },
+  "SROIE-X51006619780": {
+    "mean_confidence": 0.33690478910544985,
+    "n_predictions": 95,
+    "uncertainty": 0.6630952108945501
+  },
+  "SROIE-X51006619783": {
+    "mean_confidence": 0.2558778933116368,
+    "n_predictions": 140,
+    "uncertainty": 0.7441221066883632
+  },
+  "SROIE-X51006619785": {
+    "mean_confidence": 0.2482527565516648,
+    "n_predictions": 256,
+    "uncertainty": 0.7517472434483352
+  },
+  "SROIE-X51006619854": {
+    "mean_confidence": 0.20519520251144624,
+    "n_predictions": 145,
+    "uncertainty": 0.7948047974885537
+  },
+  "SROIE-X51006619862": {
+    "mean_confidence": 0.21137095084474758,
+    "n_predictions": 153,
+    "uncertainty": 0.7886290491552524
+  },
+  "SROIE-X51006620161": {
+    "mean_confidence": 0.3038340983912349,
+    "n_predictions": 160,
+    "uncertainty": 0.6961659016087651
+  },
+  "SROIE-X51006620176": {
+    "mean_confidence": 0.22976745247500005,
+    "n_predictions": 153,
+    "uncertainty": 0.7702325475249999
+  },
+  "SROIE-X51006620181": {
+    "mean_confidence": 0.200072577568116,
+    "n_predictions": 162,
+    "uncertainty": 0.799927422431884
+  },
+  "SROIE-X51006620186": {
+    "mean_confidence": 0.323923654782231,
+    "n_predictions": 168,
+    "uncertainty": 0.6760763452177689
+  },
+  "SROIE-X51006620187": {
+    "mean_confidence": 0.3194257572815731,
+    "n_predictions": 164,
+    "uncertainty": 0.6805742427184269
+  },
+  "SROIE-X51006620189": {
+    "mean_confidence": 0.35379410883012624,
+    "n_predictions": 140,
+    "uncertainty": 0.6462058911698738
+  },
+  "SROIE-X51006620190": {
+    "mean_confidence": 0.22672456160865045,
+    "n_predictions": 165,
+    "uncertainty": 0.7732754383913496
+  },
+  "SROIE-X51006620191": {
+    "mean_confidence": 0.28094304250180724,
+    "n_predictions": 125,
+    "uncertainty": 0.7190569574981928
+  },
+  "SROIE-X51006620414": {
+    "mean_confidence": 0.34112952010204584,
+    "n_predictions": 156,
+    "uncertainty": 0.6588704798979541
+  },
+  "SROIE-X51006647932": {
+    "mean_confidence": 0.40033484952883763,
+    "n_predictions": 114,
+    "uncertainty": 0.5996651504711623
+  },
+  "SROIE-X51006679216": {
+    "mean_confidence": 0.3880626607217452,
+    "n_predictions": 147,
+    "uncertainty": 0.6119373392782548
+  },
+  "SROIE-X51006679222": {
+    "mean_confidence": 0.33367554963721585,
+    "n_predictions": 120,
+    "uncertainty": 0.6663244503627841
+  },
+  "SROIE-X51006713996": {
+    "mean_confidence": 0.20271342108872803,
+    "n_predictions": 220,
+    "uncertainty": 0.797286578911272
+  },
+  "SROIE-X51006714065": {
+    "mean_confidence": 0.2252146061464856,
+    "n_predictions": 207,
+    "uncertainty": 0.7747853938535144
+  },
+  "SROIE-X51006733494": {
+    "mean_confidence": 0.25606882375080225,
+    "n_predictions": 129,
+    "uncertainty": 0.7439311762491978
+  },
+  "SROIE-X51006828217": {
+    "mean_confidence": 0.23384012590354006,
+    "n_predictions": 141,
+    "uncertainty": 0.7661598740964599
+  },
+  "SROIE-X51006856981": {
+    "mean_confidence": 0.3234951425585206,
+    "n_predictions": 108,
+    "uncertainty": 0.6765048574414794
+  },
+  "SROIE-X51006857071": {
+    "mean_confidence": 0.3821368899882624,
+    "n_predictions": 95,
+    "uncertainty": 0.6178631100117375
+  },
+  "SROIE-X51006857265": {
+    "mean_confidence": 0.2902677827194788,
+    "n_predictions": 131,
+    "uncertainty": 0.7097322172805212
+  },
+  "SROIE-X51006857660": {
+    "mean_confidence": 0.2393531496323812,
+    "n_predictions": 268,
+    "uncertainty": 0.7606468503676188
+  },
+  "SROIE-X51006867435": {
+    "mean_confidence": 0.3102415205927141,
+    "n_predictions": 114,
+    "uncertainty": 0.689758479407286
+  },
+  "SROIE-X51006867436": {
+    "mean_confidence": 0.30665417893171093,
+    "n_predictions": 137,
+    "uncertainty": 0.693345821068289
+  },
+  "SROIE-X51006882603": {
+    "mean_confidence": 0.3773347535233542,
+    "n_predictions": 148,
+    "uncertainty": 0.6226652464766458
+  },
+  "SROIE-X51006912960": {
+    "mean_confidence": 0.3499333080206368,
+    "n_predictions": 111,
+    "uncertainty": 0.6500666919793632
+  },
+  "SROIE-X51006912972": {
+    "mean_confidence": 0.29263608234136235,
+    "n_predictions": 140,
+    "uncertainty": 0.7073639176586377
+  },
+  "SROIE-X51006912974": {
+    "mean_confidence": 0.2912586771460794,
+    "n_predictions": 161,
+    "uncertainty": 0.7087413228539206
+  },
+  "SROIE-X51006913007": {
+    "mean_confidence": 0.39832901515833596,
+    "n_predictions": 170,
+    "uncertainty": 0.601670984841664
+  },
+  "SROIE-X51006913019": {
+    "mean_confidence": 0.35080747820598923,
+    "n_predictions": 253,
+    "uncertainty": 0.6491925217940108
+  },
+  "SROIE-X51006913023": {
+    "mean_confidence": 0.2881894377577636,
+    "n_predictions": 162,
+    "uncertainty": 0.7118105622422364
+  },
+  "SROIE-X51006913024": {
+    "mean_confidence": 0.29626300000263,
+    "n_predictions": 153,
+    "uncertainty": 0.7037369999973699
+  },
+  "SROIE-X51006913030": {
+    "mean_confidence": 0.27272411613926495,
+    "n_predictions": 148,
+    "uncertainty": 0.727275883860735
+  },
+  "SROIE-X51006913031": {
+    "mean_confidence": 0.2879773543443619,
+    "n_predictions": 127,
+    "uncertainty": 0.7120226456556381
+  },
+  "SROIE-X51006913051": {
+    "mean_confidence": 0.3616000542267697,
+    "n_predictions": 162,
+    "uncertainty": 0.6383999457732303
+  },
+  "SROIE-X51006913054": {
+    "mean_confidence": 0.3011293223595874,
+    "n_predictions": 187,
+    "uncertainty": 0.6988706776404126
+  },
+  "SROIE-X51006913055": {
+    "mean_confidence": 0.3206811298577655,
+    "n_predictions": 169,
+    "uncertainty": 0.6793188701422346
+  },
+  "SROIE-X51006913059": {
+    "mean_confidence": 0.3237867410917649,
+    "n_predictions": 151,
+    "uncertainty": 0.676213258908235
+  },
+  "SROIE-X51006913068": {
+    "mean_confidence": 0.31826270640408266,
+    "n_predictions": 131,
+    "uncertainty": 0.6817372935959174
+  },
+  "SROIE-X51006913070": {
+    "mean_confidence": 0.29136949284451014,
+    "n_predictions": 166,
+    "uncertainty": 0.7086305071554899
+  },
+  "SROIE-X51006913073": {
+    "mean_confidence": 0.2779538749918257,
+    "n_predictions": 176,
+    "uncertainty": 0.7220461250081742
+  },
+  "SROIE-X51006913074": {
+    "mean_confidence": 0.19900431605307636,
+    "n_predictions": 370,
+    "uncertainty": 0.8009956839469237
+  },
+  "SROIE-X51007103578": {
+    "mean_confidence": 0.20304418674934266,
+    "n_predictions": 268,
+    "uncertainty": 0.7969558132506573
+  },
+  "SROIE-X51007103599": {
+    "mean_confidence": 0.20845084805505282,
+    "n_predictions": 241,
+    "uncertainty": 0.7915491519449471
+  },
+  "SROIE-X51007103639": {
+    "mean_confidence": 0.20020753842092948,
+    "n_predictions": 288,
+    "uncertainty": 0.7997924615790706
+  },
+  "SROIE-X51007103641": {
+    "mean_confidence": 0.23388616117902777,
+    "n_predictions": 275,
+    "uncertainty": 0.7661138388209723
+  },
+  "SROIE-X51007103643": {
+    "mean_confidence": 0.23591279490215725,
+    "n_predictions": 283,
+    "uncertainty": 0.7640872050978428
+  },
+  "SROIE-X51007103675": {
+    "mean_confidence": 0.2200057604548773,
+    "n_predictions": 211,
+    "uncertainty": 0.7799942395451227
+  },
+  "SROIE-X51007103681": {
+    "mean_confidence": 0.1771918452133607,
+    "n_predictions": 194,
+    "uncertainty": 0.8228081547866393
+  },
+  "SROIE-X51007103688": {
+    "mean_confidence": 0.1833588094286733,
+    "n_predictions": 199,
+    "uncertainty": 0.8166411905713267
+  },
+  "SROIE-X51007103691": {
+    "mean_confidence": 0.2542050407788846,
+    "n_predictions": 186,
+    "uncertainty": 0.7457949592211154
+  },
+  "SROIE-X51007103692": {
+    "mean_confidence": 0.19476454113025657,
+    "n_predictions": 247,
+    "uncertainty": 0.8052354588697435
+  },
+  "SROIE-X51007103702": {
+    "mean_confidence": 0.2075459452407289,
+    "n_predictions": 243,
+    "uncertainty": 0.7924540547592711
+  },
+  "SROIE-X51007135037": {
+    "mean_confidence": 0.271329689100839,
+    "n_predictions": 164,
+    "uncertainty": 0.728670310899161
+  },
+  "SROIE-X51007135247": {
+    "mean_confidence": 0.25670669944180796,
+    "n_predictions": 120,
+    "uncertainty": 0.7432933005581921
+  },
+  "SROIE-X51007225398": {
+    "mean_confidence": 0.2945852321034082,
+    "n_predictions": 147,
+    "uncertainty": 0.7054147678965919
+  },
+  "SROIE-X51007225399": {
+    "mean_confidence": 0.338441146532118,
+    "n_predictions": 168,
+    "uncertainty": 0.661558853467882
+  },
+  "SROIE-X51007225417": {
+    "mean_confidence": 0.3181796650234494,
+    "n_predictions": 161,
+    "uncertainty": 0.6818203349765506
+  },
+  "SROIE-X51007225442": {
+    "mean_confidence": 0.22211357866673126,
+    "n_predictions": 194,
+    "uncertainty": 0.7778864213332688
+  },
+  "SROIE-X51007228448": {
+    "mean_confidence": 0.32279091918487746,
+    "n_predictions": 116,
+    "uncertainty": 0.6772090808151225
+  },
+  "SROIE-X51007231336": {
+    "mean_confidence": 0.270190703086068,
+    "n_predictions": 153,
+    "uncertainty": 0.729809296913932
+  },
+  "SROIE-X51007231338": {
+    "mean_confidence": 0.31320989634050933,
+    "n_predictions": 212,
+    "uncertainty": 0.6867901036594907
+  },
+  "SROIE-X51007231344": {
+    "mean_confidence": 0.3319848598539829,
+    "n_predictions": 125,
+    "uncertainty": 0.668015140146017
+  },
+  "SROIE-X51007231361": {
+    "mean_confidence": 0.27300532289709034,
+    "n_predictions": 260,
+    "uncertainty": 0.7269946771029097
+  },
+  "SROIE-X51007231365": {
+    "mean_confidence": 0.3189885033596609,
+    "n_predictions": 185,
+    "uncertainty": 0.6810114966403391
+  },
+  "SROIE-X51007231374": {
+    "mean_confidence": 0.27254878254207365,
+    "n_predictions": 163,
+    "uncertainty": 0.7274512174579264
+  },
+  "SROIE-X51007262315": {
+    "mean_confidence": 0.2998992307951912,
+    "n_predictions": 133,
+    "uncertainty": 0.7001007692048088
+  },
+  "SROIE-X51007262328": {
+    "mean_confidence": 0.38149286690496015,
+    "n_predictions": 142,
+    "uncertainty": 0.6185071330950398
+  },
+  "SROIE-X51007262330": {
+    "mean_confidence": 0.3313169632773332,
+    "n_predictions": 123,
+    "uncertainty": 0.6686830367226668
+  },
+  "SROIE-X51007339094": {
+    "mean_confidence": 0.2901253121359081,
+    "n_predictions": 145,
+    "uncertainty": 0.7098746878640919
+  },
+  "SROIE-X51007339095": {
+    "mean_confidence": 0.2987285363245997,
+    "n_predictions": 154,
+    "uncertainty": 0.7012714636754003
+  },
+  "SROIE-X51007339097": {
+    "mean_confidence": 0.3112747768512157,
+    "n_predictions": 127,
+    "uncertainty": 0.6887252231487844
+  },
+  "SROIE-X51007339098": {
+    "mean_confidence": 0.30659160079828796,
+    "n_predictions": 137,
+    "uncertainty": 0.693408399201712
+  },
+  "SROIE-X51007339100": {
+    "mean_confidence": 0.3158514573601366,
+    "n_predictions": 131,
+    "uncertainty": 0.6841485426398635
+  },
+  "SROIE-X51007339106": {
+    "mean_confidence": 0.3031265053836008,
+    "n_predictions": 150,
+    "uncertainty": 0.6968734946163992
+  },
+  "SROIE-X51007339107": {
+    "mean_confidence": 0.3268534581934055,
+    "n_predictions": 139,
+    "uncertainty": 0.6731465418065945
+  },
+  "SROIE-X51007339110": {
+    "mean_confidence": 0.31210811271457306,
+    "n_predictions": 134,
+    "uncertainty": 0.6878918872854269
+  },
+  "SROIE-X51007339111": {
+    "mean_confidence": 0.2825633315809977,
+    "n_predictions": 148,
+    "uncertainty": 0.7174366684190023
+  },
+  "SROIE-X51007339112": {
+    "mean_confidence": 0.2718893304668568,
+    "n_predictions": 148,
+    "uncertainty": 0.7281106695331432
+  },
+  "SROIE-X51007339113": {
+    "mean_confidence": 0.3018868998487425,
+    "n_predictions": 136,
+    "uncertainty": 0.6981131001512575
+  },
+  "SROIE-X51007339114": {
+    "mean_confidence": 0.3201934293754501,
+    "n_predictions": 146,
+    "uncertainty": 0.67980657062455
+  },
+  "SROIE-X51007339115": {
+    "mean_confidence": 0.29660717583536894,
+    "n_predictions": 142,
+    "uncertainty": 0.703392824164631
+  },
+  "SROIE-X51007339117": {
+    "mean_confidence": 0.32523371104124776,
+    "n_predictions": 142,
+    "uncertainty": 0.6747662889587522
+  },
+  "SROIE-X51007339118": {
+    "mean_confidence": 0.27719970425590873,
+    "n_predictions": 150,
+    "uncertainty": 0.7228002957440913
+  },
+  "SROIE-X51007339120": {
+    "mean_confidence": 0.30369532261043786,
+    "n_predictions": 150,
+    "uncertainty": 0.6963046773895621
+  },
+  "SROIE-X51007339126": {
+    "mean_confidence": 0.2932143077541818,
+    "n_predictions": 149,
+    "uncertainty": 0.7067856922458182
+  },
+  "SROIE-X51007339130": {
+    "mean_confidence": 0.2897441252034238,
+    "n_predictions": 139,
+    "uncertainty": 0.7102558747965761
+  },
+  "SROIE-X51007339131": {
+    "mean_confidence": 0.27602963994594254,
+    "n_predictions": 163,
+    "uncertainty": 0.7239703600540575
+  },
+  "SROIE-X51007339132": {
+    "mean_confidence": 0.2602412759556205,
+    "n_predictions": 154,
+    "uncertainty": 0.7397587240443795
+  },
+  "SROIE-X51007339133": {
+    "mean_confidence": 0.29607860890256477,
+    "n_predictions": 142,
+    "uncertainty": 0.7039213910974352
+  },
+  "SROIE-X51007339136": {
+    "mean_confidence": 0.31502859107638287,
+    "n_predictions": 182,
+    "uncertainty": 0.6849714089236172
+  },
+  "SROIE-X51007339139": {
+    "mean_confidence": 0.3354543199165518,
+    "n_predictions": 131,
+    "uncertainty": 0.6645456800834482
+  },
+  "SROIE-X51007339146": {
+    "mean_confidence": 0.29208504886796266,
+    "n_predictions": 156,
+    "uncertainty": 0.7079149511320373
+  },
+  "SROIE-X51007339150": {
+    "mean_confidence": 0.30574537291198123,
+    "n_predictions": 141,
+    "uncertainty": 0.6942546270880188
+  },
+  "SROIE-X51007339151": {
+    "mean_confidence": 0.28885479221519617,
+    "n_predictions": 140,
+    "uncertainty": 0.7111452077848038
+  },
+  "SROIE-X51007339152": {
+    "mean_confidence": 0.3000096660839128,
+    "n_predictions": 140,
+    "uncertainty": 0.6999903339160872
+  },
+  "SROIE-X51007339156": {
+    "mean_confidence": 0.2899799504881038,
+    "n_predictions": 152,
+    "uncertainty": 0.7100200495118962
+  },
+  "SROIE-X51007339157": {
+    "mean_confidence": 0.31464385758595964,
+    "n_predictions": 137,
+    "uncertainty": 0.6853561424140404
+  },
+  "SROIE-X51007339158": {
+    "mean_confidence": 0.31088904334106165,
+    "n_predictions": 133,
+    "uncertainty": 0.6891109566589384
+  },
+  "SROIE-X51007339162": {
+    "mean_confidence": 0.3030329706290594,
+    "n_predictions": 156,
+    "uncertainty": 0.6969670293709407
+  },
+  "SROIE-X51007339164": {
+    "mean_confidence": 0.27723384780639954,
+    "n_predictions": 165,
+    "uncertainty": 0.7227661521936004
+  },
+  "SROIE-X51007339165": {
+    "mean_confidence": 0.33548536295852355,
+    "n_predictions": 155,
+    "uncertainty": 0.6645146370414765
+  },
+  "SROIE-X51007339166": {
+    "mean_confidence": 0.2947917573910672,
+    "n_predictions": 160,
+    "uncertainty": 0.7052082426089328
+  },
+  "SROIE-X51007339167": {
+    "mean_confidence": 0.3249609829219696,
+    "n_predictions": 143,
+    "uncertainty": 0.6750390170780304
+  },
+  "SROIE-X51007339643": {
+    "mean_confidence": 0.30908156662889114,
+    "n_predictions": 154,
+    "uncertainty": 0.6909184333711089
+  },
+  "SROIE-X51007339647": {
+    "mean_confidence": 0.26076750408479554,
+    "n_predictions": 187,
+    "uncertainty": 0.7392324959152045
+  },
+  "SROIE-X51007339648": {
+    "mean_confidence": 0.25070871702232156,
+    "n_predictions": 194,
+    "uncertainty": 0.7492912829776784
+  },
+  "SROIE-X51007339650": {
+    "mean_confidence": 0.2820559295561875,
+    "n_predictions": 173,
+    "uncertainty": 0.7179440704438125
+  },
+  "SROIE-X51007339653": {
+    "mean_confidence": 0.2575768345339718,
+    "n_predictions": 196,
+    "uncertainty": 0.7424231654660283
+  },
+  "SROIE-X51007339656": {
+    "mean_confidence": 0.26742868566432515,
+    "n_predictions": 185,
+    "uncertainty": 0.7325713143356749
+  },
+  "SROIE-X51007339657": {
+    "mean_confidence": 0.2620448808421929,
+    "n_predictions": 209,
+    "uncertainty": 0.7379551191578071
+  },
+  "SROIE-X51007339658": {
+    "mean_confidence": 0.27141091557916813,
+    "n_predictions": 179,
+    "uncertainty": 0.7285890844208318
+  },
+  "SROIE-X51007419197": {
+    "mean_confidence": 0.29742301973514257,
+    "n_predictions": 100,
+    "uncertainty": 0.7025769802648574
+  },
+  "SROIE-X51007579726": {
+    "mean_confidence": 0.36996318495204283,
+    "n_predictions": 129,
+    "uncertainty": 0.6300368150479572
+  },
+  "SROIE-X51007843145": {
+    "mean_confidence": 0.29223291382242905,
+    "n_predictions": 151,
+    "uncertainty": 0.7077670861775709
+  },
+  "SROIE-X51007846269": {
+    "mean_confidence": 0.3175950331639472,
+    "n_predictions": 143,
+    "uncertainty": 0.6824049668360528
+  },
+  "SROIE-X51007846270": {
+    "mean_confidence": 0.25574427633278674,
+    "n_predictions": 261,
+    "uncertainty": 0.7442557236672133
+  },
+  "SROIE-X51007846286": {
+    "mean_confidence": 0.2690603440384042,
+    "n_predictions": 176,
+    "uncertainty": 0.7309396559615958
+  },
+  "SROIE-X51007846301": {
+    "mean_confidence": 0.254440339655767,
+    "n_predictions": 172,
+    "uncertainty": 0.7455596603442329
+  },
+  "SROIE-X51007846302": {
+    "mean_confidence": 0.2847887051804178,
+    "n_predictions": 249,
+    "uncertainty": 0.7152112948195821
+  },
+  "SROIE-X51007846305": {
+    "mean_confidence": 0.44883870513436674,
+    "n_predictions": 238,
+    "uncertainty": 0.5511612948656333
+  },
+  "SROIE-X51007846307": {
+    "mean_confidence": 0.32355246412149374,
+    "n_predictions": 138,
+    "uncertainty": 0.6764475358785063
+  },
+  "SROIE-X51007846309": {
+    "mean_confidence": 0.27991775564212157,
+    "n_predictions": 152,
+    "uncertainty": 0.7200822443578785
+  },
+  "SROIE-X51007846325": {
+    "mean_confidence": 0.3083297124705015,
+    "n_predictions": 231,
+    "uncertainty": 0.6916702875294984
+  },
+  "SROIE-X51007846326": {
+    "mean_confidence": 0.3037133017019864,
+    "n_predictions": 188,
+    "uncertainty": 0.6962866982980136
+  },
+  "SROIE-X51007846350": {
+    "mean_confidence": 0.3143211120604387,
+    "n_predictions": 248,
+    "uncertainty": 0.6856788879395612
+  },
+  "SROIE-X51007846353": {
+    "mean_confidence": 0.3239340258550157,
+    "n_predictions": 202,
+    "uncertainty": 0.6760659741449844
+  },
+  "SROIE-X51007846357": {
+    "mean_confidence": 0.31543807816781,
+    "n_predictions": 146,
+    "uncertainty": 0.68456192183219
+  },
+  "SROIE-X51007846368": {
+    "mean_confidence": 0.28120114559494436,
+    "n_predictions": 389,
+    "uncertainty": 0.7187988544050556
+  },
+  "SROIE-X51007846370": {
+    "mean_confidence": 0.24467774202159717,
+    "n_predictions": 191,
+    "uncertainty": 0.7553222579784028
+  },
+  "SROIE-X51007846388": {
+    "mean_confidence": 0.3119800422874677,
+    "n_predictions": 143,
+    "uncertainty": 0.6880199577125323
+  },
+  "SROIE-X51007846391": {
+    "mean_confidence": 0.27905811934260194,
+    "n_predictions": 154,
+    "uncertainty": 0.7209418806573981
+  },
+  "SROIE-X51007846393": {
+    "mean_confidence": 0.26710816719845687,
+    "n_predictions": 219,
+    "uncertainty": 0.7328918328015431
+  },
+  "SROIE-X51007846398": {
+    "mean_confidence": 0.30434392824698286,
+    "n_predictions": 158,
+    "uncertainty": 0.6956560717530171
+  },
+  "SROIE-X51007846410": {
+    "mean_confidence": 0.32209617049368316,
+    "n_predictions": 215,
+    "uncertainty": 0.6779038295063169
+  },
+  "SROIE-X51007846412": {
+    "mean_confidence": 0.3167402176146299,
+    "n_predictions": 232,
+    "uncertainty": 0.6832597823853701
+  },
+  "SROIE-X51007846451": {
+    "mean_confidence": 0.3670773926004767,
+    "n_predictions": 150,
+    "uncertainty": 0.6329226073995233
+  },
+  "SROIE-X51008030560": {
+    "mean_confidence": 0.29997413630996433,
+    "n_predictions": 175,
+    "uncertainty": 0.7000258636900356
+  },
+  "SROIE-X51008030565": {
+    "mean_confidence": 0.29689980076324796,
+    "n_predictions": 167,
+    "uncertainty": 0.703100199236752
+  },
+  "SROIE-X51008030566": {
+    "mean_confidence": 0.30341796259855547,
+    "n_predictions": 158,
+    "uncertainty": 0.6965820374014445
+  },
+  "SROIE-X51008042777": {
+    "mean_confidence": 0.2780580518412448,
+    "n_predictions": 147,
+    "uncertainty": 0.7219419481587552
+  },
+  "SROIE-X51008042778": {
+    "mean_confidence": 0.29784598965441283,
+    "n_predictions": 153,
+    "uncertainty": 0.7021540103455872
+  },
+  "SROIE-X51008042782": {
+    "mean_confidence": 0.2545386007066164,
+    "n_predictions": 177,
+    "uncertainty": 0.7454613992933836
+  },
+  "SROIE-X51008042783": {
+    "mean_confidence": 0.3201524849741831,
+    "n_predictions": 109,
+    "uncertainty": 0.679847515025817
+  },
+  "SROIE-X51008042791": {
+    "mean_confidence": 0.29036329799633037,
+    "n_predictions": 136,
+    "uncertainty": 0.7096367020036696
+  },
+  "SROIE-X51008042792": {
+    "mean_confidence": 0.2722495861955925,
+    "n_predictions": 151,
+    "uncertainty": 0.7277504138044075
+  },
+  "SROIE-X51008042793": {
+    "mean_confidence": 0.31227160039895646,
+    "n_predictions": 142,
+    "uncertainty": 0.6877283996010435
+  },
+  "SROIE-X51008063849": {
+    "mean_confidence": 0.23416128159151411,
+    "n_predictions": 160,
+    "uncertainty": 0.7658387184084858
+  },
+  "SROIE-X51008064061": {
+    "mean_confidence": 0.2490567703032866,
+    "n_predictions": 160,
+    "uncertainty": 0.7509432296967133
+  },
+  "SROIE-X51008099041": {
+    "mean_confidence": 0.2784406956585665,
+    "n_predictions": 155,
+    "uncertainty": 0.7215593043414334
+  },
+  "SROIE-X51008099043": {
+    "mean_confidence": 0.2977864732096593,
+    "n_predictions": 150,
+    "uncertainty": 0.7022135267903407
+  },
+  "SROIE-X51008099044": {
+    "mean_confidence": 0.2913530300972024,
+    "n_predictions": 169,
+    "uncertainty": 0.7086469699027975
+  },
+  "SROIE-X51008099046": {
+    "mean_confidence": 0.28026740417649215,
+    "n_predictions": 151,
+    "uncertainty": 0.7197325958235079
+  },
+  "SROIE-X51008099048": {
+    "mean_confidence": 0.3168358670716936,
+    "n_predictions": 143,
+    "uncertainty": 0.6831641329283065
+  },
+  "SROIE-X51008099049": {
+    "mean_confidence": 0.31482696475642213,
+    "n_predictions": 144,
+    "uncertainty": 0.6851730352435779
+  },
+  "SROIE-X51008099054": {
+    "mean_confidence": 0.30559469620800683,
+    "n_predictions": 135,
+    "uncertainty": 0.6944053037919932
+  },
+  "SROIE-X51008099071": {
+    "mean_confidence": 0.32777181588614185,
+    "n_predictions": 119,
+    "uncertainty": 0.6722281841138582
+  },
+  "SROIE-X51008099073": {
+    "mean_confidence": 0.31573052232073046,
+    "n_predictions": 127,
+    "uncertainty": 0.6842694776792695
+  },
+  "SROIE-X51008099081": {
+    "mean_confidence": 0.2770100606568648,
+    "n_predictions": 152,
+    "uncertainty": 0.7229899393431352
+  },
+  "SROIE-X51008099084": {
+    "mean_confidence": 0.30306655169180075,
+    "n_predictions": 144,
+    "uncertainty": 0.6969334483081993
+  },
+  "SROIE-X51008099085": {
+    "mean_confidence": 0.29467874555219264,
+    "n_predictions": 148,
+    "uncertainty": 0.7053212544478074
+  },
+  "SROIE-X51008099087": {
+    "mean_confidence": 0.30513165230609923,
+    "n_predictions": 151,
+    "uncertainty": 0.6948683476939008
+  },
+  "SROIE-X51008099089": {
+    "mean_confidence": 0.3021209063865473,
+    "n_predictions": 163,
+    "uncertainty": 0.6978790936134527
+  },
+  "SROIE-X51008099102": {
+    "mean_confidence": 0.3790285937728052,
+    "n_predictions": 163,
+    "uncertainty": 0.6209714062271948
+  },
+  "SROIE-X51008114216": {
+    "mean_confidence": 0.23330579233994142,
+    "n_predictions": 178,
+    "uncertainty": 0.7666942076600586
+  },
+  "SROIE-X51008114217": {
+    "mean_confidence": 0.2167235574658209,
+    "n_predictions": 243,
+    "uncertainty": 0.7832764425341792
+  },
+  "SROIE-X51008114266": {
+    "mean_confidence": 0.23186265514390605,
+    "n_predictions": 147,
+    "uncertainty": 0.768137344856094
+  },
+  "SROIE-X51008114281": {
+    "mean_confidence": 0.23485677688680337,
+    "n_predictions": 147,
+    "uncertainty": 0.7651432231131966
+  },
+  "SROIE-X51008114282": {
+    "mean_confidence": 0.2592909099506353,
+    "n_predictions": 134,
+    "uncertainty": 0.7407090900493647
+  },
+  "SROIE-X51008114283": {
+    "mean_confidence": 0.2497584877126565,
+    "n_predictions": 173,
+    "uncertainty": 0.7502415122873435
+  },
+  "SROIE-X51008114284": {
+    "mean_confidence": 0.21612278843851207,
+    "n_predictions": 182,
+    "uncertainty": 0.7838772115614879
+  },
+  "SROIE-X51008114321": {
+    "mean_confidence": 0.27878578947991994,
+    "n_predictions": 138,
+    "uncertainty": 0.7212142105200801
+  },
+  "SROIE-X51008122920": {
+    "mean_confidence": 0.2742482121171329,
+    "n_predictions": 203,
+    "uncertainty": 0.7257517878828671
+  },
+  "SROIE-X51008123446": {
+    "mean_confidence": 0.3146271326113492,
+    "n_predictions": 72,
+    "uncertainty": 0.6853728673886508
+  },
+  "SROIE-X51008123447": {
+    "mean_confidence": 0.2649888769674458,
+    "n_predictions": 95,
+    "uncertainty": 0.7350111230325542
+  },
+  "SROIE-X51008123450": {
+    "mean_confidence": 0.34186820038046467,
+    "n_predictions": 68,
+    "uncertainty": 0.6581317996195353
+  },
+  "SROIE-X51008123451": {
+    "mean_confidence": 0.24238955226548492,
+    "n_predictions": 188,
+    "uncertainty": 0.7576104477345151
+  },
+  "SROIE-X51008123476": {
+    "mean_confidence": 0.29771518625363885,
+    "n_predictions": 83,
+    "uncertainty": 0.7022848137463611
+  },
+  "SROIE-X51008123580": {
+    "mean_confidence": 0.24252453718182385,
+    "n_predictions": 196,
+    "uncertainty": 0.7574754628181761
+  },
+  "SROIE-X51008123586": {
+    "mean_confidence": 0.3123295197571467,
+    "n_predictions": 133,
+    "uncertainty": 0.6876704802428533
+  },
+  "SROIE-X51008123599": {
+    "mean_confidence": 0.3029304480219221,
+    "n_predictions": 143,
+    "uncertainty": 0.6970695519780779
+  },
+  "SROIE-X51008123604": {
+    "mean_confidence": 0.3385089521247942,
+    "n_predictions": 154,
+    "uncertainty": 0.6614910478752059
+  },
+  "SROIE-X51008128052": {
+    "mean_confidence": 0.2877396039695032,
+    "n_predictions": 123,
+    "uncertainty": 0.7122603960304967
+  },
+  "SROIE-X51008128062": {
+    "mean_confidence": 0.2383110656329755,
+    "n_predictions": 178,
+    "uncertainty": 0.7616889343670246
+  },
+  "SROIE-X51008128065": {
+    "mean_confidence": 0.20702911850198039,
+    "n_predictions": 140,
+    "uncertainty": 0.7929708814980196
+  },
+  "SROIE-X51008142005": {
+    "mean_confidence": 0.3050785187964037,
+    "n_predictions": 157,
+    "uncertainty": 0.6949214812035963
+  },
+  "SROIE-X51008142030": {
+    "mean_confidence": 0.2578287414996134,
+    "n_predictions": 186,
+    "uncertainty": 0.7421712585003866
+  },
+  "SROIE-X51008142031": {
+    "mean_confidence": 0.31307709669428213,
+    "n_predictions": 161,
+    "uncertainty": 0.6869229033057178
+  },
+  "SROIE-X51008142032": {
+    "mean_confidence": 0.2895212262365753,
+    "n_predictions": 174,
+    "uncertainty": 0.7104787737634247
+  },
+  "SROIE-X51008142033": {
+    "mean_confidence": 0.2762852623430494,
+    "n_predictions": 169,
+    "uncertainty": 0.7237147376569506
+  },
+  "SROIE-X51008142034": {
+    "mean_confidence": 0.2825563934905564,
+    "n_predictions": 170,
+    "uncertainty": 0.7174436065094436
+  },
+  "SROIE-X51008142038": {
+    "mean_confidence": 0.24838654482071953,
+    "n_predictions": 140,
+    "uncertainty": 0.7516134551792805
+  },
+  "SROIE-X51008142058": {
+    "mean_confidence": 0.35061279483390656,
+    "n_predictions": 178,
+    "uncertainty": 0.6493872051660934
+  },
+  "SROIE-X51008142059": {
+    "mean_confidence": 0.35683396156452113,
+    "n_predictions": 184,
+    "uncertainty": 0.6431660384354789
+  },
+  "SROIE-X51008142060": {
+    "mean_confidence": 0.3312478614235787,
+    "n_predictions": 190,
+    "uncertainty": 0.6687521385764212
+  },
+  "SROIE-X51008142061": {
+    "mean_confidence": 0.38339343921226615,
+    "n_predictions": 170,
+    "uncertainty": 0.6166065607877338
+  },
+  "SROIE-X51008142062": {
+    "mean_confidence": 0.3323014807906382,
+    "n_predictions": 196,
+    "uncertainty": 0.6676985192093619
+  },
+  "SROIE-X51008142063": {
+    "mean_confidence": 0.36374842102772426,
+    "n_predictions": 196,
+    "uncertainty": 0.6362515789722758
+  },
+  "SROIE-X51008142065": {
+    "mean_confidence": 0.3894679476381154,
+    "n_predictions": 185,
+    "uncertainty": 0.6105320523618847
+  },
+  "SROIE-X51008142068": {
+    "mean_confidence": 0.3731180134913828,
+    "n_predictions": 166,
+    "uncertainty": 0.6268819865086173
+  },
+  "SROIE-X51008145450": {
+    "mean_confidence": 0.27942378181835703,
+    "n_predictions": 145,
+    "uncertainty": 0.720576218181643
+  },
+  "SROIE-X51008145504": {
+    "mean_confidence": 0.3939061011466333,
+    "n_predictions": 117,
+    "uncertainty": 0.6060938988533666
+  },
+  "SROIE-X51008145505": {
+    "mean_confidence": 0.24750445659625978,
+    "n_predictions": 187,
+    "uncertainty": 0.7524955434037403
+  },
+  "SROIE-X51008164420": {
+    "mean_confidence": 0.22847424483699527,
+    "n_predictions": 188,
+    "uncertainty": 0.7715257551630047
+  },
+  "SROIE-X51008164510": {
+    "mean_confidence": 0.21942356547528724,
+    "n_predictions": 109,
+    "uncertainty": 0.7805764345247128
+  },
+  "SROIE-X51008164524": {
+    "mean_confidence": 0.23358267202212285,
+    "n_predictions": 186,
+    "uncertainty": 0.7664173279778772
+  },
+  "SROIE-X51008164525": {
+    "mean_confidence": 0.31006478797644377,
+    "n_predictions": 160,
+    "uncertainty": 0.6899352120235562
+  },
+  "SROIE-X51008164969": {
+    "mean_confidence": 0.24371458071431046,
+    "n_predictions": 190,
+    "uncertainty": 0.7562854192856896
+  },
+  "SROIE-X51008164991": {
+    "mean_confidence": 0.2714848397408574,
+    "n_predictions": 171,
+    "uncertainty": 0.7285151602591426
+  },
+  "SROIE-X51008164992": {
+    "mean_confidence": 0.20542051238007844,
+    "n_predictions": 240,
+    "uncertainty": 0.7945794876199216
+  },
+  "SROIE-X51008164996": {
+    "mean_confidence": 0.2647613034230368,
+    "n_predictions": 174,
+    "uncertainty": 0.7352386965769633
+  },
+  "SROIE-X51008164997": {
+    "mean_confidence": 0.2768019839324596,
+    "n_predictions": 166,
+    "uncertainty": 0.7231980160675404
+  },
+  "SROIE-X51008164998": {
+    "mean_confidence": 0.2769124384117978,
+    "n_predictions": 175,
+    "uncertainty": 0.7230875615882022
+  },
+  "SROIE-X51008164999": {
+    "mean_confidence": 0.27205341238469044,
+    "n_predictions": 188,
+    "uncertainty": 0.7279465876153095
+  },
+  "SROIE-X51009453801": {
+    "mean_confidence": 0.40215571023873053,
+    "n_predictions": 96,
+    "uncertainty": 0.5978442897612695
+  },
+  "SROIE-X51009453804": {
+    "mean_confidence": 0.3338027350837365,
+    "n_predictions": 112,
+    "uncertainty": 0.6661972649162635
+  }
+}

@@ -1,0 +1,11 @@
+﻿task_key,sample_id,round,group,annotation_mode,elapsed_seconds,verified_boxes,deleted_false_positives,added_missed_boxes,corrected_texts,notes
+main:R3:SROIE-X51005361950,SROIE-X51005361950,3,main,prelabel,223,28,10,0,1,
+main:R3:SROIE-X51005447852,SROIE-X51005447852,3,main,prelabel,135,26,3,0,0,
+main:R3:SROIE-X51005675095,SROIE-X51005675095,3,main,prelabel,328,41,14,1,5,
+main:R3:SROIE-X51005742068,SROIE-X51005742068,3,main,prelabel,268,26,6,0,3,
+main:R3:SROIE-X51005806702,SROIE-X51005806702,3,main,prelabel,326,41,11,2,4,
+main:R3:SROIE-X51006311778,SROIE-X51006311778,3,main,prelabel,375,40,6,6,1,
+main:R3:SROIE-X51006619342,SROIE-X51006619342,3,main,prelabel,343,26,9,0,0,
+main:R3:SROIE-X51006619698,SROIE-X51006619698,3,main,prelabel,209,33,3,0,0,
+main:R3:SROIE-X51008114260,SROIE-X51008114260,3,main,prelabel,228,27,6,0,0,
+main:R3:SROIE-X51008114262,SROIE-X51008114262,3,main,prelabel,368,29,9,3,2,

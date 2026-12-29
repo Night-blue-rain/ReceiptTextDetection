@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>数据闭环驱动的模型进化系统 · 在线识别与反馈</title>
+<style>
+  :root{--blue:#2E5B9A;--orange:#E07B39;--green:#3B8C5A;--bg:#F4F7FB;--line:#D9E2EF;--txt:#1F2937}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--txt)}
+  header{background:var(--blue);color:#fff;padding:14px 26px;display:flex;justify-content:space-between;align-items:center}
+  header h1{font-size:18px;margin:0;font-weight:600}
+  header .badge{font-size:12px;background:rgba(255,255,255,.18);padding:5px 12px;border-radius:20px}
+  .page-shell{max-width:1500px;margin:auto;padding:16px 26px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 2px 8px rgba(30,60,110,.05)}
+  .card h2{font-size:14px;margin:0 0 12px;color:var(--blue);border-left:3px solid var(--blue);padding-left:8px}
+  .row{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+  select,input,button,textarea{font-family:inherit;font-size:13px}
+  select,input[type=text],textarea{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff}
+  button{padding:8px 14px;border:0;border-radius:6px;background:var(--blue);color:#fff;cursor:pointer;transition:.2s}
+  button:hover{filter:brightness(1.12)} button:disabled{background:#AAB7C6;cursor:not-allowed}
+  button.orange{background:var(--orange)} button.green{background:var(--green)} button.ghost{background:#EEF3FA;color:var(--blue)}
+  #canvasWrap{position:relative;background:#EAF0F8;border-radius:8px;overflow:hidden;min-height:320px;display:flex;align-items:center;justify-content:center}
+  #photo{max-width:100%;display:block} #overlay{position:absolute;left:0;top:0;pointer-events:none}
+  .stat{display:flex;justify-content:space-between;font-size:12px;padding:5px 0;border-bottom:1px dashed var(--line)}
+  .stat b{color:var(--blue)}
+  .pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:12px;background:#EEF3FA;color:var(--blue);margin:2px}
+  .hint{font-size:12px;color:#6B7280;line-height:1.7}
+  .status{font-size:12px;min-height:18px;color:#526174;line-height:1.5}
+  .status.error{color:#C62828}
+  #toast{position:fixed;left:50%;bottom:24px;z-index:1000;transform:translateX(-50%);max-width:calc(100vw - 32px);padding:11px 18px;border-radius:8px;background:#B42318;color:#fff;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+  #annotationCanvasWrap{position:relative;background:#EAF0F8;border-radius:8px;overflow:hidden;min-height:320px;display:flex;align-items:center;justify-content:center}
+  #annotationPhoto{max-width:100%;display:block}
+  #annotationCanvas{position:absolute;left:0;top:0;touch-action:none;cursor:crosshair}
+  .model-card{display:grid;grid-template-columns:150px repeat(4,minmax(110px,1fr)) minmax(280px,2fr);gap:10px;align-items:center}
+  .model-card h2{margin:0}
+  .model-controls{display:flex;gap:8px}
+  .mode-nav{display:flex;gap:8px;margin:14px 0}
+  .mode-nav button{background:#E7EDF5;color:var(--blue)}
+  .mode-nav button.active{background:var(--blue);color:#fff}
+  .recognition-layout,.annotation-layout{display:grid;grid-template-columns:230px minmax(0,1fr) 310px;gap:16px}
+  .side-stack{display:grid;align-content:start;gap:12px}
+  .gallery-list{display:grid;gap:8px;max-height:68vh;overflow:auto}
+  .gallery-item{display:flex;align-items:center;gap:8px;padding:7px;border:1px solid var(--line);border-radius:7px;cursor:pointer;min-width:0}
+  .gallery-item.active{border-color:var(--blue);background:#EEF3FA}
+  .gallery-item.completed,.gallery-item.completed.active{border-color:#A5D6A7;background:#E8F5E9}
+  .gallery-item input{flex:0 0 auto;margin:0}
+  .gallery-item img{width:54px;height:48px;object-fit:cover;border-radius:4px;background:#EAF0F8}
+  .gallery-name{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .annotation-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .annotation-tools input{flex:1;min-width:180px}
+  [hidden]{display:none!important}
+  @media(max-width:1100px){.model-card{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:1100px){.recognition-layout,.annotation-layout{grid-template-columns:210px minmax(0,1fr)}.recognition-layout>.side-stack,.annotation-layout>.side-stack{grid-column:1/-1}}
+  @media(max-width:800px){.page-shell{padding:12px}.recognition-layout,.annotation-layout{grid-template-columns:1fr}.recognition-layout>.side-stack,.annotation-layout>.side-stack{grid-column:auto}.gallery-list{max-height:260px}.model-card{grid-template-columns:repeat(2,minmax(0,1fr))}.model-controls{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>数据闭环驱动的模型进化系统 · 票据文本行识别服务</h1>
+  <span class="badge" id="depBadge">部署版本：加载中…</span>
+</header>
+<div id="toast" role="alert" aria-live="assertive" hidden></div>
+<div class="page-shell">
+  <section class="card model-card">
+    <h2>模型版本</h2>
+    <div class="stat"><span>当前部署</span><b id="depName">-</b></div>
+    <div class="stat"><span>模型版本</span><b id="modelName">-</b></div>
+    <div class="stat"><span>mAP@0.5</span><b id="mMap">-</b></div>
+    <div class="stat"><span>推理时延</span><b id="mLat">-</b></div>
+    <div>
+      <div class="model-controls">
+        <select id="verSel" style="flex:1"><option value="">选择部署版本</option></select>
+        <button id="btnSwitch" class="ghost">切换</button>
+      </div>
+      <div id="deployMsg" class="status"></div>
+    </div>
+  </section>
+
+  <nav class="mode-nav" aria-label="页面模式">
+    <button id="tabRecognition" class="active" type="button">识别结果与检测框</button>
+    <button id="tabAnnotation" type="button">修正标注</button>
+  </nav>
+
+  <section id="recognitionPage">
+    <div class="recognition-layout">
+    <div class="card">
+      <h2>项目候选图片 / 图片文件夹</h2>
+      <input id="folderInput" type="file" accept="image/*" webkitdirectory directory multiple hidden>
+      <div class="row">
+        <button id="btnLoadProjectSamples" class="ghost" type="button">加载项目候选图片</button>
+        <button id="btnChooseFolder" class="ghost" type="button">加载图片文件夹</button>
+        <button id="btnRemoveRecognitionSamples" class="orange" type="button" disabled>从当前列表移除选中项</button>
+      </div>
+      <div id="uploadMsg" class="status"></div>
+      <div class="hint">项目候选图片可进入训练闭环；文件夹上传图片目前仅用于识别和修注。移除只影响当前列表，不删除原始文件或样本数据。</div>
+      <div id="recognitionGallery" class="gallery-list"></div>
+    </div>
+    <div class="card">
+      <h2>识别结果与检测框</h2>
+      <div class="row">
+        <span class="hint" id="latency"></span>
+      </div>
+      <div id="canvasWrap">
+        <img id="photo" style="display:none">
+        <canvas id="overlay"></canvas>
+        <span class="hint" id="placeholder">先加载图片，再点击左侧图片开始识别</span>
+      </div>
+      <div id="recognizeMsg" class="status"></div>
+    </div>
+
+    <div class="side-stack">
+    <div class="card">
+      <h2>识别反馈</h2>
+      <div class="row">
+        <select id="feedbackErrorType" style="width:100%"></select>
+      </div>
+      <button id="btnFb" disabled>提交错误反馈</button>
+      <div class="hint"> </div>
+      <div id="feedbackMsg" class="status"></div>
+      <div class="row">
+        <button id="btnReflow" class="orange" disabled>回流当前图片</button>
+      </div>
+      <div class="hint">回流后可在「修正标注」中完成人工修正。</div>
+      <div id="reflowMsg" class="status"></div>
+    </div>
+
+    <div class="card">
+      <h2>信息统计</h2>
+      <div id="errorImageStats"></div>
+      <div class="stat"><span>当前回流图片数</span><b id="statReflowImages">0</b></div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="annotationPage" hidden>
+    <div class="annotation-layout">
+      <div class="card">
+        <h2>回流图片</h2>
+        <div id="annotationGallery" class="gallery-list"></div>
+      </div>
+      <div class="card">
+        <h2>修正标注</h2>
+        <div class="hint">拖拽空白区域新增框；拖动框体移动、拖动角点调整大小。选中框后编辑文本，按 Backspace 删除选中框。</div>
+        <div id="annotationCanvasWrap">
+          <img id="annotationPhoto" style="display:none">
+          <canvas id="annotationCanvas" tabindex="0" aria-label="标注框编辑画布"></canvas>
+          <span id="annotationPlaceholder" class="hint">点击左侧回流图片即可开始修正</span>
+        </div>
+        <div class="annotation-tools">
+          <span id="selectedBoxLabel" class="hint">未选择文本框</span>
+          <input type="text" id="annotationText" placeholder="选中框后编辑文本" disabled>
+          <button id="btnSaveAnnotation" class="green" disabled>提交修注</button>
+        </div>
+        <div id="annotationMsg" class="status"></div>
+      </div>
+
+      <div class="side-stack">
+        <div class="card">
+          <h2>反馈训练闭环</h2>
+          <div id="trainingSummary" class="hint">正在统计可训练的修注…</div>
+          <div class="row" style="margin-top:10px">
+            <button id="btnTrainFeedback" class="green" type="button" disabled>用已修注数据训练新版本</button>
+          </div>
+          <div id="trainingMsg" class="status"></div>
+          <div class="hint">训练在后台运行；仅纳入项目样本库中的已修注图片，上传图片暂不进入训练。评估达标后才会部署。</div>
+        </div>
+        <div class="card">
+          <div class="row">
+            <button id="btnRemoveReflow" class="orange" type="button">移除选中图片</button>
+            <button id="btnExportAnnotations" class="ghost" type="button">合并导出数据为json</button>
+          </div>
+          <div id="annotationActionMsg" class="status"></div>
+        </div>
+        <div class="card">
+          <h2>标注提示</h2>
+          <div class="hint">框住每一行文本并填写对应文字。切换图片前会自动提交当前修注；也可点击“提交修注”立即保存。选择多张已提交图片后可合并导出训练标注 JSON。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let currentRecognition = null;
+let uploadedImages = [];
+let projectSamples = [];
+let annotationItems = [];
+let selectedExportSamples = new Set();
+let selectedRecognitionSamples = new Set();
+let annotationState = {task:null, boxes:[], selected:-1, drag:null, dirty:false};
+let toastTimer;
+let trainingPollTimer;
+let trainingInProgress=false;
+function showToast(message){
+  const toast=$('toast');
+  toast.textContent=message;
+  toast.hidden=false;
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>{toast.hidden=true;},4500);
+}
+function setAnnotationError(message, code){
+  const status=$('annotationMsg');
+  status.classList.add('error');
+  status.dataset.errorCode=code||'submit';
+  status.textContent=message;
+}
+function clearAnnotationError(){
+  const status=$('annotationMsg');
+  status.classList.remove('error');
+  status.dataset.errorCode='';
+}
+async function api(path, body){
+  const opt = body ? {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)} : {};
+  const response = await fetch(path,opt);
+  const data = await response.json().catch(()=>({}));
+  if(!response.ok) throw new Error(data.error||`HTTP ${response.status}`);
+  return data;
+}
+async function refresh(){
+  const [s,q,v,stats,training] = await Promise.all([
+    api('/api/status'), api('/api/queue'), api('/api/versions'),
+    api('/api/statistics'), api('/api/training/status')
+  ]);
+  $('depBadge').textContent = '部署版本：' + (s.deploy?s.deploy.deploy_version:'未部署');
+  $('depName').textContent = s.deploy?s.deploy.deploy_version:'-';
+  $('modelName').textContent = s.deploy?s.deploy.model_version:'-';
+  $('mMap').textContent = s.metrics.map50 ?? '-';
+  $('mLat').textContent = s.metrics.latency_ms? s.metrics.latency_ms+' ms':'-';
+  $('statReflowImages').textContent=stats.reflow_images;
+  const errorStats=$('errorImageStats');
+  errorStats.innerHTML='';
+  for(const [type,count] of Object.entries(stats.error_images_by_type||{})){
+    const row=document.createElement('div');
+    row.className='stat';
+    const label=document.createElement('span');
+    label.textContent=type;
+    const value=document.createElement('b');
+    value.textContent=count;
+    row.append(label,value);
+    errorStats.appendChild(row);
+  }
+  $('verSel').innerHTML = '<option value="">选择部署版本</option>' + (v.history||[]).map(h=>`<option value="${h.deploy_version}">${h.deploy_version} → ${h.model_version}</option>`).join('');
+  {
+    const select=$('feedbackErrorType'), previous=select.value;
+    select.innerHTML='<option value="">选择错误类型…</option>';
+    for(const type of s.error_types||[]){
+      const option=document.createElement('option');
+      option.value=type; option.textContent=type; select.appendChild(option);
+    }
+    select.value=previous;
+  }
+  updateFeedbackButton();
+  annotationItems=q.all_items||[];
+  renderAnnotationGallery();
+  renderTrainingStatus(training);
+}
+function clearAnnotationEditor(message){
+  annotationState={task:null,boxes:[],selected:-1,drag:null,dirty:false};
+  const photo=$('annotationPhoto');
+  photo.onload=null;
+  photo.onerror=null;
+  photo.style.display='none';
+  photo.removeAttribute('src');
+  const canvas=$('annotationCanvas');
+  canvas.getContext('2d').clearRect(0,0,canvas.width,canvas.height);
+  canvas.width=0;
+  canvas.height=0;
+  $('annotationPlaceholder').style.display='block';
+  $('annotationText').value='';
+  $('annotationText').disabled=true;
+  $('selectedBoxLabel').textContent='未选择文本框';
+  $('btnSaveAnnotation').disabled=true;
+  clearAnnotationError();
+  $('annotationMsg').textContent=message||'';
+}
+function renderTrainingStatus(training){
+  const count=training.eligible_count||0;
+  const uploads=training.excluded_upload_count||0;
+  const summary=$('trainingSummary');
+  summary.textContent=`可纳入训练：${count} 张已修注项目图片；上传图片暂不纳入：${uploads} 张；锁定测试集排除：${training.excluded_locked_count||0} 张。`;
+  const job=training.job;
+  trainingInProgress=Boolean(job&&['queued','running'].includes(job.status));
+  const button=$('btnTrainFeedback');
+  button.disabled=count===0||trainingInProgress;
+  $('annotationCanvas').style.pointerEvents=trainingInProgress?'none':'auto';
+  $('annotationText').disabled=trainingInProgress||annotationState.selected<0;
+  $('btnSaveAnnotation').disabled=trainingInProgress||!annotationState.task;
+  const status=$('trainingMsg');
+  status.classList.toggle('error',Boolean(job&&job.status==='failed'));
+  if(job&&job.status==='succeeded'&&job.result){
+    for(const sampleId of job.result.sample_ids||[]) selectedExportSamples.delete(sampleId);
+  }
+  if(job&&job.status==='succeeded'&&job.result&&annotationState.task
+    &&(job.result.sample_ids||[]).includes(annotationState.task.sample_id)){
+    clearAnnotationEditor('此图片已纳入训练数据集。');
+    renderAnnotationGallery();
+  }
+  if(!job){
+    status.textContent='提交修注后，可在这里生成新数据版本并启动训练。';
+  }else if(job.status==='queued'||job.status==='running'){
+    status.textContent=`训练任务 ${job.status==='queued'?'排队中':'进行中'}：${job.stage||'准备中'}。`;
+  }else if(job.status==='failed'){
+    status.textContent=`训练失败：${job.error||'请查看服务端训练日志。'}`;
+  }else if(job.status==='succeeded'&&job.result){
+    const result=job.result, metrics=result.metrics||{};
+    status.textContent=result.deployed
+      ? `完成并已部署 ${result.deployment.deploy_version}（${result.model_version}）；mAP@0.5=${metrics.map50}，时延=${metrics.latency_ms} ms。`
+      : `训练与评估完成，但未达到部署准入；当前模型保持不变。新模型 ${result.model_version}，mAP@0.5=${metrics.map50}，时延=${metrics.latency_ms} ms。`;
+  }else{
+    status.textContent='训练流程状态：'+job.status;
+  }
+  if(job&&['queued','running'].includes(job.status)){
+    if(!trainingPollTimer){
+      trainingPollTimer=setInterval(async()=>{
+        try{await refresh();}
+        catch(error){$('trainingMsg').textContent='训练状态刷新失败：'+error.message;}
+      },3000);
+    }
+  }else if(trainingPollTimer){
+    clearInterval(trainingPollTimer);
+    trainingPollTimer=null;
+  }
+}
+function galleryEntry(container, item, active, onOpen, selectable=true, selectionGroup='export'){
+  const row=document.createElement('div');
+  row.className='gallery-item'+(active?' active':'');
+  if(item.recognized||item.status==='annotated') row.classList.add('completed');
+  row.addEventListener('click',onOpen);
+  if(selectable){
+    const selectedSet=selectionGroup==='recognition'
+      ? selectedRecognitionSamples
+      : selectedExportSamples;
+    const checkbox=document.createElement('input');
+    checkbox.type='checkbox';
+    checkbox.checked=selectedSet.has(item.sample_id);
+    checkbox.setAttribute('aria-label','选择'+item.name);
+    checkbox.addEventListener('click',event=>event.stopPropagation());
+    checkbox.addEventListener('change',()=>{
+      if(checkbox.checked) selectedSet.add(item.sample_id);
+      else selectedSet.delete(item.sample_id);
+      if(selectionGroup==='recognition') renderRecognitionGallery();
+      else renderAnnotationGallery();
+    });
+    row.appendChild(checkbox);
+  }
+  const thumb=document.createElement('img');
+  thumb.src=item.image_url;
+  thumb.alt='';
+  const name=document.createElement('span');
+  name.className='gallery-name';
+  name.title=item.name||item.sample_id;
+  name.textContent=item.name||item.sample_id;
+  row.append(thumb,name);
+  container.appendChild(row);
+}
+function renderRecognitionGallery(){
+  const gallery=$('recognitionGallery');
+  gallery.innerHTML='';
+  for(const item of uploadedImages){
+    galleryEntry(gallery,item,currentRecognition?.sample_id===item.sample_id,()=>recognizeImage(item),true,'recognition');
+  }
+  for(const item of projectSamples){
+    galleryEntry(gallery,item,currentRecognition?.sample_id===item.sample_id,()=>recognizeImage(item),true,'recognition');
+  }
+  $('btnRemoveRecognitionSamples').disabled=selectedRecognitionSamples.size===0;
+}
+function renderAnnotationGallery(){
+  const gallery=$('annotationGallery');
+  gallery.innerHTML='';
+  const shownSamples=new Set();
+  for(const item of annotationItems){
+    if(shownSamples.has(item.sample_id)) continue;
+    shownSamples.add(item.sample_id);
+    const displayItem={
+      ...item,
+      name:`${item.name||item.sample_id} · ${item.status==='annotated'?'已修注':'待修正'}`,
+    };
+    galleryEntry(gallery,displayItem,annotationState.task?.task_id===item.task_id,()=>loadAnnotation(item.task_id));
+  }
+  if(!annotationItems.length){
+    const empty=document.createElement('div');
+    empty.className='hint';
+    empty.textContent='暂无回流图片。可在识别页将图片回流到这里。';
+    gallery.appendChild(empty);
+  }
+}
+async function loadUploads(){
+  uploadedImages=await api('/api/uploads');
+  renderRecognitionGallery();
+}
+async function loadProjectSamples(){
+  const button=$('btnLoadProjectSamples');
+  button.disabled=true;
+  $('uploadMsg').textContent='正在加载项目候选图片…';
+  try{
+    const samples=await api('/api/samples');
+    projectSamples=samples.map(item=>({
+      ...item,
+      sample_id:item.id,
+      name:`${item.id} · 平均置信度 ${Math.round(item.mean_confidence*100)}%`,
+      image_url:item.image,
+      is_project_sample:true,
+    }));
+    selectedRecognitionSamples.clear();
+    renderRecognitionGallery();
+    $('uploadMsg').textContent=`已按待处理反馈优先、低置信度优先加载 ${projectSamples.length} 张项目候选图片；评分按当前模型版本缓存。`;
+  }catch(error){
+    $('uploadMsg').textContent='加载项目候选图片失败：'+error.message;
+  }finally{button.disabled=false;}
+}
+ $('btnRemoveRecognitionSamples').onclick=removeSelectedRecognitionSamples;
+function removeSelectedRecognitionSamples(){
+  const selected=selectedRecognitionSamples;
+  if(!selected.size) return;
+  uploadedImages=uploadedImages.filter(item=>!selected.has(item.sample_id));
+  projectSamples=projectSamples.filter(item=>!selected.has(item.sample_id));
+  if(currentRecognition&&selected.has(currentRecognition.sample_id))
+    clearCurrentRecognition('所选图片已从当前列表移除。');
+  selectedRecognitionSamples.clear();
+  renderRecognitionGallery();
+  $('uploadMsg').textContent='已从当前列表移除选中项；项目原图和服务器上传文件未删除。';
+}
+function clearCurrentRecognition(message){
+  currentRecognition=null;
+  $('photo').style.display='none';
+  $('photo').removeAttribute('src');
+  $('overlay').getContext('2d').clearRect(0,0,$('overlay').width,$('overlay').height);
+  $('placeholder').style.display='block';
+  $('btnReflow').disabled=true;
+  $('btnFb').disabled=true;
+  $('latency').textContent='';
+  $('recognizeMsg').textContent=message;
+  renderRecognitionGallery();
+}
+function removeCurrentRecognitionFromGallery(message){
+  if(!currentRecognition) return;
+  const sampleId=currentRecognition.sample_id;
+  uploadedImages=uploadedImages.filter(item=>item.sample_id!==sampleId);
+  projectSamples=projectSamples.filter(item=>item.sample_id!==sampleId);
+  selectedRecognitionSamples.delete(sampleId);
+  clearCurrentRecognition(message);
+}
+async function uploadFolder(files){
+  const images=Array.from(files).filter(file=>/\.(bmp|jpe?g|png|tiff?|webp)$/i.test(file.name));
+  if(!images.length){
+    $('uploadMsg').textContent='所选文件夹中没有支持的图片文件。';
+    return;
+  }
+  let uploaded=0, failed=[];
+  $('btnChooseFolder').disabled=true;
+  for(let index=0;index<images.length;index++){
+    const form=new FormData();
+    form.append('file',images[index],images[index].name);
+    try{
+      const response=await fetch('/api/uploads',{method:'POST',body:form});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok) throw new Error(result.error||`HTTP ${response.status}`);
+      uploadedImages.push(result);
+      uploaded++;
+      renderRecognitionGallery();
+      $('uploadMsg').textContent=`正在加载图片 ${index+1}/${images.length}…`;
+    }catch(error){failed.push(`${images[index].name}: ${error.message}`);}
+  }
+  $('btnChooseFolder').disabled=false;
+  $('uploadMsg').textContent=failed.length
+    ? `已加载 ${uploaded} 张；${failed.length} 张失败：${failed.join('；')}`
+    : `已加载 ${uploaded} 张图片，点击左侧图片即可识别。`;
+}
+async function recognizeImage(image){
+  currentRecognition=null;
+  $('btnReflow').disabled=true;
+  $('btnFb').disabled=true;
+  $('latency').textContent='';
+  $('recognizeMsg').textContent='正在识别 '+image.name+'…';
+  $('photo').style.display='none';
+  $('placeholder').style.display='block';
+  $('overlay').getContext('2d').clearRect(0,0,$('overlay').width,$('overlay').height);
+  try{
+    const payload=image.is_project_sample
+      ? {sample_id:image.sample_id}
+      : {upload_id:image.id};
+    const result=await api('/api/recognize',payload);
+    currentRecognition={
+      ...result,
+      upload_id:image.is_project_sample?null:image.id,
+      sample_id:image.sample_id,
+    };
+    image.recognized=true;
+    const photo=$('photo');
+    photo.onload=()=>draw(result.boxes,result.width,result.height);
+    photo.onerror=()=>$('recognizeMsg').textContent='图片加载失败。';
+    photo.src=result.image;
+    photo.style.display='block';
+    $('placeholder').style.display='none';
+    if(photo.complete&&photo.naturalWidth) draw(result.boxes,result.width,result.height);
+    $('latency').textContent=`${result.boxes.length} 个检测框 · ${result.latency_ms} ms · ${result.model_version}`;
+    $('btnReflow').disabled=false;
+    updateFeedbackButton();
+    $('recognizeMsg').textContent=`${image.name} 识别完成。${result.boxes.length} 个检测框。`;
+    $('feedbackMsg').textContent='';
+    $('reflowMsg').textContent='';
+    if(image.is_project_sample){
+      image.recognized=true;
+    }
+    renderRecognitionGallery();
+  }catch(error){
+    $('recognizeMsg').textContent='识别失败：'+error.message;
+  }
+}
+function showExport(blob){
+  const link=document.createElement('a');
+  const objectUrl=URL.createObjectURL(blob);
+  link.href=objectUrl;
+  link.download='feedback_reflow_annotations.json';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(objectUrl),10000);
+}
+async function exportSelectedAnnotations(){
+  const sampleIds=Array.from(selectedExportSamples);
+  if(!sampleIds.length){
+    throw new Error('请先勾选要合并导出的图片。');
+  }
+  const response=await fetch('/api/annotations/export',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({sample_ids:sampleIds}),
+  });
+  if(!response.ok){
+    const data=await response.json().catch(()=>({}));
+    throw new Error(data.error||`HTTP ${response.status}`);
+  }
+  showExport(await response.blob());
+  return sampleIds.length;
+}
+function draw(boxes, w, h){
+  const img=$('photo'), cv=$('overlay');
+  const dispW = img.clientWidth, dispH = img.clientHeight;
+  cv.width=dispW; cv.height=dispH;
+  cv.style.left=img.offsetLeft+'px'; cv.style.top=img.offsetTop+'px';
+  const ctx=cv.getContext('2d'); ctx.clearRect(0,0,dispW,dispH);
+  const sx=dispW/w, sy=dispH/h;
+  ctx.lineWidth=2; ctx.font='12px Microsoft YaHei';
+  boxes.forEach(b=>{
+    const [x1,y1,x2,y2]=b.box;
+    ctx.strokeStyle='#E07B39'; ctx.strokeRect(x1*sx,y1*sy,(x2-x1)*sx,(y2-y1)*sy);
+    const label=b.text||'（无识别文本）';
+    const labelX=x1*sx, labelY=Math.max(0,y1*sy-18);
+    const labelWidth=Math.max(1,Math.min(dispW-labelX,ctx.measureText(label).width+8));
+    ctx.fillStyle='rgba(46,91,154,.88)'; ctx.fillRect(labelX,labelY,labelWidth,18);
+    ctx.fillStyle='#fff'; ctx.fillText(label,labelX+4,labelY+13,Math.max(1,labelWidth-8));
+  });
+}
+function annotationPoint(event){
+  const canvas=$('annotationCanvas'), rect=canvas.getBoundingClientRect();
+  return {
+    x:(event.clientX-rect.left)*annotationState.task.width/rect.width,
+    y:(event.clientY-rect.top)*annotationState.task.height/rect.height,
+  };
+}
+function setAnnotationSelection(index){
+  annotationState.selected=index;
+  const box=annotationState.boxes[index];
+  $('annotationText').value=box?box.text:'';
+  $('annotationText').disabled=!box||trainingInProgress;
+  $('selectedBoxLabel').textContent=box?'已选择文本框':'未选择文本框';
+  drawAnnotation();
+}
+function drawAnnotation(){
+  const task=annotationState.task, img=$('annotationPhoto'), canvas=$('annotationCanvas');
+  if(!task||!img.complete||!img.naturalWidth) return;
+  const displayWidth=img.clientWidth, displayHeight=img.clientHeight;
+  if(!displayWidth||!displayHeight) return;
+  canvas.width=displayWidth; canvas.height=displayHeight;
+  canvas.style.left=img.offsetLeft+'px'; canvas.style.top=img.offsetTop+'px';
+  const ctx=canvas.getContext('2d');
+  ctx.clearRect(0,0,displayWidth,displayHeight);
+  const sx=displayWidth/task.width, sy=displayHeight/task.height;
+  annotationState.boxes.forEach((box,index)=>{
+    const x=box.x1*sx, y=box.y1*sy, width=(box.x2-box.x1)*sx, height=(box.y2-box.y1)*sy;
+    const missingText=!(box.text||'').trim();
+    ctx.strokeStyle=missingText?'#C62828':index===annotationState.selected?'#2E5B9A':'#E07B39';
+    ctx.lineWidth=index===annotationState.selected?3:2;
+    ctx.strokeRect(x,y,width,height);
+    ctx.fillStyle=missingText?'rgba(198,40,40,.92)':'rgba(46,91,154,.88)';
+    ctx.fillRect(x,y-17,Math.min(displayWidth-x,Math.max(80,width)),17);
+    ctx.fillStyle='#fff'; ctx.font='12px Microsoft YaHei';
+    ctx.fillText(box.text||'请填写文本',x+3,y-4,Math.max(1,displayWidth-x-6));
+    if(index===annotationState.selected){
+      for(const [hx,hy] of [[x,y],[x+width,y],[x,y+height],[x+width,y+height]]){
+        ctx.fillStyle='#fff'; ctx.strokeStyle='#2E5B9A'; ctx.lineWidth=2;
+        ctx.fillRect(hx-4,hy-4,8,8); ctx.strokeRect(hx-4,hy-4,8,8);
+      }
+    }
+  });
+}
+function boxAt(x,y){
+  for(let i=annotationState.boxes.length-1;i>=0;i--){
+    const b=annotationState.boxes[i];
+    if(x>=b.x1&&x<=b.x2&&y>=b.y1&&y<=b.y2) return i;
+  }
+  return -1;
+}
+function boxCornerAt(box,x,y){
+  const canvas=$('annotationCanvas');
+  const radius=10*annotationState.task.width/canvas.clientWidth;
+  const corners=[
+    ['nw',box.x1,box.y1],['ne',box.x2,box.y1],
+    ['sw',box.x1,box.y2],['se',box.x2,box.y2],
+  ];
+  for(const [name,cx,cy] of corners){
+    if(Math.hypot((x-cx),(y-cy))<=radius) return name;
+  }
+  return null;
+}
+function clamp(value,min,max){return Math.max(min,Math.min(max,value));}
+$('annotationCanvas').addEventListener('pointerdown',event=>{
+  if(!annotationState.task||trainingInProgress) return;
+  event.currentTarget.focus({preventScroll:true});
+  const point=annotationPoint(event), selected=annotationState.selected;
+  const wasDirty=annotationState.dirty;
+  const selectedBox=annotationState.boxes[selected];
+  if(selectedBox){
+    const corner=boxCornerAt(selectedBox,point.x,point.y);
+    if(corner){
+      annotationState.drag={type:'resize',index:selected,corner,original:{...selectedBox}};
+      event.currentTarget.setPointerCapture(event.pointerId); return;
+    }
+  }
+  const hit=boxAt(point.x,point.y);
+  if(hit>=0){
+    setAnnotationSelection(hit);
+    annotationState.drag={type:'move',index:hit,start:point,original:{...annotationState.boxes[hit]}};
+  }else{
+    const box={x1:point.x,y1:point.y,x2:point.x,y2:point.y,text:''};
+    annotationState.boxes.push(box);
+    annotationState.dirty=true;
+    const index=annotationState.boxes.length-1;
+    setAnnotationSelection(index);
+    annotationState.drag={type:'create',index,start:point,dirtyBefore:wasDirty};
+  }
+  event.currentTarget.setPointerCapture(event.pointerId);
+});
+$('annotationCanvas').addEventListener('pointermove',event=>{
+  const drag=annotationState.drag;
+  if(!drag) return;
+  const point=annotationPoint(event), task=annotationState.task;
+  const box=annotationState.boxes[drag.index];
+  annotationState.dirty=true;
+  if(drag.type==='create'){
+    box.x1=Math.min(drag.start.x,point.x); box.x2=Math.max(drag.start.x,point.x);
+    box.y1=Math.min(drag.start.y,point.y); box.y2=Math.max(drag.start.y,point.y);
+  }else if(drag.type==='move'){
+    const original=drag.original, dx=point.x-drag.start.x, dy=point.y-drag.start.y;
+    const width=original.x2-original.x1, height=original.y2-original.y1;
+    box.x1=clamp(original.x1+dx,0,task.width-width); box.x2=box.x1+width;
+    box.y1=clamp(original.y1+dy,0,task.height-height); box.y2=box.y1+height;
+  }else{
+    const original=drag.original, corner=drag.corner;
+    if(corner.includes('w')) box.x1=clamp(point.x,0,original.x2-2);
+    else box.x2=clamp(point.x,original.x1+2,task.width);
+    if(corner.includes('n')) box.y1=clamp(point.y,0,original.y2-2);
+    else box.y2=clamp(point.y,original.y1+2,task.height);
+  }
+  drawAnnotation();
+});
+function endAnnotationDrag(){
+  const drag=annotationState.drag;
+  if(!drag) return;
+  if(drag.type==='create'){
+    const box=annotationState.boxes[drag.index];
+    if(box.x2-box.x1<2||box.y2-box.y1<2){
+      annotationState.boxes.splice(drag.index,1);
+      annotationState.dirty=drag.dirtyBefore;
+      setAnnotationSelection(-1);
+    }
+  }
+  annotationState.drag=null;
+  drawAnnotation();
+}
+$('annotationCanvas').addEventListener('pointerup',endAnnotationDrag);
+$('annotationCanvas').addEventListener('pointercancel',endAnnotationDrag);
+$('annotationText').addEventListener('input',()=>{
+  const box=annotationState.boxes[annotationState.selected];
+  if(box){
+    box.text=$('annotationText').value;
+    annotationState.dirty=true;
+    drawAnnotation();
+    if($('annotationMsg').dataset.errorCode==='missing-text'
+      &&!annotationState.boxes.some(item=>!(item.text||'').trim())){
+      clearAnnotationError();
+      $('annotationMsg').textContent='';
+    }
+  }
+});
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Backspace'||annotationState.selected<0||trainingInProgress) return;
+  if(event.target.closest('input,textarea,select,button,[contenteditable="true"]')) return;
+  event.preventDefault();
+  const index=annotationState.selected;
+  annotationState.boxes.splice(index,1);
+  annotationState.dirty=true;
+  setAnnotationSelection(-1);
+});
+let annotationSaving=false;
+async function loadAnnotation(taskId){
+  if(annotationState.task?.task_id===taskId) return;
+  if(!await submitAnnotation()) return;
+  $('annotationMsg').textContent='正在加载任务…';
+  try{
+    const task=await api('/api/queue/'+encodeURIComponent(taskId));
+    annotationState={task,selected:-1,drag:null,dirty:false,boxes:(task.boxes||[]).map(item=>{
+      const b=item.box;
+      return {x1:b[0],y1:b[1],x2:b[2],y2:b[3],text:item.text||''};
+    })};
+    const image=$('annotationPhoto');
+    image.onload=drawAnnotation;
+    image.onerror=()=>$('annotationMsg').textContent='图像加载失败。';
+    image.src=task.image_url; image.style.display='block';
+    $('annotationPlaceholder').style.display='none';
+    $('annotationText').disabled=true;
+    $('btnSaveAnnotation').disabled=trainingInProgress;
+    clearAnnotationError();
+    $('annotationMsg').textContent=`${task.sample_id} · ${task.width}×${task.height} · ${annotationState.boxes.length} 个预标注框`;
+    if(image.complete&&image.naturalWidth) drawAnnotation();
+    renderAnnotationGallery();
+  }catch(error){$('annotationMsg').textContent='加载失败：'+error.message;}
+}
+async function submitAnnotation(force=false){
+  const task=annotationState.task;
+  if(!task||(!force&&!annotationState.dirty)) return true;
+  if(annotationSaving) return false;
+  const missingText=annotationState.boxes.some(box=>!(box.text||'').trim());
+  if(missingText){
+    const message='有标注框尚未填写文本，请填写红色标注框后重试。';
+    setAnnotationError(message,'missing-text');
+    showToast('提交失败：标注框文本未填写。');
+    drawAnnotation();
+    return false;
+  }
+  annotationSaving=true;
+  $('btnSaveAnnotation').disabled=true;
+  try{
+    const result=await api(`/api/queue/${encodeURIComponent(task.task_id)}/annotation`,{
+      boxes:annotationState.boxes
+    });
+    annotationState.task=result.task;
+    annotationState.dirty=false;
+    clearAnnotationError();
+    $('annotationMsg').textContent=`修注已提交：${result.task.sample_id}，${result.task.annotated_boxes.length} 个文本框。`;
+    await refresh();
+    return true;
+  }catch(error){
+    const message=error.message.replace(/第\s*\d+\s*个文本框/g,'某个标注框');
+    setAnnotationError(message,'submit');
+    showToast('提交失败：'+message);
+  }
+  finally{
+    annotationSaving=false;
+    $('btnSaveAnnotation').disabled=trainingInProgress||!annotationState.task;
+  }
+  return false;
+}
+$('btnSaveAnnotation').onclick=()=>submitAnnotation(true);
+$('btnRemoveReflow').onclick=async()=>{
+  const sampleIds=Array.from(selectedExportSamples);
+  if(!sampleIds.length){
+    $('annotationActionMsg').textContent='请先勾选要移除的回流图片。';
+    return;
+  }
+  const button=$('btnRemoveReflow');
+  button.disabled=true;
+  $('annotationActionMsg').textContent='正在从回流图片中移除…';
+  try{
+    if(annotationState.task&&sampleIds.includes(annotationState.task.sample_id)
+      &&annotationState.dirty){
+      const invalidDraft=!annotationState.boxes.length
+        ||annotationState.boxes.some(box=>!(box.text||'').trim());
+      if(invalidDraft){
+        if(!window.confirm('当前图片有未提交修注，移除后这些修改不会保存。仍要移除吗？')){
+          $('annotationActionMsg').textContent='已取消移除。';
+          return;
+        }
+      }else if(!await submitAnnotation()){
+        $('annotationActionMsg').textContent='移除已取消：当前修注提交失败。';
+        return;
+      }
+    }
+    const result=await api('/api/queue/remove',{sample_ids:sampleIds});
+    for(const sampleId of sampleIds) selectedExportSamples.delete(sampleId);
+    if(annotationState.task&&sampleIds.includes(annotationState.task.sample_id)){
+      clearAnnotationEditor();
+      $('toast').hidden=true;
+      clearTimeout(toastTimer);
+    }
+    await refresh();
+    $('annotationActionMsg').textContent=`已移除 ${result.removed_images} 张回流图片；当前回流图片数 ${$('statReflowImages').textContent}。`;
+  }catch(error){
+    $('annotationActionMsg').textContent='移除失败：'+error.message;
+  }finally{button.disabled=false;}
+};
+$('btnExportAnnotations').onclick=async()=>{
+  const button=$('btnExportAnnotations');
+  button.disabled=true;
+  $('annotationActionMsg').textContent='正在生成 JSON 文件…';
+  try{
+    const exportedCount=await exportSelectedAnnotations();
+    $('annotationActionMsg').textContent=`已合并导出 ${exportedCount} 张图片，下载已开始。`;
+  }catch(error){$('annotationActionMsg').textContent='导出失败：'+error.message;}
+  finally{button.disabled=false;}
+};
+$('btnTrainFeedback').onclick=async()=>{
+  const button=$('btnTrainFeedback');
+  button.disabled=true;
+  if(!await submitAnnotation()){
+    button.disabled=false;
+    return;
+  }
+  $('trainingMsg').textContent='正在提交后台训练任务…';
+  try{
+    const result=await api('/api/training/start',{});
+    $('trainingMsg').textContent=`训练任务已启动：${result.job.job_id}。`;
+    await refresh();
+  }catch(error){
+    $('trainingMsg').classList.add('error');
+    $('trainingMsg').textContent='无法启动训练：'+error.message;
+    button.disabled=false;
+  }
+};
+$('btnChooseFolder').onclick=()=>$('folderInput').click();
+$('btnLoadProjectSamples').onclick=loadProjectSamples;
+$('folderInput').addEventListener('change',async event=>{
+  await uploadFolder(event.target.files);
+  event.target.value='';
+});
+$('btnFb').onclick = async ()=>{
+  if(!currentRecognition){alert('请先完成一次识别');return;}
+  const errorType=$('feedbackErrorType').value;
+  if(!errorType){$('feedbackMsg').textContent='请选择错误类型。';return;}
+  $('btnFb').disabled=true;
+  try{
+    await api('/api/feedback',{
+      snapshot_id:currentRecognition.snapshot_id,
+      error_type:errorType,
+    });
+    $('feedbackMsg').textContent=`错误反馈已记录：${errorType}。`;
+    removeCurrentRecognitionFromGallery('错误反馈已提交，图片已从当前识别列表移除。');
+    try{await refresh();}
+    catch(error){$('feedbackMsg').textContent+=` 统计刷新失败：${error.message}`;}
+  }catch(error){$('feedbackMsg').textContent='反馈提交失败：'+error.message;}
+  finally{updateFeedbackButton();}
+};
+function updateFeedbackButton(){
+  const button=$('btnFb'), select=$('feedbackErrorType');
+  if(button&&select) button.disabled=!currentRecognition||!select.value;
+}
+$('feedbackErrorType').addEventListener('change',updateFeedbackButton);
+$('btnReflow').onclick = async ()=>{
+  if(!currentRecognition){alert('请先完成一次识别');return;}
+  $('btnReflow').disabled=true;
+  try{
+    const r=await api('/api/reflow',{snapshot_id:currentRecognition.snapshot_id});
+    $('reflowMsg').textContent=r.already_consumed
+      ? '该图片已纳入训练数据集，无需重复回流。'
+      : r.already_annotated
+      ? '该图片和模型版本已经完成修正标注，未重复加入队列。'
+      : r.deduplicated
+        ? `任务已存在，重复上报已合并（${r.task.report_count} 次）。`
+        : `已加入待处理队列：${r.task.task_id}。`;
+    removeCurrentRecognitionFromGallery('图片已回流并从当前识别列表移除。');
+    try{await refresh();}
+    catch(error){$('reflowMsg').textContent+=` 统计刷新失败：${error.message}`;}
+  }catch(error){$('reflowMsg').textContent='回流失败：'+error.message;}
+  finally{$('btnReflow').disabled=!currentRecognition;}
+};
+$('btnSwitch').onclick = async ()=>{
+  const v=$('verSel').value; if(!v) return;
+  $('btnSwitch').disabled=true;
+  try{
+    const r=await api('/api/deploy',{deploy_version:v});
+    $('deployMsg').textContent='版本切换成功 → '+r.active.deploy_version;
+    await refresh();
+  }catch(error){$('deployMsg').textContent='版本切换失败：'+error.message;}
+  finally{$('btnSwitch').disabled=false;}
+};
+function setPageMode(mode){
+  const annotation=mode==='annotation';
+  $('recognitionPage').hidden=annotation;
+  $('annotationPage').hidden=!annotation;
+  $('tabRecognition').classList.toggle('active',!annotation);
+  $('tabAnnotation').classList.toggle('active',annotation);
+  if(annotation) requestAnimationFrame(drawAnnotation);
+}
+$('tabRecognition').onclick=()=>setPageMode('recognition');
+$('tabAnnotation').onclick=()=>setPageMode('annotation');
+window.onload=async ()=>{
+  try{await Promise.all([refresh(),loadUploads()]);}
+  catch(error){$('recognizeMsg').textContent='页面初始化失败：'+error.message;}
+};
+</script>
+</body>
+</html>

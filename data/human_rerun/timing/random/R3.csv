@@ -1,0 +1,11 @@
+﻿task_key,sample_id,round,group,annotation_mode,elapsed_seconds,verified_boxes,deleted_false_positives,added_missed_boxes,corrected_texts,notes
+random:R3:SROIE-X51005715451,SROIE-X51005715451,3,random,prelabel,267,46,25,3,1,
+random:R3:SROIE-X51005719893,SROIE-X51005719893,3,random,prelabel,205,39,17,2,0,
+random:R3:SROIE-X51005719904,SROIE-X51005719904,3,random,prelabel,180,39,21,0,0,
+random:R3:SROIE-X51005719917,SROIE-X51005719917,3,random,prelabel,198,71,10,2,1,
+random:R3:SROIE-X51005763940,SROIE-X51005763940,3,random,prelabel,119,54,7,0,1,
+random:R3:SROIE-X51006555814,SROIE-X51006555814,3,random,prelabel,242,77,17,3,11,
+random:R3:SROIE-X51006556732,SROIE-X51006556732,3,random,prelabel,202,62,13,4,5,
+random:R3:SROIE-X51006556828,SROIE-X51006556828,3,random,prelabel,197,88,14,1,10,
+random:R3:SROIE-X51006679222,SROIE-X51006679222,3,random,prelabel,126,45,6,2,2,
+random:R3:SROIE-X51007419197,SROIE-X51007419197,3,random,prelabel,106,36,5,1,0,

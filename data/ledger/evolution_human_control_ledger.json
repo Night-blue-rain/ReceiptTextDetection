@@ -1,0 +1,226 @@
+[
+  {
+    "round": 2,
+    "time": "2026-12-28 10:43:22",
+    "strategy": "随机补样同预算对照",
+    "dataset_version": "DS-human-random-v2",
+    "model_version": "M-human-random-v2",
+    "n_images": 20,
+    "n_boxes": 1058,
+    "source_composition": {
+      "公开数据(SROIE/ICDAR2019)": 20
+    },
+    "difficulty_distribution": {
+      "模糊/低对比": 6,
+      "长文本行": 15,
+      "光照不均": 16,
+      "密集小字": 2,
+      "常规": 3
+    },
+    "metrics": {
+      "map50": 0.8432,
+      "precision": 0.4437,
+      "recall": 0.9335,
+      "text_acc_line": 0.7463,
+      "text_acc_char": 0.9574,
+      "latency_ms": 100.42,
+      "model_size_mb": 5.242
+    },
+    "increment": {
+      "d_map50": 0.0714,
+      "d_text_acc_line": -0.0673,
+      "d_text_acc_char": -0.0086
+    },
+    "error_types": {
+      "模糊/低对比": 174,
+      "倾斜/透视": 339,
+      "密集小字": 3862,
+      "长文本行": 89,
+      "光照不均": 3739
+    },
+    "reproduce_triplet": {
+      "dataset_version": "DS-human-random-v2",
+      "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+      "code_version": "fdbb4ca79b089a82"
+    },
+    "human_annotation": {
+      "images_this_round": 10,
+      "elapsed_seconds": 2128.0,
+      "correction_stats": {
+        "random:R2:SROIE-X51007339146": {
+          "verified_boxes": 49,
+          "deleted_false_positives": 20,
+          "added_missed_boxes": 3,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X00016469669": {
+          "verified_boxes": 26,
+          "deleted_false_positives": 2,
+          "added_missed_boxes": 7,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005663280": {
+          "verified_boxes": 46,
+          "deleted_false_positives": 10,
+          "added_missed_boxes": 13,
+          "corrected_texts": 1
+        },
+        "random:R2:SROIE-X51005442361": {
+          "verified_boxes": 41,
+          "deleted_false_positives": 7,
+          "added_missed_boxes": 24,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005724629": {
+          "verified_boxes": 61,
+          "deleted_false_positives": 5,
+          "added_missed_boxes": 7,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51008099048": {
+          "verified_boxes": 41,
+          "deleted_false_positives": 13,
+          "added_missed_boxes": 2,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005441407": {
+          "verified_boxes": 45,
+          "deleted_false_positives": 12,
+          "added_missed_boxes": 10,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005745296": {
+          "verified_boxes": 60,
+          "deleted_false_positives": 5,
+          "added_missed_boxes": 7,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005724627": {
+          "verified_boxes": 65,
+          "deleted_false_positives": 8,
+          "added_missed_boxes": 2,
+          "corrected_texts": 0
+        },
+        "random:R2:SROIE-X51005676536": {
+          "verified_boxes": 68,
+          "deleted_false_positives": 14,
+          "added_missed_boxes": 3,
+          "corrected_texts": 0
+        }
+      }
+    },
+    "control_group": true
+  },
+  {
+    "round": 3,
+    "time": "2026-12-28 11:39:43",
+    "strategy": "随机补样同预算对照",
+    "dataset_version": "DS-human-random-v3",
+    "model_version": "M-human-random-v3",
+    "n_images": 30,
+    "n_boxes": 1633,
+    "source_composition": {
+      "公开数据(SROIE/ICDAR2019)": 30
+    },
+    "difficulty_distribution": {
+      "模糊/低对比": 9,
+      "长文本行": 25,
+      "光照不均": 26,
+      "密集小字": 2,
+      "常规": 3
+    },
+    "metrics": {
+      "map50": 0.8642,
+      "precision": 0.566,
+      "recall": 0.9325,
+      "text_acc_line": 0.7508,
+      "text_acc_char": 0.9598,
+      "latency_ms": 87.6,
+      "model_size_mb": 5.242
+    },
+    "increment": {
+      "d_map50": 0.021,
+      "d_text_acc_line": 0.0045,
+      "d_text_acc_char": 0.0024
+    },
+    "error_types": {
+      "模糊/低对比": 91,
+      "倾斜/透视": 241,
+      "密集小字": 2406,
+      "长文本行": 131,
+      "光照不均": 2334
+    },
+    "reproduce_triplet": {
+      "dataset_version": "DS-human-random-v3",
+      "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+      "code_version": "fdbb4ca79b089a82"
+    },
+    "human_annotation": {
+      "images_this_round": 10,
+      "elapsed_seconds": 1842.0,
+      "correction_stats": {
+        "random:R3:SROIE-X51006679222": {
+          "verified_boxes": 45,
+          "deleted_false_positives": 6,
+          "added_missed_boxes": 2,
+          "corrected_texts": 2
+        },
+        "random:R3:SROIE-X51007419197": {
+          "verified_boxes": 36,
+          "deleted_false_positives": 5,
+          "added_missed_boxes": 1,
+          "corrected_texts": 0
+        },
+        "random:R3:SROIE-X51005719893": {
+          "verified_boxes": 39,
+          "deleted_false_positives": 17,
+          "added_missed_boxes": 2,
+          "corrected_texts": 0
+        },
+        "random:R3:SROIE-X51005715451": {
+          "verified_boxes": 46,
+          "deleted_false_positives": 25,
+          "added_missed_boxes": 3,
+          "corrected_texts": 1
+        },
+        "random:R3:SROIE-X51006555814": {
+          "verified_boxes": 77,
+          "deleted_false_positives": 17,
+          "added_missed_boxes": 3,
+          "corrected_texts": 11
+        },
+        "random:R3:SROIE-X51006556732": {
+          "verified_boxes": 62,
+          "deleted_false_positives": 13,
+          "added_missed_boxes": 4,
+          "corrected_texts": 5
+        },
+        "random:R3:SROIE-X51005719904": {
+          "verified_boxes": 39,
+          "deleted_false_positives": 21,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "random:R3:SROIE-X51005763940": {
+          "verified_boxes": 54,
+          "deleted_false_positives": 7,
+          "added_missed_boxes": 0,
+          "corrected_texts": 1
+        },
+        "random:R3:SROIE-X51006556828": {
+          "verified_boxes": 88,
+          "deleted_false_positives": 14,
+          "added_missed_boxes": 1,
+          "corrected_texts": 10
+        },
+        "random:R3:SROIE-X51005719917": {
+          "verified_boxes": 71,
+          "deleted_false_positives": 10,
+          "added_missed_boxes": 2,
+          "corrected_texts": 1
+        }
+      }
+    },
+    "control_group": true
+  }
+]

@@ -1,0 +1,848 @@
+[
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t0.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 0,
+    "scale": 0.8747949699289229,
+    "n_boxes": 9
+  },
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t1.jpg",
+    "split": "val",
+    "x": 178,
+    "y": 0,
+    "scale": 0.8747949699289229,
+    "n_boxes": 9
+  },
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t2.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 544,
+    "scale": 0.8747949699289229,
+    "n_boxes": 26
+  },
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t3.jpg",
+    "split": "val",
+    "x": 178,
+    "y": 544,
+    "scale": 0.8747949699289229,
+    "n_boxes": 20
+  },
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t4.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 960,
+    "scale": 0.8747949699289229,
+    "n_boxes": 21
+  },
+  {
+    "sample_id": "SROIE-X51008099083",
+    "tile": "X51008099083_t5.jpg",
+    "split": "val",
+    "x": 178,
+    "y": 960,
+    "scale": 0.8747949699289229,
+    "n_boxes": 16
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 17
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t1.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 14
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 19
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t3.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 18
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 1
+  },
+  {
+    "sample_id": "SROIE-X51005442384",
+    "tile": "X51005442384_t5.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 1
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.8579088471849866,
+    "n_boxes": 14
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t1.jpg",
+    "split": "train",
+    "x": 162,
+    "y": 0,
+    "scale": 0.8579088471849866,
+    "n_boxes": 12
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.8579088471849866,
+    "n_boxes": 31
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t3.jpg",
+    "split": "train",
+    "x": 162,
+    "y": 544,
+    "scale": 0.8579088471849866,
+    "n_boxes": 28
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.8579088471849866,
+    "n_boxes": 22
+  },
+  {
+    "sample_id": "SROIE-X51005677328",
+    "tile": "X51005677328_t5.jpg",
+    "split": "train",
+    "x": 162,
+    "y": 960,
+    "scale": 0.8579088471849866,
+    "n_boxes": 23
+  },
+  {
+    "sample_id": "SROIE-X51006466060",
+    "tile": "X51006466060_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 27
+  },
+  {
+    "sample_id": "SROIE-X51006466060",
+    "tile": "X51006466060_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 271,
+    "scale": 1.0,
+    "n_boxes": 31
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.9232544720138488,
+    "n_boxes": 15
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t1.jpg",
+    "split": "train",
+    "x": 166,
+    "y": 0,
+    "scale": 0.9232544720138488,
+    "n_boxes": 11
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.9232544720138488,
+    "n_boxes": 29
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t3.jpg",
+    "split": "train",
+    "x": 166,
+    "y": 544,
+    "scale": 0.9232544720138488,
+    "n_boxes": 19
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.9232544720138488,
+    "n_boxes": 20
+  },
+  {
+    "sample_id": "SROIE-X51006311764",
+    "tile": "X51006311764_t5.jpg",
+    "split": "train",
+    "x": 166,
+    "y": 960,
+    "scale": 0.9232544720138488,
+    "n_boxes": 15
+  },
+  {
+    "sample_id": "SROIE-X51005453804",
+    "tile": "X51005453804_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 26
+  },
+  {
+    "sample_id": "SROIE-X51005453804",
+    "tile": "X51005453804_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 235,
+    "scale": 1.0,
+    "n_boxes": 35
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 21
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t1.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 12
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 25
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t3.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 12
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 1
+  },
+  {
+    "sample_id": "SROIE-X51005442378",
+    "tile": "X51005442378_t5.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 20
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t1.jpg",
+    "split": "train",
+    "x": 173,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 20
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 30
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t3.jpg",
+    "split": "train",
+    "x": 173,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 37
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 697,
+    "scale": 1.0,
+    "n_boxes": 23
+  },
+  {
+    "sample_id": "SROIE-X51006008073",
+    "tile": "X51006008073_t5.jpg",
+    "split": "train",
+    "x": 173,
+    "y": 697,
+    "scale": 1.0,
+    "n_boxes": 30
+  },
+  {
+    "sample_id": "SROIE-X51005605333",
+    "tile": "X51005605333_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.9211283822682786,
+    "n_boxes": 12
+  },
+  {
+    "sample_id": "SROIE-X51005605333",
+    "tile": "X51005605333_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.9211283822682786,
+    "n_boxes": 28
+  },
+  {
+    "sample_id": "SROIE-X51005605333",
+    "tile": "X51005605333_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.9211283822682786,
+    "n_boxes": 22
+  },
+  {
+    "sample_id": "SROIE-X51005663293",
+    "tile": "X51005663293_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.7744433688286544,
+    "n_boxes": 11
+  },
+  {
+    "sample_id": "SROIE-X51005663293",
+    "tile": "X51005663293_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.7744433688286544,
+    "n_boxes": 38
+  },
+  {
+    "sample_id": "SROIE-X51005663293",
+    "tile": "X51005663293_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.7744433688286544,
+    "n_boxes": 27
+  },
+  {
+    "sample_id": "SROIE-X51007391372",
+    "tile": "X51007391372_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.8993816750983699,
+    "n_boxes": 24
+  },
+  {
+    "sample_id": "SROIE-X51007391372",
+    "tile": "X51007391372_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.8993816750983699,
+    "n_boxes": 46
+  },
+  {
+    "sample_id": "SROIE-X51007391372",
+    "tile": "X51007391372_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.8993816750983699,
+    "n_boxes": 15
+  },
+  {
+    "sample_id": "SROIE-X51007339642",
+    "tile": "X51007339642_t0.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 0,
+    "scale": 0.9034443817052513,
+    "n_boxes": 18
+  },
+  {
+    "sample_id": "SROIE-X51007339642",
+    "tile": "X51007339642_t1.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 544,
+    "scale": 0.9034443817052513,
+    "n_boxes": 40
+  },
+  {
+    "sample_id": "SROIE-X51007339642",
+    "tile": "X51007339642_t2.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 960,
+    "scale": 0.9034443817052513,
+    "n_boxes": 17
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.6840530141085934,
+    "n_boxes": 8
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t1.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 0,
+    "scale": 0.6840530141085934,
+    "n_boxes": 26
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.6840530141085934,
+    "n_boxes": 7
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t3.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 544,
+    "scale": 0.6840530141085934,
+    "n_boxes": 23
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.6840530141085934,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005361946",
+    "tile": "X51005361946_t5.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 960,
+    "scale": 0.6840530141085934,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51007339639",
+    "tile": "X51007339639_t0.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 0,
+    "scale": 0.8993816750983699,
+    "n_boxes": 18
+  },
+  {
+    "sample_id": "SROIE-X51007339639",
+    "tile": "X51007339639_t1.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 544,
+    "scale": 0.8993816750983699,
+    "n_boxes": 40
+  },
+  {
+    "sample_id": "SROIE-X51007339639",
+    "tile": "X51007339639_t2.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 960,
+    "scale": 0.8993816750983699,
+    "n_boxes": 17
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 6
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t1.jpg",
+    "split": "train",
+    "x": 244,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 6
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 10
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t3.jpg",
+    "split": "train",
+    "x": 244,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 15
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 784,
+    "scale": 1.0,
+    "n_boxes": 11
+  },
+  {
+    "sample_id": "SROIE-X51005719862",
+    "tile": "X51005719862_t5.jpg",
+    "split": "train",
+    "x": 244,
+    "y": 784,
+    "scale": 1.0,
+    "n_boxes": 16
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.22805017103762829,
+    "n_boxes": 23
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t1.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 0,
+    "scale": 0.22805017103762829,
+    "n_boxes": 23
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.22805017103762829,
+    "n_boxes": 14
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t3.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 544,
+    "scale": 0.22805017103762829,
+    "n_boxes": 15
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.22805017103762829,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51007231370",
+    "tile": "X51007231370_t5.jpg",
+    "split": "train",
+    "x": 491,
+    "y": 960,
+    "scale": 0.22805017103762829,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 14
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t1.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 13
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 22
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t3.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 12
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 887,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005442397",
+    "tile": "X51005442397_t5.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 887,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 14
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t1.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 4
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 9
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t3.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 3
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t4.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 887,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005442341",
+    "tile": "X51005442341_t5.jpg",
+    "split": "train",
+    "x": 440,
+    "y": 887,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51007339651",
+    "tile": "X51007339651_t0.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 0,
+    "scale": 0.89736399326977,
+    "n_boxes": 18
+  },
+  {
+    "sample_id": "SROIE-X51007339651",
+    "tile": "X51007339651_t1.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 544,
+    "scale": 0.89736399326977,
+    "n_boxes": 39
+  },
+  {
+    "sample_id": "SROIE-X51007339651",
+    "tile": "X51007339651_t2.jpg",
+    "split": "train",
+    "x": 0,
+    "y": 960,
+    "scale": 0.89736399326977,
+    "n_boxes": 17
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t0.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 19
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t1.jpg",
+    "split": "val",
+    "x": 440,
+    "y": 0,
+    "scale": 1.0,
+    "n_boxes": 17
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t2.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 18
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t3.jpg",
+    "split": "val",
+    "x": 440,
+    "y": 544,
+    "scale": 1.0,
+    "n_boxes": 19
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t4.jpg",
+    "split": "val",
+    "x": 0,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 0
+  },
+  {
+    "sample_id": "SROIE-X51005442379",
+    "tile": "X51005442379_t5.jpg",
+    "split": "val",
+    "x": 440,
+    "y": 888,
+    "scale": 1.0,
+    "n_boxes": 1
+  }
+]

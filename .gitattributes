@@ -1,0 +1,13 @@
+/data/standard/samples.json -text whitespace=cr-at-eol
+/data/versions/DS-human-v1/** -text whitespace=cr-at-eol
+/data/versions/DS-human-v2/** -text whitespace=cr-at-eol
+/data/versions/DS-human-v3/** -text whitespace=cr-at-eol
+/data/yolo/DS-human-v1/** -text whitespace=cr-at-eol
+/data/yolo/DS-human-v2/** -text whitespace=cr-at-eol
+/data/yolo/DS-human-v3/** -text whitespace=cr-at-eol
+/models/runs/M-human-v1/** -text whitespace=cr-at-eol
+/models/runs/M-human-v2/** -text whitespace=cr-at-eol
+/models/runs/M-human-v3/** -text whitespace=cr-at-eol
+/reproduction/sroie_subset/** -text whitespace=cr-at-eol
+/reproduction/*SHA256SUMS.txt -text whitespace=cr-at-eol
+/reproduction/verify_hashes.ps1 -text whitespace=cr-at-eol

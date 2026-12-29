@@ -1,0 +1,83 @@
+{
+  "manual": {
+    "n_images": 4,
+    "mean_seconds_per_image": 554.75,
+    "total_residual_missed_boxes": 29,
+    "rows": [
+      {
+        "sample_id": "SROIE-X51005605333",
+        "elapsed_seconds": 569.0,
+        "n_final_boxes": 46,
+        "residual_missed_boxes": 2
+      },
+      {
+        "sample_id": "SROIE-X51005663293",
+        "elapsed_seconds": 580.0,
+        "n_final_boxes": 63,
+        "residual_missed_boxes": 12
+      },
+      {
+        "sample_id": "SROIE-X51006466060",
+        "elapsed_seconds": 497.0,
+        "n_final_boxes": 37,
+        "residual_missed_boxes": 2
+      },
+      {
+        "sample_id": "SROIE-X51008099083",
+        "elapsed_seconds": 573.0,
+        "n_final_boxes": 46,
+        "residual_missed_boxes": 13
+      }
+    ]
+  },
+  "prelabel": {
+    "n_images": 6,
+    "mean_seconds_per_image": 147.83,
+    "total_residual_missed_boxes": 14,
+    "rows": [
+      {
+        "sample_id": "SROIE-X51005442378",
+        "elapsed_seconds": 157.0,
+        "n_final_boxes": 35,
+        "residual_missed_boxes": 2,
+        "raw_prelabel_missed_boxes": 2
+      },
+      {
+        "sample_id": "SROIE-X51005442384",
+        "elapsed_seconds": 104.0,
+        "n_final_boxes": 39,
+        "residual_missed_boxes": 4,
+        "raw_prelabel_missed_boxes": 4
+      },
+      {
+        "sample_id": "SROIE-X51005453804",
+        "elapsed_seconds": 148.0,
+        "n_final_boxes": 41,
+        "residual_missed_boxes": 4,
+        "raw_prelabel_missed_boxes": 4
+      },
+      {
+        "sample_id": "SROIE-X51005677328",
+        "elapsed_seconds": 120.0,
+        "n_final_boxes": 61,
+        "residual_missed_boxes": 0,
+        "raw_prelabel_missed_boxes": 0
+      },
+      {
+        "sample_id": "SROIE-X51006008073",
+        "elapsed_seconds": 128.0,
+        "n_final_boxes": 62,
+        "residual_missed_boxes": 2,
+        "raw_prelabel_missed_boxes": 2
+      },
+      {
+        "sample_id": "SROIE-X51006311764",
+        "elapsed_seconds": 230.0,
+        "n_final_boxes": 48,
+        "residual_missed_boxes": 2,
+        "raw_prelabel_missed_boxes": 2
+      }
+    ],
+    "total_raw_missed_boxes": 14
+  }
+}

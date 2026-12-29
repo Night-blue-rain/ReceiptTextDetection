@@ -1,0 +1,144 @@
+{
+  "dataset_version": "DS-human-v1",
+  "created_at": "2026-12-27 17:19:33",
+  "parent_version": null,
+  "sampling_strategy": "人工冷启动分层标注",
+  "n_images": 10,
+  "n_boxes": 478,
+  "source_composition": {
+    "公开数据(SROIE/ICDAR2019)": 10
+  },
+  "difficulty_distribution": {
+    "模糊/低对比": 3,
+    "长文本行": 7,
+    "光照不均": 7,
+    "密集小字": 2,
+    "常规": 2
+  },
+  "locked_test_hash": "b920918649b009766a2089f74f7b89b78494333cd3947925104ae95b62526644",
+  "locked_test_excluded": true,
+  "items": [
+    {
+      "id": "SROIE-X51008099083",
+      "image": "data/raw_public/imgs/training/X51008099083.jpg",
+      "sha256": "49dd3eb5e7b0037bd8698ad1c412d76cc5aaa8d4be5392b7b7034477c2e68ef1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 46
+    },
+    {
+      "id": "SROIE-X51005442384",
+      "image": "data/raw_public/imgs/training/X51005442384.jpg",
+      "sha256": "57c8515cf773f0816ae34cccd3a83ab8f7bc78183c1baccf91b521444013a7f1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "密集小字",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 39
+    },
+    {
+      "id": "SROIE-X51005677328",
+      "image": "data/raw_public/imgs/training/X51005677328.jpg",
+      "sha256": "dd012eee9dee7b3c0fbda11ea08650c0263f1060c92a9cb61aea73a4ac4a07e4",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 61
+    },
+    {
+      "id": "SROIE-X51006466060",
+      "image": "data/raw_public/imgs/training/X51006466060.jpg",
+      "sha256": "c4ac31acf1e37701b9b75712bd8e69e9a070a20be31ef45e02d45f898d912dab",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "光照不均"
+      ],
+      "n_boxes": 37
+    },
+    {
+      "id": "SROIE-X51006311764",
+      "image": "data/raw_public/imgs/training/X51006311764.jpg",
+      "sha256": "d33467ac1fa12ee9b3beeef725457290462e4e89e419b26f68bca6ef89157ee5",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 48
+    },
+    {
+      "id": "SROIE-X51005453804",
+      "image": "data/raw_public/imgs/training/X51005453804.jpg",
+      "sha256": "9758674ab336ba9a8d18c098c1d209fd857004883943f75381a4af12cec7a7a7",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 41
+    },
+    {
+      "id": "SROIE-X51005442378",
+      "image": "data/raw_public/imgs/training/X51005442378.jpg",
+      "sha256": "e27348fdc86de0480e29c7cd7bc764ef64c6f1cea34375b9de9659a6e21186f1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "密集小字",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 35
+    },
+    {
+      "id": "SROIE-X51006008073",
+      "image": "data/raw_public/imgs/training/X51006008073.jpg",
+      "sha256": "bcd1d2861b332f2fb2e9a03d856d78a362d204ca1ba7d577fa7dab076ec1dc87",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行"
+      ],
+      "n_boxes": 62
+    },
+    {
+      "id": "SROIE-X51005605333",
+      "image": "data/raw_public/imgs/training/X51005605333.jpg",
+      "sha256": "a8ab9e0b080df5cb4b6c29b5ad61e22ace8f7b2da13ce2aefb7e2265f939d3c2",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 46
+    },
+    {
+      "id": "SROIE-X51005663293",
+      "image": "data/raw_public/imgs/training/X51005663293.jpg",
+      "sha256": "f501529a447f003e2f542b827933c2e72b7e6edca53be15c02d01161a1429221",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 63
+    }
+  ],
+  "sha256_manifest": "7f23af4d9a068aa2ebadc2d46bf13827a2ec6d4f75ccc50a8015899c4ee2f81c",
+  "human_annotation": true,
+  "annotation_batch": "main:R1",
+  "annotation_seconds": 3106.0,
+  "yolo_data": "data/yolo/DS-human-v1",
+  "paddleocr_data": "data/versions/DS-human-v1/paddleocr",
+  "val_ids": [
+    "SROIE-X51005442378",
+    "SROIE-X51006008073"
+  ],
+  "annotations_sha256": "3b598ab4b0fc57a690a1fd35a62a222548704c5a50c21272b78780cd326933e9"
+}

@@ -1,0 +1,45 @@
+{
+  "model_version": "M-human-v3",
+  "created_at": "2026-12-28 11:40:44",
+  "rows": [
+    {
+      "variant_tag": "PyTorch(fp32)",
+      "map50": 0.8806,
+      "text_acc_line": 0.8243,
+      "latency_ms": 121.53,
+      "artifact_size_mb": 5.242,
+      "error": null
+    },
+    {
+      "variant_tag": "ONNX(fp32)",
+      "map50": 0.8806,
+      "text_acc_line": 0.8243,
+      "latency_ms": 221.12,
+      "artifact_size_mb": 10.113,
+      "error": null,
+      "size_reduction": -0.9292,
+      "speedup": 0.55,
+      "map_delta": 0.0
+    },
+    {
+      "variant_tag": "ONNX(FP16)",
+      "map50": 0.8823,
+      "text_acc_line": 0.8239,
+      "latency_ms": 341.19,
+      "artifact_size_mb": 5.108,
+      "error": null,
+      "size_reduction": 0.0256,
+      "speedup": 0.356,
+      "map_delta": 0.0017
+    },
+    {
+      "variant_tag": "ONNX(INT8动态量化)",
+      "map50": null,
+      "text_acc_line": null,
+      "latency_ms": null,
+      "artifact_size_mb": 2.874,
+      "error": "[ONNXRuntimeError] : 9 : NOT_IMPLEMENTED : Could not find an implementation for ConvInteger(10) node with name '/model.0/conv/Conv_quant'"
+    }
+  ],
+  "note": "评估口径与 07 一致（同一锁定测试集）。INT8 动态量化产生 ConvInteger(10) 算子，本机 onnxruntime 1.20.1 CPU 未提供实现，故只报告体积收益、不重评精度；FP16 为可运行的另一种轻量化形态。"
+}

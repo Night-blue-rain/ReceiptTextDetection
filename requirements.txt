@@ -1,0 +1,20 @@
+# 运行环境（本机已就绪，清单供答辩现场核对/换机复现）
+# Python 3.13 (Windows, x64)
+ultralytics==8.4.171
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+paddlex==3.7.2
+label-studio==1.23.2
+label-studio-ml==1.0.9
+label-studio-sdk==2.1.2
+torch>=2.14
+torchvision
+onnx==1.23.2
+onnxruntime==1.20.1
+opencv-python
+Pillow
+numpy
+matplotlib
+Flask
+requests
+pywin32

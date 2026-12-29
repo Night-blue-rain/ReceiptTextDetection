@@ -1,0 +1,6 @@
+{"time": "2026-12-27 17:26:39", "round": 1, "strategy": "feedback_uncertainty", "budget": 10, "n_selected": 10}
+{"time": "2026-12-27 17:41:24", "round": 1, "strategy": "feedback_uncertainty", "budget": 10, "n_selected": 10}
+{"time": "2026-12-27 22:31:58", "round": 2, "strategy": "feedback_uncertainty", "budget": 10, "n_selected": 10}
+{"time": "2026-12-27 23:34:45", "round": 1, "strategy": "random_select", "budget": 10, "n_selected": 10}
+{"time": "2026-12-27 23:54:01", "round": 1, "strategy": "random_select", "budget": 10, "n_selected": 10}
+{"time": "2026-12-28 10:45:51", "round": 2, "strategy": "random_select", "budget": 10, "n_selected": 10}

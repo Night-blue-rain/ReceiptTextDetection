@@ -1,0 +1,5 @@
+{
+  "id": 1,
+  "title": "数据闭环-票据文本行标注",
+  "label_config": "<View>\n  <Image name=\"image\" value=\"$image\" zoom=\"true\" zoomControl=\"true\"/>\n  <RectangleLabels name=\"label\" toName=\"image\" strokeWidth=\"2\">\n    <Label value=\"text_line\" background=\"#2E86DE\"/>\n  </RectangleLabels>\n  <TextArea name=\"transcript\" toName=\"image\" editable=\"true\"\n            perRegion=\"true\" placeholder=\"识别文本（仅改错）\"/>\n</View>\n"
+}

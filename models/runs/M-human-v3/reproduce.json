@@ -1,0 +1,26 @@
+{
+  "model_version": "M-human-v3",
+  "created_at": "2026-12-27 23:31:12",
+  "reproduce_triplet": {
+    "dataset_version": "DS-human-v3",
+    "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+    "code_version": "fdbb4ca79b089a82"
+  },
+  "dataset_manifest_sha256": "851fdc6ac6923543584926e6d4b179295f986c1525521305a0b1a17810f5f805",
+  "train_config": {
+    "base_model": "yolo11n.pt",
+    "epochs": 30,
+    "imgsz": 640,
+    "batch": 8,
+    "lr0": 0.01,
+    "optimizer": "auto",
+    "patience": 8,
+    "seed": 20261225,
+    "device": 0,
+    "project": "models/runs"
+  },
+  "weight_path": "models/runs/M-human-v3/weights/best.pt",
+  "weight_sha256": "0d03511dd61a3eed4409c179f7be180c24253323fb2d1afa99d0770d4426da96",
+  "weight_size_mb": 5.242,
+  "framework": "ultralytics YOLO11n (PyTorch)"
+}

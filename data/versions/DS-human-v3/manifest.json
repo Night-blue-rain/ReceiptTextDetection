@@ -1,0 +1,377 @@
+{
+  "dataset_version": "DS-human-v3",
+  "created_at": "2026-12-27 23:29:43",
+  "parent_version": "DS-human-v2",
+  "sampling_strategy": "人工反馈队列优先+模型低置信度选样",
+  "n_images": 30,
+  "n_boxes": 1237,
+  "source_composition": {
+    "公开数据(SROIE/ICDAR2019)": 30
+  },
+  "difficulty_distribution": {
+    "模糊/低对比": 16,
+    "长文本行": 24,
+    "光照不均": 24,
+    "密集小字": 2,
+    "常规": 4
+  },
+  "locked_test_hash": "b920918649b009766a2089f74f7b89b78494333cd3947925104ae95b62526644",
+  "locked_test_excluded": true,
+  "items": [
+    {
+      "id": "SROIE-X51008099083",
+      "image": "data/raw_public/imgs/training/X51008099083.jpg",
+      "sha256": "49dd3eb5e7b0037bd8698ad1c412d76cc5aaa8d4be5392b7b7034477c2e68ef1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 46
+    },
+    {
+      "id": "SROIE-X51005442384",
+      "image": "data/raw_public/imgs/training/X51005442384.jpg",
+      "sha256": "57c8515cf773f0816ae34cccd3a83ab8f7bc78183c1baccf91b521444013a7f1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "密集小字",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 39
+    },
+    {
+      "id": "SROIE-X51005677328",
+      "image": "data/raw_public/imgs/training/X51005677328.jpg",
+      "sha256": "dd012eee9dee7b3c0fbda11ea08650c0263f1060c92a9cb61aea73a4ac4a07e4",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 61
+    },
+    {
+      "id": "SROIE-X51006466060",
+      "image": "data/raw_public/imgs/training/X51006466060.jpg",
+      "sha256": "c4ac31acf1e37701b9b75712bd8e69e9a070a20be31ef45e02d45f898d912dab",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "光照不均"
+      ],
+      "n_boxes": 37
+    },
+    {
+      "id": "SROIE-X51006311764",
+      "image": "data/raw_public/imgs/training/X51006311764.jpg",
+      "sha256": "d33467ac1fa12ee9b3beeef725457290462e4e89e419b26f68bca6ef89157ee5",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 48
+    },
+    {
+      "id": "SROIE-X51005453804",
+      "image": "data/raw_public/imgs/training/X51005453804.jpg",
+      "sha256": "9758674ab336ba9a8d18c098c1d209fd857004883943f75381a4af12cec7a7a7",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 41
+    },
+    {
+      "id": "SROIE-X51005442378",
+      "image": "data/raw_public/imgs/training/X51005442378.jpg",
+      "sha256": "e27348fdc86de0480e29c7cd7bc764ef64c6f1cea34375b9de9659a6e21186f1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "密集小字",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 35
+    },
+    {
+      "id": "SROIE-X51006008073",
+      "image": "data/raw_public/imgs/training/X51006008073.jpg",
+      "sha256": "bcd1d2861b332f2fb2e9a03d856d78a362d204ca1ba7d577fa7dab076ec1dc87",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行"
+      ],
+      "n_boxes": 62
+    },
+    {
+      "id": "SROIE-X51005605333",
+      "image": "data/raw_public/imgs/training/X51005605333.jpg",
+      "sha256": "a8ab9e0b080df5cb4b6c29b5ad61e22ace8f7b2da13ce2aefb7e2265f939d3c2",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 46
+    },
+    {
+      "id": "SROIE-X51005663293",
+      "image": "data/raw_public/imgs/training/X51005663293.jpg",
+      "sha256": "f501529a447f003e2f542b827933c2e72b7e6edca53be15c02d01161a1429221",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 63
+    },
+    {
+      "id": "SROIE-X51007391372",
+      "image": "data/raw_public/imgs/training/X51007391372.jpg",
+      "sha256": "a06a314288d1d80e42974a89003374ea24bbcaae67f8673699c30781d186d882",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 64
+    },
+    {
+      "id": "SROIE-X51007339642",
+      "image": "data/raw_public/imgs/training/X51007339642.jpg",
+      "sha256": "47c61667700a55c21b525d6be66351d10372b0a599717f5e1a495aaa8c80329c",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 57
+    },
+    {
+      "id": "SROIE-X51005361946",
+      "image": "data/raw_public/imgs/training/X51005361946.jpg",
+      "sha256": "c5d7271ea478624ed5b63b45b620799532637934dc72590d29b79ca78845f625",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 43
+    },
+    {
+      "id": "SROIE-X51007339639",
+      "image": "data/raw_public/imgs/training/X51007339639.jpg",
+      "sha256": "15ed32e21a18a30658eb92bc603647d7858b6004ac5bd65c7ae49b1323f62668",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 57
+    },
+    {
+      "id": "SROIE-X51005719862",
+      "image": "data/raw_public/imgs/training/X51005719862.jpg",
+      "sha256": "cd121a8eb7f4a041302c3612b5d6d2ea1ba50dd7d5f64d71026441a2b54b7e3f",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 26
+    },
+    {
+      "id": "SROIE-X51007231370",
+      "image": "data/raw_public/imgs/training/X51007231370.jpg",
+      "sha256": "7e87b65add95a916ccb59ef05853fa2dd8595314dd3bd8684729391768b34857",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 40
+    },
+    {
+      "id": "SROIE-X51005442397",
+      "image": "data/raw_public/imgs/training/X51005442397.jpg",
+      "sha256": "7fdb0a4d941f4a761cb9832313fa728395433606d15381a8f89c6629a9e31bbf",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 29
+    },
+    {
+      "id": "SROIE-X51005442341",
+      "image": "data/raw_public/imgs/training/X51005442341.jpg",
+      "sha256": "8e25be1f2eb5d25debf4edfe8e6c6de43b2dfe1cd4e0fcf317d2bb5429621d3c",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "光照不均"
+      ],
+      "n_boxes": 17
+    },
+    {
+      "id": "SROIE-X51007339651",
+      "image": "data/raw_public/imgs/training/X51007339651.jpg",
+      "sha256": "e1d7733e618ae2ca661d70d4d9f5567ee469af84f589aa712d2eb2fd0b08b23a",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 56
+    },
+    {
+      "id": "SROIE-X51005442379",
+      "image": "data/raw_public/imgs/training/X51005442379.jpg",
+      "sha256": "3362e4cea79e2878ce0d64d1df689fb074784a2b8326907b202933d402090848",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 41
+    },
+    {
+      "id": "SROIE-X51006619342",
+      "image": "data/raw_public/imgs/training/X51006619342.jpg",
+      "sha256": "960411deee7beee861d93056b75dae00e97171cb14109cf4f7b4f734c8e68f56",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 26
+    },
+    {
+      "id": "SROIE-X51006311778",
+      "image": "data/raw_public/imgs/training/X51006311778.jpg",
+      "sha256": "911fb960c59b897369e9a719786c47bf8be737811b069504815e69cd28021210",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行"
+      ],
+      "n_boxes": 46
+    },
+    {
+      "id": "SROIE-X51008114262",
+      "image": "data/raw_public/imgs/training/X51008114262.jpg",
+      "sha256": "355a3a129c8d154ef022466966b439003310dc54e9eee99816400e0ea0f2a87a",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 32
+    },
+    {
+      "id": "SROIE-X51005742068",
+      "image": "data/raw_public/imgs/training/X51005742068.jpg",
+      "sha256": "e5932b5932013efa8b9aac59d037c73fa6aeae4124a18c4203dcd79a1d8fc49c",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 26
+    },
+    {
+      "id": "SROIE-X51008114260",
+      "image": "data/raw_public/imgs/training/X51008114260.jpg",
+      "sha256": "afaea33da5f2551b0e7c8cc908e7f28cf3162edad783b78e6e5c3c069a43c0b1",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 27
+    },
+    {
+      "id": "SROIE-X51005361950",
+      "image": "data/raw_public/imgs/training/X51005361950.jpg",
+      "sha256": "a6e05e63aa6ac39241c1c30078ee2fda338a9317de87dce17ade94364c3c2aa7",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 28
+    },
+    {
+      "id": "SROIE-X51006619698",
+      "image": "data/raw_public/imgs/training/X51006619698.jpg",
+      "sha256": "f32e474c799fb78b96bba890f9bf1a74c447d9fca548b9f8a39722650737c867",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "模糊/低对比",
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 33
+    },
+    {
+      "id": "SROIE-X51005447852",
+      "image": "data/raw_public/imgs/training/X51005447852.jpg",
+      "sha256": "14d45ccc39dc99f1024e5a27d484baa78677e1ca09d21cea471595cfd9eea163",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 26
+    },
+    {
+      "id": "SROIE-X51005806702",
+      "image": "data/raw_public/imgs/training/X51005806702.jpg",
+      "sha256": "407dd924ca3772dedb335ee0a8c22b9d0e79ad1659a3bb65301b02115d43a064",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "长文本行",
+        "光照不均"
+      ],
+      "n_boxes": 43
+    },
+    {
+      "id": "SROIE-X51005675095",
+      "image": "data/raw_public/imgs/training/X51005675095.jpg",
+      "sha256": "f271fbc83fa759648ca3e8d481aa2133dce5627b58269c2b651a7510518e54fd",
+      "source": "公开数据(SROIE/ICDAR2019)",
+      "difficulty": [
+        "常规"
+      ],
+      "n_boxes": 42
+    }
+  ],
+  "sha256_manifest": "851fdc6ac6923543584926e6d4b179295f986c1525521305a0b1a17810f5f805",
+  "human_annotation": true,
+  "annotation_batch": "main:R3",
+  "annotation_seconds": 2803.0,
+  "yolo_data": "data/yolo/DS-human-v3",
+  "paddleocr_data": "data/versions/DS-human-v3/paddleocr",
+  "val_ids": [
+    "SROIE-X51005442341",
+    "SROIE-X51005442379",
+    "SROIE-X51005447852",
+    "SROIE-X51007339651",
+    "SROIE-X51008099083",
+    "SROIE-X51008114260"
+  ],
+  "annotations_sha256": "f9f912c1d8e00e5e7ea6f39f818dad31056683fbbc9b39edab85ea4d8a89d6fd"
+}

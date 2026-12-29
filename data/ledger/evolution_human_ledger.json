@@ -1,0 +1,398 @@
+[
+  {
+    "round": 1,
+    "time": "2026-12-27 17:21:27",
+    "strategy": "人工冷启动分层标注",
+    "dataset_version": "DS-human-v1",
+    "model_version": "M-human-v1",
+    "n_images": 10,
+    "n_boxes": 478,
+    "source_composition": {
+      "公开数据(SROIE/ICDAR2019)": 10
+    },
+    "difficulty_distribution": {
+      "模糊/低对比": 3,
+      "长文本行": 7,
+      "光照不均": 7,
+      "密集小字": 2,
+      "常规": 2
+    },
+    "metrics": {
+      "map50": 0.7718,
+      "precision": 0.5116,
+      "recall": 0.8892,
+      "text_acc_line": 0.8136,
+      "text_acc_char": 0.966,
+      "latency_ms": 98.14,
+      "model_size_mb": 5.242
+    },
+    "increment": {
+      "d_map50": 0.7718,
+      "d_text_acc_line": 0.8136,
+      "d_text_acc_char": 0.966
+    },
+    "error_types": {
+      "模糊/低对比": 115,
+      "倾斜/透视": 191,
+      "密集小字": 2855,
+      "长文本行": 205,
+      "光照不均": 2798
+    },
+    "reproduce_triplet": {
+      "dataset_version": "DS-human-v1",
+      "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+      "code_version": "fdbb4ca79b089a82"
+    },
+    "human_annotation": {
+      "images_this_round": 10,
+      "elapsed_seconds": 3106.0,
+      "correction_stats": {
+        "main:R1:SROIE-X51005442378": {
+          "verified_boxes": 35,
+          "deleted_false_positives": 1,
+          "added_missed_boxes": 0,
+          "corrected_texts": 2
+        },
+        "main:R1:SROIE-X51005442384": {
+          "verified_boxes": 39,
+          "deleted_false_positives": 3,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R1:SROIE-X51005453804": {
+          "verified_boxes": 41,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 2
+        },
+        "main:R1:SROIE-X51005605333": {
+          "verified_boxes": 0,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R1:SROIE-X51005663293": {
+          "verified_boxes": 0,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R1:SROIE-X51005677328": {
+          "verified_boxes": 61,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R1:SROIE-X51006008073": {
+          "verified_boxes": 62,
+          "deleted_false_positives": 6,
+          "added_missed_boxes": 0,
+          "corrected_texts": 1
+        },
+        "main:R1:SROIE-X51006311764": {
+          "verified_boxes": 48,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 3
+        },
+        "main:R1:SROIE-X51006466060": {
+          "verified_boxes": 0,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R1:SROIE-X51008099083": {
+          "verified_boxes": 0,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        }
+      }
+    },
+    "deployment": {
+      "deploy_version": "DEP-human-v1",
+      "model_version": "M-human-v1",
+      "dataset_version": "DS-human-v1",
+      "model_path": "models/runs/M-human-v1/weights/best.pt",
+      "metrics": {
+        "map50": 0.7718,
+        "text_acc_line": 0.8136,
+        "text_acc_char": 0.966,
+        "latency_ms": 98.14,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": -1.0,
+        "new_map50": 0.7718,
+        "latency_ms": 98.14,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 17:21:27"
+    }
+  },
+  {
+    "round": 2,
+    "time": "2026-12-27 22:21:47",
+    "strategy": "人工反馈队列优先+模型低置信度选样",
+    "dataset_version": "DS-human-v2",
+    "model_version": "M-human-v2",
+    "n_images": 20,
+    "n_boxes": 908,
+    "source_composition": {
+      "公开数据(SROIE/ICDAR2019)": 20
+    },
+    "difficulty_distribution": {
+      "模糊/低对比": 11,
+      "长文本行": 15,
+      "光照不均": 16,
+      "密集小字": 2,
+      "常规": 3
+    },
+    "metrics": {
+      "map50": 0.8693,
+      "precision": 0.4771,
+      "recall": 0.9437,
+      "text_acc_line": 0.7704,
+      "text_acc_char": 0.9631,
+      "latency_ms": 104.27,
+      "model_size_mb": 5.242
+    },
+    "increment": {
+      "d_map50": 0.0975,
+      "d_text_acc_line": -0.0432,
+      "d_text_acc_char": -0.0029
+    },
+    "error_types": {
+      "模糊/低对比": 127,
+      "倾斜/透视": 280,
+      "密集小字": 3390,
+      "长文本行": 98,
+      "光照不均": 3236
+    },
+    "reproduce_triplet": {
+      "dataset_version": "DS-human-v2",
+      "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+      "code_version": "fdbb4ca79b089a82"
+    },
+    "human_annotation": {
+      "images_this_round": 10,
+      "elapsed_seconds": 5074.0,
+      "correction_stats": {
+        "main:R2:SROIE-X51007391372": {
+          "verified_boxes": 0,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 64,
+          "corrected_texts": 0
+        },
+        "main:R2:SROIE-X51007339642": {
+          "verified_boxes": 17,
+          "deleted_false_positives": 0,
+          "added_missed_boxes": 40,
+          "corrected_texts": 1
+        },
+        "main:R2:SROIE-X51005361946": {
+          "verified_boxes": 28,
+          "deleted_false_positives": 18,
+          "added_missed_boxes": 15,
+          "corrected_texts": 2
+        },
+        "main:R2:SROIE-X51007339639": {
+          "verified_boxes": 20,
+          "deleted_false_positives": 5,
+          "added_missed_boxes": 37,
+          "corrected_texts": 0
+        },
+        "main:R2:SROIE-X51005719862": {
+          "verified_boxes": 21,
+          "deleted_false_positives": 12,
+          "added_missed_boxes": 5,
+          "corrected_texts": 0
+        },
+        "main:R2:SROIE-X51007231370": {
+          "verified_boxes": 26,
+          "deleted_false_positives": 7,
+          "added_missed_boxes": 14,
+          "corrected_texts": 7
+        },
+        "main:R2:SROIE-X51005442397": {
+          "verified_boxes": 22,
+          "deleted_false_positives": 4,
+          "added_missed_boxes": 7,
+          "corrected_texts": 1
+        },
+        "main:R2:SROIE-X51005442341": {
+          "verified_boxes": 15,
+          "deleted_false_positives": 4,
+          "added_missed_boxes": 2,
+          "corrected_texts": 1
+        },
+        "main:R2:SROIE-X51007339651": {
+          "verified_boxes": 25,
+          "deleted_false_positives": 1,
+          "added_missed_boxes": 31,
+          "corrected_texts": 0
+        },
+        "main:R2:SROIE-X51005442379": {
+          "verified_boxes": 27,
+          "deleted_false_positives": 1,
+          "added_missed_boxes": 14,
+          "corrected_texts": 0
+        }
+      }
+    },
+    "deployment": {
+      "deploy_version": "DEP-human-v2",
+      "model_version": "M-human-v2",
+      "dataset_version": "DS-human-v2",
+      "model_path": "models/runs/M-human-v2/weights/best.pt",
+      "metrics": {
+        "map50": 0.8693,
+        "text_acc_line": 0.7704,
+        "text_acc_char": 0.9631,
+        "latency_ms": 104.27,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": 0.7718,
+        "new_map50": 0.8693,
+        "latency_ms": 104.27,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 22:21:47"
+    }
+  },
+  {
+    "round": 3,
+    "time": "2026-12-27 23:32:23",
+    "strategy": "人工反馈队列优先+模型低置信度选样",
+    "dataset_version": "DS-human-v3",
+    "model_version": "M-human-v3",
+    "n_images": 30,
+    "n_boxes": 1237,
+    "source_composition": {
+      "公开数据(SROIE/ICDAR2019)": 30
+    },
+    "difficulty_distribution": {
+      "模糊/低对比": 16,
+      "长文本行": 24,
+      "光照不均": 24,
+      "密集小字": 2,
+      "常规": 4
+    },
+    "metrics": {
+      "map50": 0.8806,
+      "precision": 0.6544,
+      "recall": 0.9294,
+      "text_acc_line": 0.7156,
+      "text_acc_char": 0.9571,
+      "latency_ms": 80.62,
+      "model_size_mb": 5.242
+    },
+    "increment": {
+      "d_map50": 0.0113,
+      "d_text_acc_line": -0.0548,
+      "d_text_acc_char": -0.006
+    },
+    "error_types": {
+      "模糊/低对比": 56,
+      "倾斜/透视": 121,
+      "密集小字": 1730,
+      "长文本行": 62,
+      "光照不均": 1671
+    },
+    "reproduce_triplet": {
+      "dataset_version": "DS-human-v3",
+      "train_config_sha256": "bd2e524b2e47c47f6ec342f6604c8228fdd0caf905bec2ea07ebb9809faaee2b",
+      "code_version": "fdbb4ca79b089a82"
+    },
+    "human_annotation": {
+      "images_this_round": 10,
+      "elapsed_seconds": 2803.0,
+      "correction_stats": {
+        "main:R3:SROIE-X51006619342": {
+          "verified_boxes": 26,
+          "deleted_false_positives": 9,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R3:SROIE-X51006311778": {
+          "verified_boxes": 40,
+          "deleted_false_positives": 6,
+          "added_missed_boxes": 6,
+          "corrected_texts": 1
+        },
+        "main:R3:SROIE-X51008114262": {
+          "verified_boxes": 29,
+          "deleted_false_positives": 9,
+          "added_missed_boxes": 3,
+          "corrected_texts": 2
+        },
+        "main:R3:SROIE-X51005742068": {
+          "verified_boxes": 26,
+          "deleted_false_positives": 6,
+          "added_missed_boxes": 0,
+          "corrected_texts": 3
+        },
+        "main:R3:SROIE-X51008114260": {
+          "verified_boxes": 27,
+          "deleted_false_positives": 6,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R3:SROIE-X51005361950": {
+          "verified_boxes": 28,
+          "deleted_false_positives": 10,
+          "added_missed_boxes": 0,
+          "corrected_texts": 1
+        },
+        "main:R3:SROIE-X51006619698": {
+          "verified_boxes": 33,
+          "deleted_false_positives": 3,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R3:SROIE-X51005447852": {
+          "verified_boxes": 26,
+          "deleted_false_positives": 3,
+          "added_missed_boxes": 0,
+          "corrected_texts": 0
+        },
+        "main:R3:SROIE-X51005806702": {
+          "verified_boxes": 41,
+          "deleted_false_positives": 11,
+          "added_missed_boxes": 2,
+          "corrected_texts": 4
+        },
+        "main:R3:SROIE-X51005675095": {
+          "verified_boxes": 41,
+          "deleted_false_positives": 14,
+          "added_missed_boxes": 1,
+          "corrected_texts": 5
+        }
+      }
+    },
+    "deployment": {
+      "deploy_version": "DEP-human-v3",
+      "model_version": "M-human-v3",
+      "dataset_version": "DS-human-v3",
+      "model_path": "models/runs/M-human-v3/weights/best.pt",
+      "metrics": {
+        "map50": 0.8806,
+        "text_acc_line": 0.7156,
+        "text_acc_char": 0.9571,
+        "latency_ms": 80.62,
+        "model_size_mb": 5.242
+      },
+      "admission": {
+        "prev_map50": 0.8693,
+        "new_map50": 0.8806,
+        "latency_ms": 80.62,
+        "max_latency_ms": 400.0,
+        "passed": true
+      },
+      "time": "2026-12-27 23:32:23"
+    }
+  }
+]
